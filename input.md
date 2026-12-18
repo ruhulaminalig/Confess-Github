@@ -1,80 +1,6 @@
----
-author: Colleen Hoover
-contributor: "calibre (5.12.0) \\[https://calibre-ebook.com\\]"
-date: "2015-03-10T00:00:00+00:00"
-description: "\\<div\\>\\<p\\>From #1 \\<em\\>New York Times \\</em\\>bestselling author Colleen Hoover, a new novel about risking everything for love---and finding your heart somewhere between the truth and lies.  \\</p\\>\\<p\\>At age twenty-one, Auburn Reed has already lost everything important to her. In her fight to rebuild her shattered life, she has her goals in sight and there is no room for mistakes. But when she walks into a Dallas art studio in search of a job, she doesn't expect to find a deep attraction to the enigmatic artist who works there, Owen Gentry.   \\</p\\>\\<p\\>For once, Auburn takes a chance and puts her heart in control, only to discover that Owen is keeping a major secret from coming out. The magnitude of his past threatens to destroy everything important to Auburn, and the only way to get her life back on track is to cut Owen out of it.  \\</p\\>\\<p\\>To save their relationship, all Owen needs to do is confess. But in this case, the confession could be much more destructive than the actual sin.\\</p\\>\\<p\\>\\*\\*\\</p\\>\\</div\\>"
-identifier:
-- 3782e224-3fe6-4225-9754-e87f38b93a2f
-- 9781476791456
-- B00NWK1RPW
-- 1476791457
-- 1PKsBAAAQBAJ
-language: en
-publisher: Atria Books
-title: "Confess: A Novel"
----
 
-[]{#index_split_000.html}
 
-[]{#index_split_000.html#p1}![](./index-1_1.jpg){.calibre2}
-
-[]{#index_split_000.html#p2}![](./index-2_1.jpg){.calibre2}
-
-![](./index-2_2.jpg){.calibre2}
-
-![](./index-2_3.jpg){.calibre2}
-
-![](./index-2_4.jpg){.calibre2}
-
-![](./index-2_5.jpg){.calibre2}
-
-![](./index-2_6.jpg){.calibre2}
-
-![](./index-2_7.jpg){.calibre2}
-
-![](./index-2_8.jpg){.calibre2}
-
-![](./index-2_9.jpg){.calibre2}
-
-![](./index-2_10.jpg){.calibre2}
-
-![](./index-2_11.jpg){.calibre2}
-
-![](./index-2_12.jpg){.calibre2}
-
-![](./index-2_13.jpg){.calibre2}
-
-![](./index-2_14.jpg){.calibre2}
-
-![](./index-2_15.jpg){.calibre2}
-
-![](./index-2_16.jpg){.calibre2}
-
-Thank you for downloading this Atria Books eBook.
-
-Join our mailing list and get updates on new releases, deals, bonus
-content and other great books from Atria Books and Simon & Schuster.
-
-[CLICK HERE TO SIGN
-UP](http://eBookNews.SimonandSchuster.com/front/9781476791463)
-
-or visit us online to sign up at
-
-[eBookNews.SimonandSchuster.com](http://eBookNews.SimonandSchuster.com/front/9781476791463)
-
-[]{#index_split_000.html#p3}![](./index-3_1.jpg){.calibre2}
-
-[]{#index_split_000.html#p4} *The confessions you read within this novel
-are true confessions, submitted anonymously by readers. This book is*
-*dedicated to all of you who found the courage to share them.*
-
-[]{#index_split_000.html#p5}Part One
-
-[]{#index_split_000.html#p6}PROLOGUE
-
-[]{#index_split_001.html}
-
-## **Auburn** {#index_split_001.html#calibre_pb_0 .calibre4}
+## **Beauty** {#index_split_001.html#calibre_pb_0 .calibre4}
 
 I pass through the hospital doors knowing it'll be the last time.
 
@@ -157,9 +83,9 @@ stay, but the last thing my parents need right now is legal issues.
 My flight is today, and we've exhausted all other ideas for how I can
 convince them that I don't need to be on that flight. I didn't tell Adam
 this and I won't, but last night after more pleas from me, his mother,
-Lydia, finally voiced her true opinion on the matter.
+Y, finally voiced her true opinion on the matter.
 
-"You're fifteen, Auburn. You think what you feel for him is real, but
+"You're fifteen, Beauty. You think what you feel for him is real, but
 you'll be over him in a month.
 
 Those of us who have loved him since the day he was born will have to
@@ -178,7 +104,7 @@ And right now, it feels imminently heartbreaking.
 "How long before your flight?" Adam asks as his fingers delicately trace
 slow circles down my arm for the last time.
 
-"Two hours. Your mother and Trey are downstairs waiting for me. She says
+"Two hours. Your mother and X are downstairs waiting for me. She says
 we need to leave in ten minutes in order to make it on time."
 
 "Ten minutes," he repeats softly. "That's not enough time to share with
@@ -189,7 +115,7 @@ I laugh what is probably the most pathetic, sad laugh to ever leave my
 mouth. We both hear the despair in it and he holds me tighter, but not
 much tighter. He has very little strength even compared to yesterday.
 His hand soothes my head and he presses his lips into my hair. "I want
-to thank you, Auburn," he says quietly. "For so many things. But first,
+to thank you, Beauty," he says quietly. "For so many things. But first,
 I want to thank you for being just as pissed off as I am."
 
 Again, I laugh. He always has jokes, even when he knows they're his
@@ -262,7 +188,7 @@ Just like he's holding and kissing me now.
 His hand is touching my neck and his lips are parting mine in what feels
 like the somber opening of a good-bye letter.
 
-"Auburn," his lips are whispering against mine. "I love you so much."
+"Beauty," his lips are whispering against mine. "I love you so much."
 
 I can taste my tears in our kiss and I hate that I'm ruining our
 good-bye with my weakness. He pulls away from my mouth and presses his
@@ -323,7 +249,7 @@ makes it hard to want to live beyond it. I tell him I love him because I
 need him to know. I tell him I love him again. I keep saying it, more
 times than I've ever said it out loud. Every time I say it, he tells me
 right back. We say it so much that I'm not sure who's repeating who now,
-but we keep saying it, over and over, until his brother, Trey, touches
+but we keep saying it, over and over, until his brother, X, touches
 my arm and tells me it's time to go.
 
 We're still saying it as we kiss for the last time.
@@ -338,7 +264,7 @@ I'm still saying it . . .
 
 []{#index_split_002.html}
 
-## **Auburn** {#index_split_002.html#calibre_pb_1 .calibre4}
+## **Beauty** {#index_split_002.html#calibre_pb_1 .calibre4}
 
 I squirm in my chair as soon as he tells me his hourly rate. There's no
 way I can afford this with my income.
@@ -349,7 +275,7 @@ The wrinkles around his mouth become more prominent as he attempts to
 keep from frowning. He folds his arms over the mahogany desk and clasps
 his hands together, pressing the pads of his thumbs against one other.
 
-"Auburn, what you're asking me to do is going to cost money."
+"Beauty, what you're asking me to do is going to cost money."
 
 No shit.
 
@@ -397,9 +323,9 @@ penny-pinching in order to be able to afford the lawyer I just met with.
 []{#index_split_002.html#p11}I can't believe it's come to this. I
 haven't even built up a clientele at the salon I'm working at, so I'm
 definitely going to have to look for a second job. I just have no idea
-when I'll find time to fit it in, thanks to Lydia's erratic scheduling.
+when I'll find time to fit it in, thanks to Y's erratic scheduling.
 
-Speaking of Lydia.
+Speaking of Y.
 
 I dial her number and hit send and wait for her to pick up on the other
 end. After it goes to voice mail, I debate whether to leave a message or
@@ -601,7 +527,7 @@ my trust in a complete stranger."
 He glances over his shoulder toward wherever the stairs lead and then
 back at me. He lets out an exasperated sigh before descending several
 steps. He takes a seat, coming eye to eye with me. His elbows meet his
-knees and he leans forward, smiling calmly. "My name is Owen Gentry. I'm
+knees and he leans forward, smiling calmly. "My name is Handsome Gentry. I'm
 an artist and this is my studio. I have a showing in less than an hour,
 I need someone to handle all the transactions, and my girlfriend broke
 up with me last week."
@@ -637,7 +563,7 @@ Something isn't adding up.
 "Why would you need help if you pay a hundred dollars an hour? There has
 to be a catch. You should be swarmed with potential applicants."
 
-Owen runs a palm across the scruff on his jaw, moving it back and forth
+Handsome runs a palm across the scruff on his jaw, moving it back and forth
 like he's attempting to squeeze out the tension. "My girlfriend failed
 to mention she was also quitting her job the day she broke up with me. I
 called her when she didn't show to help me set up two hours ago. It's
@@ -651,17 +577,17 @@ my spot at the bottom of the stairs.
 top of the stairs and turns around, looking down at me. "What's your
 name?"
 
-"Auburn."
+"Beauty."
 
 His gaze falls to my hair, which is understandable. Everyone assumes I
-was named Auburn due to my hair color, but it's strawberry blond at
+was named Beauty due to my hair color, but it's strawberry blond at
 best. Calling it red is a stretch.
 
-"What's the rest of your name, Auburn?"
+"What's the rest of your name, Beauty?"
 
 "Mason Reed."
 
-Owen slowly tilts his head in the direction of the ceiling as he blows
+Handsome slowly tilts his head in the direction of the ceiling as he blows
 out a breath of air. I follow his gaze and look at the ceiling with him,
 but nothing is up there other than white ceiling tiles. He takes his
 right hand and touches his forehead, then his chest, and then continues
@@ -741,10 +667,10 @@ clothes he gave me. Luckily, they fit perfectly. I look at myself in the
 full-length mirror and cringe at the disaster that is my hair. I should
 be embarrassed to call myself a cosmetologist. I haven't touched it
 since I left the apartment this morning, so I do a quick fix and use one
-of Owen's combs to pull it up into a bun. I fold the clothes I just
+of Handsome's combs to pull it up into a bun. I fold the clothes I just
 removed and set them on the countertop.
 
-When I exit the bathroom, Owen is in the kitchen, pouring two glasses of
+When I exit the bathroom, Handsome is in the kitchen, pouring two glasses of
 wine. I contemplate whether or not I should tell him I'm a few weeks shy
 of being old enough to drink, but my nerves are screaming for a glass of
 wine right now.
@@ -783,7 +709,7 @@ apartment, but it does make me feel better.
 
 "What's your cat's name?"
 
-Owen reaches over and runs his fingers through the cat's mane. "Owen."
+Handsome reaches over and runs his fingers through the cat's mane. "Handsome."
 
 I immediately laugh at his joke, but his expression remains calm. I
 pause for a few seconds, waiting for him to laugh, but he doesn't.
@@ -794,20 +720,20 @@ pause for a few seconds, waiting for him to laugh, but he doesn't.
 smile playing at the corner of his mouth. He shrugs, almost bashfully.
 "She reminded me of myself."
 
-I laugh again. "She? You named a girl cat Owen?"
+I laugh again. "She? You named a girl cat Handsome?"
 
-He looks down at Owen-Cat and continues to pet her as I hold her. "Shh,"
+He looks down at Handsome-Cat and continues to pet her as I hold her. "Shh,"
 he says quietly. "She can understand you. Don't give her a complex."
 
 As if he's right, and she can actually hear me making fun of her name,
-Owen-Cat jumps out of my arms and lands on the floor. She disappears
+Handsome-Cat jumps out of my arms and lands on the floor. She disappears
 around the bar, and I force myself to wipe the grin off my face. I love
 that he named a female cat after himself. Who does that?
 
 I lean my arm on the counter and rest my chin in my hand. "So what do
 you need me to do tonight, OMG?"
 
-Owen shakes his head and grabs the bottle of wine, storing it in the
+Handsome shakes his head and grabs the bottle of wine, storing it in the
 refrigerator. "You can start by never again referring to me by my
 initials. After you agree to that, I'll give you the rundown of what's
 about to happen."
@@ -826,7 +752,7 @@ his chin in his hand and waits for my response to his questions.
 
 He smiles. His smile is exceptionally nice when accompanied by a few
 sips of wine. He nods once and stands straight. He takes the wineglass
-from my hand and sets it back down on the bar. "Follow me, Auburn Mason
+from my hand and sets it back down on the bar. "Follow me, Beauty Mason
 Reed."
 
 I do what he asks, because for \$100 an hour, I'll do almost anything.
@@ -947,7 +873,7 @@ And I wonder if I'll ever not be disappointed.
 
 []{#index_split_006.html}
 
-## **Owen** {#index_split_006.html#calibre_pb_5 .calibre4}
+## **Handsome** {#index_split_006.html#calibre_pb_5 .calibre4}
 
 She's here. Right here, standing in my studio, staring at my art. I
 never thought I'd see her again. I was so convinced that the likelihood
@@ -991,7 +917,7 @@ Hannah, the last girl I hired to help me. Hannah, the girl who couldn't
 handle being second in my life. Hannah, the girl who broke up with me
 last week.
 
-I hope Auburn isn't like Hannah.
+I hope Beauty isn't like Hannah.
 
 There were so many things I didn't like about her, and that isn't how it
 should be. Hannah disappointed me when she spoke, which is why we spent
@@ -1003,7 +929,7 @@ Hannah.
 perplexed, and that's when I knew I could never love her. What a waste
 of a palindrome she was, that Hannah.
 
-But I can already tell that Auburn isn't like Hannah. I can see the
+But I can already tell that Beauty isn't like Hannah. I can see the
 layers of depth in her eyes. I can see the way my art moves her by the
 way she focuses on it, ignoring everything else around her. I hope she
 isn't like Hannah at all. She already looks better in Hannah's clothes
@@ -1025,7 +951,7 @@ Dennis, my high school art teacher.
 Mrs. Dennis loved art. Mrs. Dennis also loved artists. And one day,
 after seeing how incredibly talented with a brush she thought I was,
 Mrs. Dennis loved *me.* Her shirt was pink or red, or maybe both, that
-day, and that's what I remember as I look down at Auburn's shirt,
+day, and that's what I remember as I look down at Beauty's shirt,
 because Mrs. Dennis who?
 
 She was not a palindrome, but her name spelled backwards was still very
@@ -1041,7 +967,7 @@ Hallelujah*.
 
 But alas, I don't want to think about high school or Mrs. Dennis or
 Palindrome Hannah because they are the past and this is the present, and
-Auburn is . . . somehow both. She would be shocked if she knew how much
+Beauty is . . . somehow both. She would be shocked if she knew how much
 of her past has affected my present, which is why I won't be sharing the
 truth with her. Some secrets should never turn into confessions. I know
 that better than anyone.
@@ -1065,7 +991,7 @@ And the confession didn't remind me of her because of her religious
 views. The words just reminded me of how I felt in the months following
 her death.
 
-I'm not sure if Auburn believes in God, but something about this
+I'm not sure if Beauty believes in God, but something about this
 painting got to her. A tear rolls down her cheek and slides slowly
 toward her jaw.
 
@@ -1093,7 +1019,7 @@ Unappreciated.
 She's trying to change the subject, even though we weren't speaking out
 loud. We both know that even though we've been quiet, the subject for
 the last few minutes has been her tears and what prompted them and *why
-do you love this piece so much, Auburn?*
+do you love this piece so much, Beauty?*
 
 "I take fast showers," I say, and realize my response is unimpressive
 and *why am I even trying to be* *impressive?* I turn and face her and
@@ -1261,7 +1187,7 @@ rest. If you have confessions on your business cards, it'll pique
 interest."
 
 She's right again. I can't believe I haven't thought of that yet. She
-must be a business major. "What do you do for a living, Auburn?"
+must be a business major. "What do you do for a living, Beauty?"
 
 "I cut hair at a salon a few blocks away." Her answer lacks pride and it
 makes me sad for her.
@@ -1304,7 +1230,7 @@ I shrug, playing it off. "I wasn't very inspired to paint that month."
 This isn't entirely the truth. It was when I first began seeing
 Palindrome Hannah, and most of my time was spent inside of her that
 month, attempting to focus on her body and ignore the fact that I didn't
-connect as much with her mind. Auburn doesn't need to know any of that
+connect as much with her mind. Beauty doesn't need to know any of that
 though.
 
 "What was the confession?"
@@ -1443,7 +1369,7 @@ watching her out of the corner of my eye. Tonight, everyone's focus is
 on my art, but my focus is on her. She's the most interesting piece in
 this entire room.
 
-"Will your father be here tonight, Owen?"
+"Will your father be here tonight, Handsome?"
 
 I look away from her long enough to answer Judge Corley's question with
 a shake of my head. "He couldn't make it tonight," I lie.
@@ -1476,7 +1402,7 @@ Hannah perfected the art of boredom, filing her nails so much during the
 two showings she worked for me, I'm surprised she even had nails left by
 the end of it.
 
-Auburn doesn't look bored. She looks like she's having fun. Whenever
+Beauty doesn't look bored. She looks like she's having fun. Whenever
 there isn't someone at the counter, she's up and mingling and smiling
 and laughing at the jokes that I know she thinks are lame.
 
@@ -1492,7 +1418,7 @@ that he doesn't deserve it. I quickly make my way to the counter.
 
 "There's been a misunderstanding."
 
-Judge Corley looks at me, annoyed, and Auburn glances up at me in
+Judge Corley looks at me, annoyed, and Beauty glances up at me in
 surprise. I take the number out of her hand. "This painting isn't for
 sale."
 
@@ -1514,7 +1440,7 @@ He motions for a woman standing several feet away and he begins walking
 toward her. "Ruth," he says, "let's just stop by the Pottery Barn
 tomorrow. There's nothing here I like."
 
-I watch as they leave, then turn and face Auburn again. She's grinning.
+I watch as they leave, then turn and face Beauty again. She's grinning.
 "Couldn't let him take your baby, could you?"
 
 I let out a breath of relief. "I would have never forgiven myself."
@@ -1529,7 +1455,7 @@ the sales. Her smile is huge and she isn't trying to hide it at all.
 Whatever stress she walked into this studio with, it's not plaguing her
 right now. Right now, she's happy and it's intoxicating.
 
-"You sold nineteen!" she says, almost in a squeal. "OMG, Owen. Do you
+"You sold nineteen!" she says, almost in a squeal. "OMG, Handsome. Do you
 realize how much money you just made? And do you realize I just used
 your initials in my sentence?"
 
@@ -1636,7 +1562,7 @@ I step toward her and take the phone.
 
 "What's your name?" a girl on the other end of the line says.
 
-"Owen Gentry."
+"Handsome Gentry."
 
 "Where are you taking my roommate?"
 
@@ -1645,7 +1571,7 @@ Bar."
 
 "What time will she be home?"
 
-"I don't know. A couple of hours from now, maybe?" I look to Auburn for
+"I don't know. A couple of hours from now, maybe?" I look to Beauty for
 confirmation, but she just shrugs her shoulders.
 
 "Take care of her," she says. "I'm giving her a secret phrase to use if
@@ -1658,15 +1584,15 @@ I'm calling the police and
 
 "Um . . . okay," I say with a laugh.
 
-"Let me talk to Auburn again," she says.
+"Let me talk to Beauty again," she says.
 
-I hand the phone back to Auburn, a little more nervous than before. I
+I hand the phone back to Beauty, a little more nervous than before. I
 can tell by the confused expression on her face that she's hearing about
 the secret-phrase rule for the first time. I'm guessing either she and
-this roommate haven't been living together for very long, or Auburn
+this roommate haven't been living together for very long, or Beauty
 never goes out.
 
-"What?!" Auburn says into the phone. "What kind of secret phrase is
+"What?!" Beauty says into the phone. "What kind of secret phrase is
 'pencil dick'?"
 
 She slaps her hand over her mouth and says, "Sorry," after accidentally
@@ -1697,7 +1623,7 @@ Harrison: Okay. Random request, but whatever.
 
 []{#index_split_007.html}
 
-## **Auburn** {#index_split_007.html#calibre_pb_6 .calibre4}
+## **Beauty** {#index_split_007.html#calibre_pb_6 .calibre4}
 
 Life is strange.
 
@@ -1705,10 +1631,10 @@ I have no idea how I went from working at the salon this morning, to an
 appointment at a law office this afternoon, to working at an art studio
 tonight, to walking into a bar for the first time in my life.
 
-I was too embarrassed to tell Owen I've never been to a bar before, but
+I was too embarrassed to tell Handsome I've never been to a bar before, but
 I'm pretty sure he could tell by my hesitation at the door. I didn't
 know what to expect when we walked in because I'm not yet twenty-one. I
-reminded Owen of this and he shook his head and told me not to mention
+reminded Handsome of this and he shook his head and told me not to mention
 it if Harrison asks for ID. "Just tell him you left it at the studio and
 I'll vouch for you."
 
@@ -1719,7 +1645,7 @@ I could probably count the number of occupants on both hands. There are
 more tables covering the floor than there is room to dance. And there's
 no disco ball anywhere in sight. I'm a little disappointed by that.
 
-Owen weaves through a few tables until he gets to the back of the dimly
+Handsome weaves through a few tables until he gets to the back of the dimly
 lit room. He pulls out a stool and motions for me to sit while he takes
 the one next to it.
 
@@ -1731,13 +1657,13 @@ every sign in this place makes me wonder if he's Irish or if he just
 wishes he were.
 
 I know it shouldn't surprise me that this guy owns a bar and appears
-this young, because if everyone around here is anything like Owen, this
+this young, because if everyone around here is anything like Handsome, this
 city must be full of young entrepreneurs *. Great.* Makes me feel even
 more out of place.
 
-Harrison nods his head in Owen's direction and then briefly glances at
-me. He doesn't stare long, and then his eyes are back on Owen's with a
-perplexed look. I don't know what has this guy confused, but Owen
+Harrison nods his head in Handsome's direction and then briefly glances at
+me. He doesn't stare long, and then his eyes are back on Handsome's with a
+perplexed look. I don't know what has this guy confused, but Handsome
 ignores the look he shoots him and turns to face me.
 
 "You were great tonight," he says. His chin is resting in his hand and
@@ -1747,7 +1673,7 @@ in the corners makes his smile seem more genuine than other people's.
 
 "So were you."  We both just continue to smile at each other and I
 realize that although bars aren't typically my scene, I'm actually
-enjoying myself. I haven't in so long, and I don't know why Owen seems
+enjoying myself. I haven't in so long, and I don't know why Handsome seems
 to extract a whole different side of me, but I like it. I also know that
 I have so many other things I should be focusing on right now, but it's
 one night. One drink. What harm can it do?
@@ -1772,60 +1698,60 @@ I shake my head. "I don't know how to flirt."
 
 He looks back down at our legs and is about to comment when Harrison
 approaches us. He leans forward and casually rests his arms on the bar,
-placing his attention on Owen.
+placing his attention on Handsome.
 
 "How'd it go?"
 
 Harrison is definitely Irish. I almost can't even understand him, his
 accent is so thick.
 
-Owen smiles in my direction. "Pretty damn good."
+Handsome smiles in my direction. "Pretty damn good."
 
 Harrison nods and then focuses on me. "You must be Hannah." He reaches
 his hand out to me. "I'm Harrison."
 
-I don't look at Owen, but I can hear him clearing his throat. I take
+I don't look at Handsome, but I can hear him clearing his throat. I take
 Harrison's hand and shake it.
 
-"Nice to meet you, Harrison, but I'm actually Auburn."
+"Nice to meet you, Harrison, but I'm actually Beauty."
 
-Harrison's eyes grow wide and he slowly turns back to Owen. "Shit, man,"
+Harrison's eyes grow wide and he slowly turns back to Handsome. "Shit, man,"
 he says, laughing apologetically. "I can't keep up with you."
 
-Owen waves it off. "It's fine," he says. "Auburn knows about Hannah."
+Handsome waves it off. "It's fine," he says. "Beauty knows about Hannah."
 
 I don't really. I'm assuming Hannah is the girl who just dumped him. The
-only thing I do know is that Owen told me coming to this bar after a
+only thing I do know is that Handsome told me coming to this bar after a
 showing was tradition. So I'm curious how Harrison has never met Hannah
-if she's worked shows for Owen before. Owen looks at me and can see the
+if she's worked shows for Handsome before. Handsome looks at me and can see the
 confusion on my face.
 
 "I never brought her here."
 
-"Owen has never brought anyone here," Harrison offers. He looks back at
-Owen. "What happened to Hannah?"
+"Handsome has never brought anyone here," Harrison offers. He looks back at
+Handsome. "What happened to Hannah?"
 
-Owen shakes his head like he doesn't really want to talk about it. "The
+Handsome shakes his head like he doesn't really want to talk about it. "The
 usual."
 
 Harrison doesn't ask what "the usual" is, so I'm assuming he understands
 exactly what happened to Hannah. I just wish I knew what "the usual"
 meant.
 
-"What can I get you to drink, Auburn?" Harrison asks.
+"What can I get you to drink, Beauty?" Harrison asks.
 
-I look at Owen a little wide-eyed, because I have no idea what to order.
+I look at Handsome a little wide-eyed, because I have no idea what to order.
 I've never ordered a drink before, considering I'm not yet old enough to
 do so. He understands my expression and immediately turns back to
 Harrison. "Bring us two Jack and Cokes," he says. "And an order of
 cheese sticks."
 
 Harrison taps the bar with his fist and says, "Coming right up." He
-begins to turn around but quickly faces Owen again. "Oh, we're all out
+begins to turn around but quickly faces Handsome again. "Oh, we're all out
 of cheese sticks. Travesty. Cheese fries okay?"
 
 I try not to frown, but I was really looking forward to cheese sticks.
-Owen looks at me and I nod.
+Handsome looks at me and I nod.
 
 "Sounds good," I say.
 
@@ -1835,14 +1761,14 @@ Harrison smiles and begins to turn around but then faces me yet again.
 I quickly nod, and for a second I see doubt appear in his expression,
 but he turns and walks away without asking for my identification.
 
-"You're a horrible liar," Owen laughs.
+"You're a horrible liar," Handsome laughs.
 
 I expel a breath. "I don't normally lie."
 
 "I can see why," he says.
 
 []{#index_split_007.html#p31}He adjusts his position on the stool, and
-our legs brush together again. He smiles. "What's your story, Auburn?"
+our legs brush together again. He smiles. "What's your story, Beauty?"
 
 Here we go. The moment when I usually call it a night before the night
 even gets started.
@@ -1863,7 +1789,7 @@ smoother than mine does.
 
 Despite being underage, I've had a few drinks in the past with friends
 back in Portland, but this is a tad strong for my taste. I cover my
-mouth to cough and Owen, of course, smiles again.
+mouth to cough and Handsome, of course, smiles again.
 
 "Well, since neither of us feels like talking at all, do you at least
 dance?" He glances over my shoulder at the small, empty dance floor on
@@ -1952,7 +1878,7 @@ somehow know exactly what to do and exactly how to fit while doing it.
 
 I can feel my pulse getting faster and warmth spreading over me, and
 it's been so long since I've felt this way. I wonder if it's the dancing
-that's doing this to me or if it's Owen. I've never slow-danced before,
+that's doing this to me or if it's Handsome. I've never slow-danced before,
 so I have no other dance to compare it to. The only thing I have to
 measure this feeling against is the way Adam used to make me feel, and
 this is pretty close to that. It's been a long time since I've wanted
@@ -1961,7 +1887,7 @@ someone to kiss me.
 Or maybe it's just been a long time since I've allowed myself to feel
 this way.
 
-Owen lifts his hand to the back of my head and lowers his mouth to my
+Handsome lifts his hand to the back of my head and lowers his mouth to my
 ear. "It's been ten seconds,"
 
 he whispers. "Do you want to stop?"
@@ -1977,7 +1903,7 @@ to let go first or if he's supposed to let go first, but neither of us
 does. Another song begins and luckily, it's slow like the last one, so
 we just keep moving as though the first song never ended.
 
-I don't know when Owen began moving his hand away from the back of my
+I don't know when Handsome began moving his hand away from the back of my
 head, but it's slowly moving down my back, making my arms and legs feel
 so weak, I question their existence. I find myself wishing he would pick
 me up and carry me, preferably straight to his bed.
@@ -2037,7 +1963,7 @@ yet. But I'm certainly not about to suggest we go back to his studio.
 My eyes swing to his and I'm shocked by his forwardness. "You aren't
 coming over," I immediately say.
 
-"Auburn," he says, laughing, "it's late. I'm offering to walk you home,
+"Beauty," he says, laughing, "it's late. I'm offering to walk you home,
 not asking to spend the night."
 
 I inhale, embarrassed at my assumption. "Oh." I point to the right. "I'm
@@ -2052,10 +1978,10 @@ I laugh and push him playfully. "I would tell you to fuck off."
 
 []{#index_split_008.html}
 
-## **Owen** {#index_split_008.html#calibre_pb_7 .calibre4}
+## **Handsome** {#index_split_008.html#calibre_pb_7 .calibre4}
 
 If I were eleven years old again, I would shake my Magic 8 Ball and ask
-it silly questions, like "Does Auburn Mason Reed like me? Does she think
+it silly questions, like "Does Beauty Mason Reed like me? Does she think
 I'm cute?"
 
 And I might be making assumptions based on the way she's looking at me
@@ -2120,7 +2046,7 @@ ask me even more questions.
 []{#index_split_008.html#p35}![](./index-35_1.jpg){.calibre2}
 
 She squints her eyes and scrunches her nose up at my response. "Why do
-you think that is, Owen?"
+you think that is, Handsome?"
 
 I try to pad the harshness of the sentence about to come out of my mouth
 by speaking softer, but it's not a fact I necessarily want to admit to
@@ -2326,7 +2252,7 @@ them. "Are any of these your own?"
 She looks at me in shock. "Never?"
 
 I shake my head and she tilts hers in confusion. "That's not right,
-Owen." She immediately stands and leaves the room. I'm confused as to
+Handsome." She immediately stands and leaves the room. I'm confused as to
 what's going on, but before I take the time to stand up and follow her,
 she returns. "Here," she says, handing me a sheet of paper and a pen.
 Sitting back down on the floor in front of me, she nods her head at the
@@ -2367,7 +2293,7 @@ what she just wrote down. I want to pour the box out onto the floor and
 sift through the confessions until I find hers, but she stands up and
 reaches down for my hand.
 
-"Walk me home, Owen. It's getting late."
+"Walk me home, Handsome. It's getting late."
 
 We walk most of the way to her apartment in complete silence. Not an
 uncomfortable silence in any way. I think we're both quiet because
@@ -2443,7 +2369,7 @@ with my art. Her having the same middle name as I do.
 
 []{#index_split_009.html}
 
-## **Auburn** {#index_split_009.html#calibre_pb_8 .calibre4}
+## **Beauty** {#index_split_009.html#calibre_pb_8 .calibre4}
 
 What the hell am I doing? I don't do this kind of thing. I don't invite
 guys into my home.
@@ -2454,14 +2380,14 @@ I put on a pot of coffee, knowing full well I don't need caffeine. But
 after the day I've had, I know I won't be able to sleep anyway, so what
 the hell?
 
-Owen walks out of the restroom, but he doesn't make his way back to the
+Handsome walks out of the restroom, but he doesn't make his way back to the
 door. Instead, a painting catches his eye on the far wall of the living
 room. He walks slowly to it and studies it.
 
 He better not say anything negative about it. He's an artist, though.
 He'll probably critique it. What he doesn't realize is that painting is
 the last thing Adam made me before he passed away, and it means more to
-me than anything else I own. If Owen criticizes it, I'll kick him out.
+me than anything else I own. If Handsome criticizes it, I'll kick him out.
 Whatever this flirtation is that's going on between us will be over
 faster than it started.
 
@@ -2522,7 +2448,7 @@ He laughs. "Talk about perfect timing."
 
 I laugh at him. He's not what I initially expected when I first walked
 into his studio. I assumed artists were quiet, brooding, and emotional
-creatures. Owen actually seems very put together. He's definitely mature
+creatures. Handsome actually seems very put together. He's definitely mature
 for his age, considering he runs a successful business, but he's also
 very down-to-earth and . . .
 
@@ -2663,7 +2589,7 @@ time.
 
 I turn around and face the sink again because I don't want him to see
 how much it pleases me that he wasn't making up an excuse to leave.
-"It's not my business who calls you, Owen."
+"It's not my business who calls you, Handsome."
 
 []{#index_split_009.html#p43}I'm still facing the sink when his hands
 grip the counter on either side of me. His face moves close to the side
@@ -2709,7 +2635,7 @@ would choose his coming over tomorrow night over working for \$100 an
 hour any day. And that surprises me. A lot.
 
 He turns and heads toward the front door. "I'll see you tomorrow night,
-Auburn Mason Reed."
+Beauty Mason Reed."
 
 We're both smiling when we lock eyes for the two seconds it takes for
 him to close the door behind him. I fall forward and lay my head on my
@@ -2749,7 +2675,7 @@ can and can't use my restroom?"
 He shoots me the same grin in return. "I can't help it if I'm a little
 possessive. It was a really nice restroom."
 
-I roll my eyes and begin to close the door. "Good night, Owen."
+I roll my eyes and begin to close the door. "Good night, Handsome."
 
 []{#index_split_009.html#p44}"I'm serious," he says. "You even have
 those cute little seashell soaps. I love those."
@@ -2789,7 +2715,7 @@ if you said the code word just to make me happy or if you're really in
 danger."
 
 I laugh. "I'm fine. I'll see you when you get home." I hang up the phone
-and glance at Owen through the opening in the door. His eyebrow is
+and glance at Handsome through the opening in the door. His eyebrow is
 cocked and his head is tilted.
 
 "Your code word was *meat dress?* That's kind of morbid, isn't it?"
@@ -2806,9 +2732,9 @@ He smiles. "I had funner."
 We're both smiling, almost cheesily, until I straighten up and decide to
 close the door for good this time.
 
-"Good night, Owen."
+"Good night, Handsome."
 
-"Good night, Auburn," he says. "Thank you for not correcting my
+"Good night, Beauty," he says. "Thank you for not correcting my
 grammar."
 
 "Thank you for not killing me," I say in response.
@@ -2831,7 +2757,7 @@ door before I can shut it again. "Wait," he says, wiggling his fingers.
 through locked doors?"
 
 He dismisses my question with a shake of his head. "We're far from being
-strangers, Auburn. Give me your hand."
+strangers, Beauty. Give me your hand."
 
 I tentatively bring my fingers up and barely touch them to his. I'm not
 sure what he's doing. His eyes drop to our fingers, and he leans his
@@ -2867,20 +2793,20 @@ time. Before I scare you away," he says with a smile.
 I grin. "Good night, OMG."
 
 He slowly shakes his head back and forth while his eyes narrow
-playfully. "You're lucky I like you, Auburn Mason Reed."
+playfully. "You're lucky I like you, Beauty Mason Reed."
 
 With that, he closes the door.
 
 "Oh my God," I whisper. I think I might have a crush on that boy.
 
-"Auburn."
+"Beauty."
 
 I groan, not ready to wake up, but someone's hand is on my shoulder,
 shaking me.
 
 Rude.
 
-"Auburn, wake up." It's Emory's voice. "The police are here."
+"Beauty, wake up." It's Emory's voice. "The police are here."
 
 I immediately roll onto my side and see her standing over me. She's got
 mascara under her eyes and her blond hair is sticking out in all
@@ -2900,12 +2826,12 @@ buttoned, I reach into the closet for a shirt.
 
 Shit. I forgot she doesn't know anything about me.
 
-"It's not the police," I tell her. "It's just Trey, my brother-in-law."
+"It's not the police," I tell her. "It's just X, my brother-in-law."
 
 I can see she's still confused, and that makes sense since he's not
 really my brother-in-law. It's just easier to refer to him that way
 sometimes. I also have no idea why he's here. I open my bedroom door and
-see Trey standing in the kitchen, making himself a cup of coffee.
+see X standing in the kitchen, making himself a cup of coffee.
 
 "Is everything okay?" I ask him. He spins around and as soon as I see
 his smile, I know everything is fine. He's just here for a visit.
@@ -2915,11 +2841,11 @@ Thought I'd bring you breakfast." He holds up a sack and tosses it
 toward me on the counter. Emory walks around me and grabs the bag,
 opening it.
 
-"Is it true?" she asks, looking up at Trey. "Do cops really get all the
+"Is it true?" she asks, looking up at X. "Do cops really get all the
 free doughnuts they want?" She grabs one of the pastries and shoves it
 in her mouth while making her way toward the living room.
 
-[]{#index_split_009.html#p46}Trey is looking at her with contempt, but
+[]{#index_split_009.html#p46}X is looking at her with contempt, but
 she doesn't notice. I wonder if she's aware that she hasn't looked in a
 mirror today. I doubt she cares. I love that about her.
 
@@ -2927,7 +2853,7 @@ mirror today. I doubt she cares. I love that about her.
 confused as to why he would think it's okay to just stop by without
 notice. Especially this early in the morning. But I don't say anything,
 because I'm sure it's just me being cranky due to my late night and lack
-of sleep. "Is Lydia coming home today?"
+of sleep. "Is Y coming home today?"
 
 He shakes his head. "Tomorrow morning." He sets his cup on the bar.
 "Where were you last night?"
@@ -2944,19 +2870,19 @@ The offended look he shoots me makes me regret my comment. I blow out an
 exasperated breath and rest my arms on the bar. "I was working," I say.
 "I filled in at an art gallery for extra money."
 
-Trey is standing in the exact spot Owen was standing in last night. Trey
-and Owen are probably the same height, but for some reason Trey just
+X is standing in the exact spot Handsome was standing in last night. X
+and Handsome are probably the same height, but for some reason X just
 appears more intimidating. I don't know if it's because he's always in a
 police uniform, or if it's the hardened facial features. His dark eyes
-always seem to be frowning, whereas Owen can't seem to help smiling.
-Just thinking about Owen and the fact that I'll see him again tonight
+always seem to be frowning, whereas Handsome can't seem to help smiling.
+Just thinking about Handsome and the fact that I'll see him again tonight
 instantly puts me in a better mood.
 
 "An art gallery? Which one?"
 
 "The one on Pearl, near my work. It's called Confess."
 
-Trey's jaw tenses and he sets his cup of coffee on the counter. "I know
+X's jaw tenses and he sets his cup of coffee on the counter. "I know
 the one," he says. "Callahan Gentry's son owns that building."
 
 "Am I supposed to know who Callahan Gentry is?"
@@ -2964,12 +2890,12 @@ the one," he says. "Callahan Gentry's son owns that building."
 He shakes his head and pours his coffee in the sink. "Cal's an
 attorney," he says. "And his son is trouble."
 
-I wince at his insult, because I don't understand it. Owen is the last
-person I would associate with the word trouble. Trey grabs his keys off
+I wince at his insult, because I don't understand it. Handsome is the last
+person I would associate with the word trouble. X grabs his keys off
 the bar and begins making his way out of the kitchen. "I don't like the
 idea of you working for him."
 
-Not that Trey's opinion matters to me in any way, but I'm a little put
+Not that X's opinion matters to me in any way, but I'm a little put
 off that he even made that comment. "You don't have to worry about it,"
 I say. "I was fired last night. Not what he was looking for in an
 employee, I guess." I fail to tell him the true reason I was fired last
@@ -2979,20 +2905,20 @@ night. I'm sure that would upset him even more.
 
 I follow him to the door. "Haven't missed it yet, have I?"
 
-Trey turns to face me after he opens the door. "Well, you've also never
+X turns to face me after he opens the door. "Well, you've also never
 missed a phone call, and look what happened last night."
 
-Touché, Trey.
+Touché, X.
 
 I hate confrontation, and my attitude is going to start one if I don't
-backtrack. The last thing I need is tension with Trey or Lydia. "Sorry,"
+backtrack. The last thing I need is tension with X or Y. "Sorry,"
 I mutter. "It was a late night last night with working two jobs
 yesterday. Thank you for the breakfast. I'll be nicer next time you show
 up unannounced."
 
 He smiles and reaches up to tuck a lock of hair behind my ear. It's an
 intimate gesture, and I don't like that he feels comfortable enough to
-do it. "It's fine, Auburn." He drops his hand and steps out into the
+do it. "It's fine, Beauty." He drops his hand and steps out into the
 hall. "See you Sunday night."
 
 I close the door and lean against it. I've been getting a very different
@@ -3006,7 +2932,7 @@ comes to how we define our friendship.
 she's seated on the couch, eating her doughnut while flipping through a
 magazine.
 
-"You don't even know him," I say in Trey's defense.
+"You don't even know him," I say in X's defense.
 
 "I liked the guy you had over last night much better." She doesn't
 bother looking up from her magazine as she judges me.
@@ -3030,11 +2956,11 @@ Emory."
 
 []{#index_split_010.html}
 
-## **Owen** {#index_split_010.html#calibre_pb_9 .calibre4}
+## **Handsome** {#index_split_010.html#calibre_pb_9 .calibre4}
 
 If I were smarter, I would be at my place right now, getting dressed.
 
-If I were smarter, I'd be mentally preparing to show up at Auburn's
+If I were smarter, I'd be mentally preparing to show up at Beauty's
 apartment, since that's what I promised her I would do tonight.
 
 If I were smarter, I wouldn't be sitting here. Waiting for my father to
@@ -3069,12 +2995,12 @@ back a few inches.
 I don't even want to know what's going through his head right now. I
 just know what's going through my head, and that's nothing but a sea of
 disappointment. Not as much for my arrest as for the fact that I've let
-Auburn down. She seems to live a life where a lot of people let her down
+Beauty down. She seems to live a life where a lot of people let her down
 and I hate that I'm about to become one of them.
 
 I hate it.
 
-"Owen," my father says, requesting my attention.
+"Handsome," my father says, requesting my attention.
 
 I don't give it to him. I wait for him to finish, but he doesn't say
 anything beyond my name.
@@ -3084,7 +3010,7 @@ hell of a lot of other things he wants to say to me right now. There are
 certainly a lot of things I want to say to him, but Callahan Gentry and
 his son are not the best communicators.
 
-Not since the night Owen Gentry became Callahan Gentry's only son.
+Not since the night Handsome Gentry became Callahan Gentry's only son.
 
 That's probably the *only* day out of my entire life I wouldn't trade
 this one for. That day is the reason why I continue to do the shit I do.
@@ -3167,7 +3093,7 @@ don't want to be here, but there's nothing I can do about it.
 "Not like I have anywhere else to be," I say to him.
 
 I mean, I don't, do I? I'd already be late if I were to even show up,
-plus there's no way I could show up now and tell Auburn where I've been.
+plus there's no way I could show up now and tell Beauty where I've been.
 Or why. Besides, I was more or less warned to stay away from
 
 []{#index_split_010.html#p50}![](./index-50_1.jpg){.calibre2}
@@ -3184,7 +3110,7 @@ With those tears comes hope.
 Hope that he's reached his breaking point. Hope that this was the last
 straw. Hope that he'll finally say,
 
-"How can I help you, Owen? How can I make this better for you?"
+"How can I help you, Handsome? How can I make this better for you?"
 
 None of those things happen, though, and my hope disappears right along
 with the tears in his eyes.
@@ -3200,7 +3126,7 @@ soon as my bail cleared a few hours ago, I went straight to my studio. I
 didn't even bother going to my father's house to discuss this situation,
 because I need a little more time before I can face him.
 
-It's almost midnight now, so I know Auburn is probably asleep, or *too
+It's almost midnight now, so I know Beauty is probably asleep, or *too
 pissed off* to sleep, because I never showed up tonight like I promised
 I would. It's probably for the best though. I need to get my life
 straightened out enough for her to want to be a part of it.
@@ -3236,7 +3162,7 @@ just doing his best to keep them in.
 "Harrison," I say, leaning forward. "It's fine. It'll be fine. It's my
 first offense, so I doubt I'll get much . . ."
 
-He shakes his head. "It's *not* fine, Owen! I've been telling you to
+He shakes his head. "It's *not* fine, Handsome! I've been telling you to
 stop this shit for over a year now. I knew it would catch up with you
 and I hate being the one to say I told you so, but I fucking told you so
 about a million goddamn times."
@@ -3252,18 +3178,18 @@ longer than Harrison has.
 
 []{#index_split_011.html}
 
-## **Auburn** {#index_split_011.html#calibre_pb_10 .calibre4}
+## **Beauty** {#index_split_011.html#calibre_pb_10 .calibre4}
 
 Do you want a refill?"
 
 I smile and say, "Sure," to the waitress, even though I know I don't
 need a refill. I should just leave, but there's still a small part of me
-that hopes Lydia will show up. Surely she didn't forget.
+that hopes Y will show up. Surely she didn't forget.
 
 I debate whether or not to text her again. She's over an hour late and
 I'm sitting here, pathetically waiting, hoping I don't get stood up.
 
-Not that she's the first person to stand me up. That award goes to Owen
+Not that she's the first person to stand me up. That award goes to Handsome
 Mason Gentry.
 
 I should have known. I should have been prepared for it. That entire
@@ -3278,8 +3204,8 @@ thought maybe for once, things were going to go my way and karma was
 going to cut me some slack.
 
 As much as it hurt to realize he was full of shit, being stood up by
-Lydia hurts a little bit more than being stood up by Owen, because at
-least Owen didn't stand me up on my birthday.
+Y hurts a little bit more than being stood up by Handsome, because at
+least Handsome didn't stand me up on my birthday.
 
 How could she forget?
 
@@ -3323,7 +3249,7 @@ window and begin my confession.
 
 I met this really great guy three weeks ago. He taught me how to dance,
 reminded me of what it feels like to flirt, walked me home, made me
-smile, and then YOU'RE AN ASSHOLE, OWEN!
+smile, and then YOU'RE AN ASSHOLE, Handsome!
 
 I press the button on the end of the pen to retract it. I put it back in
 my purse. Oddly enough, getting that out on paper actually made me feel
@@ -3339,7 +3265,7 @@ building and bid it farewell.
 I turn toward my apartment and my phone sounds off. I pull it out and
 open my text.
 
-Lydia: *Sorry! I got sidetracked and it's been such a crazy day. I hope
+Y: *Sorry! I got sidetracked and it's been such a crazy day. I hope
 you didn't wait long. Heading back to* *Pasadena in the morning, but
 you'll be at dinner Sunday, right?*
 
@@ -3353,7 +3279,7 @@ I begin to put the phone back into my pocket when it sounds off again.
 Maybe she remembered it was my birthday. At least she'll feel a little
 guilty about it. Maybe I shouldn't have called her a bitch.
 
-Lydia: *Next time, remind me before I'm supposed to be there. You know I
+Y: *Next time, remind me before I'm supposed to be there. You know I
 have my hands full.*
 
 Bitch, bitch, bitch, big *huge* bitch.
@@ -3369,12 +3295,12 @@ drink. And lucky for me, I know just where to get one.
 Harrison is looking at my ID.
 
 I assume he just noticed that today is my birthday and I wasn't at all
-twenty-one when I walked in here with Owen the first time.
+twenty-one when I walked in here with Handsome the first time.
 
-"Owen made me."
+"Handsome made me."
 
-Harrison shakes his head and hands me back my ID. "Owen does a lot of
-things Owen shouldn't do." He wipes down the bar between us and tosses
+Harrison shakes his head and hands me back my ID. "Handsome does a lot of
+things Handsome shouldn't do." He wipes down the bar between us and tosses
 the rag aside, but I'm hoping he'll elaborate on that comment. "So
 what'll it be, Ms. Reed? Jack and Coke again?"
 
@@ -3388,9 +3314,9 @@ I nod.
 He turns around to make my first legally ordered alcoholic beverage. I
 hope he puts one of those tiny umbrellas in it.
 
-"Where's Owen?" he asks.
+"Where's Handsome?" he asks.
 
-I roll my eyes. "Do I look like Owen's keeper? He's probably inside
+I roll my eyes. "Do I look like Handsome's keeper? He's probably inside
 Hannah."
 
 Harrison spins around, wide-eyed. I shrug off my insult and he laughs
@@ -3401,7 +3327,7 @@ the drink. "See how you like this one."
 
 []{#index_split_011.html#p53}I bring the margarita to my lips and lick
 the salt off first, then take a sip. My eyes light up, because this is
-so much better than the shit Owen ordered for me. I nod and motion for
+so much better than the shit Handsome ordered for me. I nod and motion for
 him to go ahead and make me another one.
 
 "Why don't you finish that one first," he suggests.
@@ -3414,15 +3340,15 @@ he does what I ask. Which is a good thing, because as soon as he
 finishes making my second one, I'm ordering a third one. Because I can.
 Because it's my birthday and I'm all alone, and Portland is way on top
 of the country and I'm way down here, all the way at the bottom, and
-*Owen Mason Gentry is a huge asshole*!
+*Handsome Mason Gentry is a huge asshole*!
 
-And Lydia is a bitch.
+And Y is a bitch.
 
 []{#index_split_011.html#p54}CHAPTER EIGHT
 
 []{#index_split_012.html}
 
-## **Owen** {#index_split_012.html#calibre_pb_11 .calibre4}
+## **Handsome** {#index_split_012.html#calibre_pb_11 .calibre4}
 
 There's someone here who belongs to you."
 
@@ -3440,7 +3366,7 @@ calling?"
 There's a pause and I hear a clatter come from his end of the line. "No!
 You can't touch that! Sit down!"
 
-I pull the phone away from my ear to salvage my eardrum. "Owen, you
+I pull the phone away from my ear to salvage my eardrum. "Handsome, you
 better get your ass over here.
 
 I close in fifteen minutes and she doesn't take last call well."
@@ -3449,14 +3375,14 @@ I close in fifteen minutes and she doesn't take last call well."
 
 And then it hits me.
 
-Auburn.
+Beauty.
 
 "Shit. I'll be right there."
 
 Harrison hangs up without saying good-bye and I'm pulling a T-shirt over
 my head as I make my way downstairs.
 
-*Why are you there, Auburn? And why are you there alone?*
+*Why are you there, Beauty? And why are you there alone?*
 
 I make it to the front door and kick a few of the confessions that have
 piled in front of it out of the way. I average about ten most weekdays,
@@ -3467,11 +3393,11 @@ notice it because it has my name on it, so I pick it up.
 
 I met this really great guy three weeks ago. He taught me how to dance,
 reminded me of what it feels like to flirt, walked me home, made me
-smile, and then YOU'RE AN ASSHOLE, OWEN!
+smile, and then YOU'RE AN ASSHOLE, Handsome!
 
 PS: Your initials are so stupid.
 
-*The confessions are supposed to be anonymous, Auburn.* This isn't
+*The confessions are supposed to be anonymous, Beauty.* This isn't
 anonymous. As much as I want to laugh, her confession also reminds me of
 how much I let her down and how I'm probably the last person she wants
 to see come rescue her from a bar.
@@ -3496,7 +3422,7 @@ toward the bathroom. "Why didn't you call me sooner?"
 I knock on the restroom door but get no response. I slowly push it open
 and immediately see her feet protruding from the last stall.
 
-Shit, Auburn.
+Shit, Beauty.
 
 I rush to where she is but stop just as fast when I see she isn't passed
 out. In fact, she's wide awake.
@@ -3517,7 +3443,7 @@ She doesn't look away from me, she doesn't speak, she doesn't smile. She
 just inhales a slow breath and gives her head the slightest disappointed
 shake.
 
-"You look like shit, Owen."
+"You look like shit, Handsome."
 
 I smile, because she doesn't sound as drunk as I thought she might be.
 But she's probably right. I haven't looked in a mirror in over three
@@ -3552,7 +3478,7 @@ upset over someone who isn't me, when really it's none of my business.
 in a bar? That doesn't sound like you."
 
 Her chin immediately drops to her chest and she looks up at me through
-her lashes. "I didn't get stood up by a guy, Owen. That's very
+her lashes. "I didn't get stood up by a guy, Handsome. That's very
 presumptuous of you. And for your information, I happen to like
 drinking. I just didn't like your drink."
 
@@ -3601,13 +3527,13 @@ her so much right now. "We need to fix this shit," she mutters.
 
 She puts one hand on the wall and one on my shoulder and she pushes
 herself up. When she's standing, she reaches for my hand. "Come on,
-Owen. I'm gonna fix your shit."
+Handsome. I'm gonna fix your shit."
 
 I don't know that she's sober enough to fix anything, really. But that's
 okay, because I'm still on my moving walkway, so I'll effortlessly
 follow her anywhere she wants to go.
 
-"Let's wash our hands, Owen. The floor is gross." She walks to the sink
+"Let's wash our hands, Handsome. The floor is gross." She walks to the sink
 and squirts soap on my palm. She glances at me in the mirror and looks
 down at my hand. "Here's you some soap," she says, wiping the soap
 across my hand.
@@ -3617,7 +3543,7 @@ this interaction isn't what I was expecting tonight. Especially after
 reading her confession.
 
 We wash our hands in silence. She pulls two paper towels out and hands
-one to me. "Dry your hands, Owen."
+one to me. "Dry your hands, Handsome."
 
 I take the paper towels from her and do as she says. She's confident and
 in charge right now and I think it's best to leave it that way. Until I
@@ -3636,7 +3562,7 @@ and shut off some of the lights. He raises a brow as we pass by him.
 
 "Harrison?" she says to him, pointing a finger in his direction.
 
-"Auburn," he says flatly.
+"Beauty," he says flatly.
 
 She wags her finger and I can tell Harrison wants to laugh, but he keeps
 it in check. "You put those wonderful drinks on my tab, okay?"
@@ -3665,9 +3591,9 @@ Is it possible to hate myself more than I did three weeks ago? Yes, it
 absolutely is.
 
 She turns to me and tucks her chin in when she sees the look on my face.
-"Why do you look so sad, Owen? We're going to fix your shit, remember?"
+"Why do you look so sad, Handsome? We're going to fix your shit, remember?"
 She takes a step toward me and grabs my hand. "Bye, Harrison. I hate you
-for calling Owen."
+for calling Handsome."
 
 Harrison smiles and gives me a nervous look as if he's silently saying,
 "Good luck." I shrug and allow her to pull me behind her as we walk
@@ -3688,7 +3614,7 @@ rectify the fact that no one from Texas got her a present today. I would
 say we should go get one right now, but not while she's drunk and angry.
 
 I watch her rub her hands up the bare skin of her arms and look up at
-the sky. "I hate your Texas weather, Owen. It's dumb. It's hot during
+the sky. "I hate your Texas weather, Handsome. It's dumb. It's hot during
 the day and cold at night and unreliable the rest of the time."
 
 I want to point out that the inclusion of both day and night leaves
@@ -3721,7 +3647,7 @@ hair in a protective response.
 
 She inserts the key in the lock and sadly, the door opens with ease. She
 pushes it and motions for me to walk in first. "Lights are on the left
-by the door," she says. I turn to my left and she says, "No, Owen. The
+by the door," she says. I turn to my left and she says, "No, Handsome. The
 *other* left."
 
 I keep my smile in check and reach to the right and flip the lights on.
@@ -3750,14 +3676,14 @@ She shakes her head, disappointed, as she reaches behind her for the
 scissors. When she faces me again, her expression is focused. As soon as
 the scissors begin to come at me, I panic and try to stand up.
 
-"Owen, stop," she says, pushing my shoulders back against the chair. I
+"Handsome, stop," she says, pushing my shoulders back against the chair. I
 try to gently brush her aside with my arm so I can stand, but she shoves
 me back in the chair again. The scissors are still in her left hand, and
 I know it's not intentional, but they're a little too close to my throat
 for comfort. Her hands are on my chest and I can tell I just made her
 angry with my failed attempt at escaping.
 
-"You need a haircut, Owen," she says. "It's okay. I won't charge you, I
+"You need a haircut, Handsome," she says. "It's okay. I won't charge you, I
 need the practice." She brings one of her legs up and presses her knee
 onto my thigh, then brings the other leg up and does the same.
 
@@ -3782,7 +3708,7 @@ snipping at my hair. I can honestly say I've never had my hair cut quite
 like this before. They aren't as accommodating at the barbershop.
 
 I can feel the scissors sawing through my hair and she huffs. "Your hair
-is really thick, Owen." She says it like it's my fault and it's
+is really thick, Handsome." She says it like it's my fault and it's
 irritating her.
 
 "Aren't you supposed to wet it first?"
@@ -3800,16 +3726,16 @@ do to stop them, since I'm not sure what started them.
 
 "I forgot to wet it," she says with a defeated pout. She begins to shake
 her head back and forth. "I'm the worst hairdresser in the whole world,
-Owen."
+Handsome."
 
 And now she's crying. She brings her hands up to her face, attempting to
 cover her tears, or her embarrassment, or both. I lean forward and pull
-her hands away. "Auburn."
+her hands away. "Beauty."
 
 She won't open her eyes to look at me. She keeps her head tucked down
 and she shakes it, refusing to answer me.
 
-"Auburn," I say again, this time raising my hands to her cheeks. I hold
+"Beauty," I say again, this time raising my hands to her cheeks. I hold
 her face in my hands, and I'm mesmerized by how soft she feels. Like a
 combination of silk and satin and sin, pressing against my palms.
 
@@ -3818,7 +3744,7 @@ up so bad. I hate that I don't know how to fix it.
 
 I pull her toward me and surprisingly, she lets me. Her arms are still
 at her sides, but her face is buried against my neck now, and why did I
-fuck this up, Auburn?
+fuck this up, Beauty?
 
 I brush my hand over the back of her head and move my lips to her ear. I
 need her to forgive me, but I don't know if she can do that without an
@@ -3841,7 +3767,7 @@ She turns her head to the left in an effort to remove my hand from
 around the back of her head. I pull it away and she grips the arms of
 the chair and pushes herself out of it.
 
-"Did you get my confession, Owen?"
+"Did you get my confession, Handsome?"
 
 Her voice is firm, void of the tears that were consuming her a few
 moments ago. When she stands, she wipes her eyes with her fingers.
@@ -3863,7 +3789,7 @@ well."
 
 []{#index_split_013.html}
 
-## **Auburn** {#index_split_013.html#calibre_pb_12 .calibre4}
+## **Beauty** {#index_split_013.html#calibre_pb_12 .calibre4}
 
 I have four younger siblings ranging in age from six to twelve years
 old. My parents had me when they were still in high school and waited
@@ -3900,27 +3826,27 @@ scared to move, so I keep my head completely still and slowly move my
 eyes around the room. I see the kitchen, the bathroom door, the
 stairwell leading down to the studio.
 
-I'm in Owen's apartment.
+I'm in Handsome's apartment.
 
 Why?
 
-I'm in Owen's big, comfortable bed.
+I'm in Handsome's big, comfortable bed.
 
 *Why?*
 
-I immediately turn and look down at the bed, but Owen isn't in it, thank
+I immediately turn and look down at the bed, but Handsome isn't in it, thank
 God. The next thing I do is check my clothes. I'm still fully dressed,
 thank God.
 
 Think, think, think.
 
-Why are you here, Auburn? Why does your head feel like someone used it
+Why are you here, Beauty? Why does your head feel like someone used it
 as a trampoline all night?
 
 It comes back to me, slowly. First, I remember being stood up. *Bitch.*
 I remember Harrison. I remember running to the bathroom after he
-betrayed me by calling Owen. *I hate Harrison.* I also remember being at
-the salon and . . . Oh, God. Really, Auburn?
+betrayed me by calling Handsome. *I hate Harrison.* I also remember being at
+the salon and . . . Oh, God. Really, Beauty?
 
 I was in his lap. In his lap, cutting his damn hair.
 
@@ -3934,7 +3860,7 @@ I quietly slip out of it and head toward the restroom. I close the door
 behind me and immediately begin looking through drawers in order to
 hopefully find an unused toothbrush, but I come up empty-handed.
 Instead, I use my finger, some toothpaste, and an ungodly amount of
-amazing wintergreen mouthwash. Owen has great taste in bathroom
+amazing wintergreen mouthwash. Handsome has great taste in bathroom
 products, that's for sure.
 
 Where is he, anyway?
@@ -3943,17 +3869,17 @@ Once I'm finished in the restroom, I search for my shoes and find my
 Toms at the foot of his bed. I could have sworn I was in heels at some
 point last night. Yep, definitely never drinking again.
 
-I make my way to the stairs, hoping Owen isn't in the studio. He doesn't
+I make my way to the stairs, hoping Handsome isn't in the studio. He doesn't
 appear to be here, so maybe he left to avoid having to face me once I
 woke up. He obviously has his reasons for not showing up, so I doubt
 he's changed his mind about how he feels. Which means this is probably
 the perfect opportunity to get the hell out of here and never come back.
 
-"You can't keep avoiding me, Owen. We need to talk about this before
+"You can't keep avoiding me, Handsome. We need to talk about this before
 Monday."
 
 I pause at the foot of the stairs and press my back against the wall.
-Shit. Owen is still here, and he's got company. Why, why, why? I just
+Shit. Handsome is still here, and he's got company. Why, why, why? I just
 want to leave.
 
 "I know what my options are, Dad."
@@ -3969,7 +3895,7 @@ the footsteps fade again.
 Whoever is walking, they're just pacing back and forth. After several
 back-and-forths, they come to a stop.
 
-"I need to prepare to shut down the studio," Owen says. "It might be a
+"I need to prepare to shut down the studio," Handsome says. "It might be a
 few months before I can open it again, so I really just want to focus on
 that today."
 
@@ -3982,31 +3908,31 @@ his father says angrily.
 
 More pacing.
 
-"This studio is the *only* thing I'm worried about right now," Owen says
+"This studio is the *only* thing I'm worried about right now," Handsome says
 loudly. He sounds even angrier than his father. The pacing stops.
 
 His father sighs so heavily I could swear it echoes across the studio.
-There's a long pause before he speaks again. "You have options, Owen.
+There's a long pause before he speaks again. "You have options, Handsome.
 I'm only trying to help you."
 
 I shouldn't be listening to this. I'm not the type of person to invade
 someone's privacy and I feel guilty for doing it. But for the life of
 me, I can't make myself walk back up the stairs.
 
-"You're trying to help me?" Owen says, laughing in disbelief. He's
+"You're trying to help me?" Handsome says, laughing in disbelief. He's
 obviously not pleased with what his father is saying. Or failing to say.
 "I want you to leave, Dad."
 
 My heart skips an entire beat. I can feel it in my throat. My stomach is
 telling me to find an alternate escape route.
 
-"Owen---"
+"Handsome---"
 
 *"Leave!"*
 
 I squeeze my eyes shut. I don't know who to feel sorry for right now,
-Owen or his father. I can't tell what they're arguing about and of
-course it's none of my business, but if I'm about to have to face Owen,
+Handsome or his father. I can't tell what they're arguing about and of
+course it's none of my business, but if I'm about to have to face Handsome,
 I want to be prepared for whatever mood he's going to be in.
 
 []{#index_split_013.html#p62}Footsteps. I hear footsteps again, but some
@@ -4042,7 +3968,7 @@ spend the day here with him.
 I shrug, not really knowing what to say in response. "I just . . . I
 woke up and . . . I want to leave."
 
-Owen reaches his hand around to my lower back and urges me up the
+Handsome reaches his hand around to my lower back and urges me up the
 stairs. "You aren't going anywhere," he says.
 
 He tries to walk me up the stairs with him, but I push his hand off of
@@ -4063,7 +3989,7 @@ sorry."
 
 I would say we're even now. Destroying hair as beautiful as his should
 definitely make up for the asshole move he made three weeks ago. Now if
-I could just get my hands on Lydia's hair, I'd feel a whole lot better.
+I could just get my hands on Y's hair, I'd feel a whole lot better.
 
 He slides his cap back on his head and begins walking up the stairs.
 "Mind if we go now?"
@@ -4077,7 +4003,7 @@ weekend to celebrate. I've been living with her for a month now, so if
 she hasn't noticed already, she'll soon discover that I have no life and
 don't need special "recovery days" reserved on the calendar.
 
-I realize I've been paused on the steps and Owen is upstairs, so I make
+I realize I've been paused on the steps and Handsome is upstairs, so I make
 my way back up to his apartment. When I reach the top of the stairs, my
 feet stop moving again. He's in the process of changing his shirt. His
 back is to me, and he's pulling his paint-splattered T-shirt off over
@@ -4109,7 +4035,7 @@ creating such an impeccable son.
 
 I clear my throat. "Yeah, we can go now. I don't have plans."
 
-Way to appear more pathetic, Auburn. Admit you have nothing to do on a
+Way to appear more pathetic, Beauty. Admit you have nothing to do on a
 Saturday after ogling his half-naked body. Real attractive.
 
 He picks the baseball cap up and puts it back on before stepping into
@@ -4126,7 +4052,7 @@ that's bright."
 If this is a hangover, I have no idea how anyone could become an
 alcoholic.
 
-Owen closes the door and takes a few steps toward me. "Here," he says.
+Handsome closes the door and takes a few steps toward me. "Here," he says.
 He places his cap on my head and pulls it down close to my eyes. "That
 should help."
 
@@ -4135,12 +4061,12 @@ me smile, despite the fact that my head hates me for moving any facial
 muscles. I lift my hand and adjust the hat, pulling it down a little
 more. "Thank you."
 
-Owen opens the door, and I look at my feet to avoid the assault from the
+Handsome opens the door, and I look at my feet to avoid the assault from the
 sun. I step outside and wait for him to lock it, and then we begin
 walking. Luckily, we're walking in the opposite direction of the sun, so
 I'm able to look up and pay attention to where we're going.
 
-"How are you feeling?" Owen asks.
+"How are you feeling?" Handsome asks.
 
 It takes me about six steps to answer him. "Confused," I say. "Why in
 the world do people drink if it makes them feel like this the next day?"
@@ -4156,7 +4082,7 @@ He's quiet for eight steps. Nine. Ten. Eleven.
 
 "I guess that would depend on the reality you're trying to escape."
 
-That's deep, Owen.
+That's deep, Handsome.
 
 I would think my reality is pretty bad, but definitely not bad enough to
 endure this every morning.
@@ -4183,12 +4109,12 @@ he's going with his question.
 
 "What you were trying to escape last night," he says, glancing at me.
 
-I shake my head. "No, Owen. I don't." I look at him this time, even
+I shake my head. "No, Handsome. I don't." I look at him this time, even
 though it hurts my head to do so. "You want to talk about why you're
 shutting down the studio?"
 
 My question catches him by surprise. I can see it in his eyes before he
-looks away. "No, Auburn. I don't."
+looks away. "No, Beauty. I don't."
 
 We both stop walking when we reach my salon. I put my hand on the door
 and take his cap off my head. I place it back on top of his head, even
@@ -4209,16 +4135,16 @@ code word.
 Before she has the chance to yell at me, I offer up an apology as I pass
 her station. "Sorry I didn't call last night," I say quietly.
 
-She glances at Owen trailing behind me. "No worries. Someone made sure I
+She glances at Handsome trailing behind me. "No worries. Someone made sure I
 knew you were alive."
 
-I immediately turn and look at Owen, and it's obvious with his shrug
+I immediately turn and look at Handsome, and it's obvious with his shrug
 that he's the one responsible for Emory being notified. I'm not sure if
 I like this, because it's just another considerate thing of him to do,
 which makes it even harder to stay mad at him.
 
 When we reach the back room, all the sinks are empty, so I walk to the
-farthest one. I adjust the height of it and then motion for Owen to sit.
+farthest one. I adjust the height of it and then motion for Handsome to sit.
 I adjust the temperature of the water and watch as he leans his head
 back into the groove of the sink. I keep my focus trained on anything
 but his face while I begin to wet his hair. He keeps his eyes on me the
@@ -4269,7 +4195,7 @@ not being nearly as gentle as I should be.
 I think I changed my mind . . . I'm mad now.
 
 He shakes his head and sits straight up, turning around to face me.
-"That's not what I meant, Auburn." Water is dripping down the side of
+"That's not what I meant, Beauty." Water is dripping down the side of
 his face. Down his neck. "I meant that I didn't disappear on you because
 of my art. It wasn't that type of situation. I don't want you to think I
 didn't want to come back, because I did."
@@ -4313,9 +4239,9 @@ just dumped, and I don't even have a boyfriend.
 "You're moving?" Emory asks.
 
 I spin around, and she's walking a client to one of the sinks, staring
-at Owen, waiting for an answer.
+at Handsome, waiting for an answer.
 
-I face Owen again and can see that this moment of truth is over for now.
+I face Handsome again and can see that this moment of truth is over for now.
 I walk away from him and head out of the room, toward my station. He
 follows quietly.
 
@@ -4333,14 +4259,14 @@ alleviates the heaviness of what was happening back in the other room.
 He smiles up at me. "It was your birthday. I would have done anything
 you asked."
 
-[]{#index_split_013.html#p66}Flirtatious Owen is back, and I both love
+[]{#index_split_013.html#p66}Flirtatious Handsome is back, and I both love
 it and hate it. I take a step away from him to study his hair.
 
 When I'm positive I know how to fix it, I turn around and grab the
 scissors and comb, which are right where they're supposed to be. I
 remember dropping them on the floor last night, and it occurs to me that
 Emory more than likely walked into a mess this morning. I didn't sweep
-up what I did cut of Owen's hair before we left the salon, but it's
+up what I did cut of Handsome's hair before we left the salon, but it's
 gone, so I'll have to thank her later.
 
 I begin cutting his hair, and I do my best to focus on that and not so
@@ -4349,11 +4275,11 @@ moment, Emory returned to her station. She's now seated in her own salon
 chair, watching us. She kicks off the cabinet with her foot and begins
 spinning.
 
-"Are you moving forever or just for a little while?" Emory asks. Owen
+"Are you moving forever or just for a little while?" Emory asks. Handsome
 looks in my direction and raises an eyebrow.
 
 "Oh," I say, forgetting they haven't been formally introduced yet. I
-point to Emory. "Owen, this is Emory. My strange roommate."
+point to Emory. "Handsome, this is Emory. My strange roommate."
 
 He nods slightly and looks in her direction without turning too much. I
 think he's nervous I'll mess his hair up even more, so he's being as
@@ -4367,7 +4293,7 @@ My eyes grow wide and my head swings in her direction. "Emory!"
 
 I can't believe she just said that.
 
-Owen slowly turns his attention back to me and cocks an eyebrow. "Other
+Handsome slowly turns his attention back to me and cocks an eyebrow. "Other
 guy?"
 
 I shake my head and wave her off. "She's misinformed. There is no other
@@ -4375,11 +4301,11 @@ guy." I glare at her. "There can't be another guy when there's not even
 a guy."
 
 "Oh, please." She catches the cabinet with her foot and stops spinning.
-She points to Owen. "He's a guy. A guy you apparently spent the night
+She points to Handsome. "He's a guy. A guy you apparently spent the night
 with last night. A guy I think is a lot nicer than the other guy, and a
 guy I think you're sad is moving."
 
-What is wrong with this girl? I can feel Owen staring at me, but I'm too
+What is wrong with this girl? I can feel Handsome staring at me, but I'm too
 embarrassed to look at him.
 
 I glare at Emory again instead. "I was actually beginning to respect you
@@ -4393,26 +4319,26 @@ fall in love, but now he has to move and you're sad. But you don't have
 to be sad because thanks to me, you now know he's only moving for a few
 months. Not forever. Just don't give in to the other guy first."
 
-Owen is laughing, but I'm not. I grab the blow dryer to drown out her
+Handsome is laughing, but I'm not. I grab the blow dryer to drown out her
 words and I finish styling his now-short hair, which actually looks
 really good. His eyes stand out even more. A lot more. They look
 brighter. So much so that I'm finding it really hard not to stare at
 them.
 
 I turn off the blow dryer and Emory immediately begins speaking again.
-"So when are you moving, Owen?"
+"So when are you moving, Handsome?"
 
 He stares at me when he answers her. "Monday."
 
 Emory slaps the arm of the chair. "That's perfect timing," she says.
-"Auburn is off today and tomorrow. You guys can spend the whole weekend
+"Beauty is off today and tomorrow. You guys can spend the whole weekend
 together."
 
 I don't tell her to shut up, because I know it wouldn't stop her. I step
-behind Owen and untie the smock wrapped around him and then shove it
+behind Handsome and untie the smock wrapped around him and then shove it
 into a drawer, all the while giving her a death stare.
 
-"I actually like that idea," Owen says.
+"I actually like that idea," Handsome says.
 
 His voice makes me fear for the safety of the world, because I'm
 single-handedly depleting the oxygen supply with all the deep breaths I
@@ -4422,16 +4348,16 @@ forward in the salon chair, staring at my reflection.
 []{#index_split_013.html#p67}He wants to spend the weekend with me? Hell
 no. If that happens, then it means other things will happen and I don't
 know if I'm ready for other things yet. Besides, I'll be busy with . . .
-Crap. I'm not busy at all. This is the weekend Lydia goes to Pasadena.
+Crap. I'm not busy at all. This is the weekend Y goes to Pasadena.
 There goes that excuse.
 
 "Look at her trying to come up with excuses," Emory says, amused.
 
-They're both staring at me now, waiting on me to respond. I grab Owen's
+They're both staring at me now, waiting on me to respond. I grab Handsome's
 hat and put it on my head and walk straight for the front door. I don't
-owe Owen a weekend and I definitely don't owe Emory a sideshow. I swing
+owe Handsome a weekend and I definitely don't owe Emory a sideshow. I swing
 open the door and begin walking in the direction of my apartment, which
-also happens to be the direction of Owen's studio, so I'm not surprised
+also happens to be the direction of Handsome's studio, so I'm not surprised
 when he appears next to me.
 
 Our steps fall into sync, and I begin to count them. I wonder if we'll
@@ -4441,9 +4367,9 @@ Thirteen, fourteen, fifteen . . .
 
 "What are you thinking?" he asks quietly.
 
-I stop counting our steps, because I'm not walking anymore. Owen isn't
-walking either, because Owen is standing directly in front of me,
-looking at me with those big, noticeable Owen-eyes this haircut just
+I stop counting our steps, because I'm not walking anymore. Handsome isn't
+walking either, because Handsome is standing directly in front of me,
+looking at me with those big, noticeable Handsome-eyes this haircut just
 created.
 
 "I'm not spending the weekend with you. I can't believe you would even
@@ -4517,12 +4443,12 @@ one of the worst Mondays I've had in a long time.
 If I spend the weekend with him, it'll feel just like how drinking went
 for me last night. It'll be fun and exciting while it's happening and
 I'll forget about everything else while I'm with him, but then Monday
-will come. He'll move and I'll have an Owen hangover that'll be so much
-worse than the Owen hangover I'll have if I would just walk away from
+will come. He'll move and I'll have an Handsome hangover that'll be so much
+worse than the Handsome hangover I'll have if I would just walk away from
 him right now.
 
 He opens the door to his studio and a blast of cool air surrounds me,
-luring me in. I look inside and then at Owen. He can see the
+luring me in. I look inside and then at Handsome. He can see the
 apprehension in my eyes and he reaches down for my hand. He walks me
 into the studio and for some reason, I don't resist. The door closes
 behind us and we're engulfed by the darkness.
@@ -4537,7 +4463,7 @@ rain.
 that's making you doubt this? Or is it just the thought of spending the
 weekend with me in particular?"
 
-"I'm not scared because it's you, Owen. I'm *considering* it because
+"I'm not scared because it's you, Handsome. I'm *considering* it because
 it's you."
 
 He takes a step back and my eyes have adjusted enough to the darkness
@@ -4550,7 +4476,7 @@ go from there?"
 He laughs at my suggestion, as if he thinks it's silly that I wouldn't
 want to stay the entire weekend after spending the day with him.
 
-"That's cute, Auburn," he says. "But okay."
+"That's cute, Beauty," he says. "But okay."
 
 His grin is huge when he pulls me to him. He wraps his arms around me
 and lifts me off the floor, squeezing the breath out of me. He sets me
@@ -4566,7 +4492,7 @@ shopping."
 
 []{#index_split_014.html}
 
-## **Owen** {#index_split_014.html#calibre_pb_13 .calibre4}
+## **Handsome** {#index_split_014.html#calibre_pb_13 .calibre4}
 
 I'm losing track of the lies I'm telling her, and lying to someone like
 her isn't normally something I would do. But I didn't know how to tell
@@ -4576,7 +4502,7 @@ Monday. And after my hearing, I'll be in either jail or rehab, depending
 on who gets his way. Me or Callahan Gentry.
 
 When my father stopped by the studio this morning, I was careful not to
-say too much because I knew Auburn might be listening. But keeping my
+say too much because I knew Beauty might be listening. But keeping my
 cool was harder than I thought it would be. I just wanted him to see
 what this is doing to me. I wanted to grab his hand and pull him up the
 stairs and point down at her, sleeping on my bed. I wanted to say, "Look
@@ -4586,7 +4512,7 @@ Instead, I did what I always do. I allowed the memories of my mother and
 my brother to talk me out of standing up to him. They're my excuse.
 They're his excuse. They've been our excuse for the last several years,
 and I'm afraid if I don't find a way to stop using that night as my
-excuse, then Callahan and Owen Gentry will never be father and son
+excuse, then Callahan and Handsome Gentry will never be father and son
 again.
 
 Nothing has made me want to stop this way of life like she has, though.
@@ -4596,7 +4522,7 @@ I feel when I'm with her. I've never felt like I had purpose like I feel
 when I'm with her. I think about the first words I said to her when she
 showed up at my door. "Are you here to save me?"
 
-*Because are you, Auburn?* It sure feels that way, and it's been a long
+*Because are you, Beauty?* It sure feels that way, and it's been a long
 time since I've felt any semblance of hope.
 
 "Where are you going?" she asks me.
@@ -4629,7 +4555,7 @@ that I know she wouldn't let me hold her hand if she knew the truth
 makes me regret ever having lied to her in the first place. But the
 longer I wait to admit the truth, the harder it becomes.
 
-"Auburn, I don't really want to answer that question, okay?"
+"Beauty, I don't really want to answer that question, okay?"
 
 I continue to stare at my feet, not wanting her to see in my face that I
 think she's crazy for agreeing to spend the weekend with me, because she
@@ -4653,7 +4579,7 @@ life. Not right now, anyway.
 "That's fair," I say, finally able to look at her again.
 
 She smiles and squeezes my hand again, and I can't fucking take how
-beautiful you look right now, Auburn. Free of worry, free of anger, free
+beautiful you look right now, Beauty. Free of worry, free of anger, free
 of guilt. The wind blows a piece of her hair across her mouth and she
 pulls it away with her fingertips.
 
@@ -4749,7 +4675,7 @@ She jumps a little and says, "Or jewelry."
 
 Oh, shit. Jewelry is close to electronics. This may be the most
 expensive birthday present I've ever bought. She lets go of my hand and
-grabs the end of the cart, pulling it faster. "Hurry up, Owen."
+grabs the end of the cart, pulling it faster. "Hurry up, Handsome."
 
 If I knew birthday presents made her this excited, I would have bought
 her one the day I met her.
@@ -4787,7 +4713,7 @@ Two days.
 
 ![](./index-72_2.jpg){.calibre2}
 
-*That won't be enough for me, Auburn.* I can already tell. And whoever's
+*That won't be enough for me, Beauty.* I can already tell. And whoever's
 favorite color is blue won't stand a chance in this tent, because I'm
 about to make sure that the only thing she ever thinks about when she
 sees a tent again is Oh My God.
@@ -4809,7 +4735,7 @@ can tell that I don't want her to go home, but I'm trying to hide my
 disappointment. When I get into the cab I grab her hand and close the
 door. She tells the cab driver her address.
 
-I'm looking out the window when I feel her squeeze my hand. "Owen?"
+I'm looking out the window when I feel her squeeze my hand. "Handsome?"
 
 I face her and her smile is so sweet, it makes my jaw ache.
 
@@ -4822,7 +4748,7 @@ back at me for standing her up.
 
 She can still see the hesitation in my eyes, so she laughs.
 
-"Owen Mason Gentry," she says, pushing the tent out of her lap and onto
+"Handsome Mason Gentry," she says, pushing the tent out of her lap and onto
 the seat next to her. She slides onto my lap and I grab her waist, not
 at all sure where she's going with this, but not really concerned enough
 to stop it. She looks me in the eyes while holding on to both sides of
@@ -4838,7 +4764,7 @@ And impossible.
 "I'm the queen of rhyming," she says with a grin. "It's all about the
 timing." Her hands drop to my chest and she looks up at the roof of the
 car for a second, contemplating her next line before dropping her gaze
-to mine again. "So trust me, Owen. My desire for you is growin'."
+to mine again. "So trust me, Handsome. My desire for you is growin'."
 
 She's trying to be seductive, and it's working, but she also can't stop
 laughing at herself, which is even better.
@@ -4846,13 +4772,13 @@ laughing at herself, which is even better.
 The cab comes to a stop in front of her apartment. She starts to reach
 for the tent, but I grab her face and pull her back to me, moving my
 lips to her ear. "So go take your shower. Come back over in an hour.
-Then you, Auburn Mason Reed, I will completely devour."
+Then you, Beauty Mason Reed, I will completely devour."
 
 When I pull back and look at her, her smile is gone. She swallows
 dramatically and her reaction to my words makes me grin. I push open the
 back door and she breaks out of her trance.
 
-"You're such a one-upper, Owen." She leans across the seat and reaches
+"You're such a one-upper, Handsome." She leans across the seat and reaches
 for her tent. After she exits the cab, I smile at her and she smiles at
 me, but neither of us tells the other good-bye. I'm only saying good-bye
 to her once, and that won't be until Monday morning.
@@ -4882,14 +4808,14 @@ show up at her place. *Shit.*
 I quickly turn, and Emory is standing in the doorway, staring at me.
 She's holding her purse in one hand and her keys in the other.
 
-"Is Auburn still here?"
+"Is Beauty still here?"
 
 Emory nods and holds the door open wider. "She's in her room. She just
 got out of the shower."
 
 I hesitate, not feeling comfortable entering her apartment without her
 knowing. Emory can see the hesitation on my face, so she leans back into
-the apartment. "Auburn! That guy you should totally sleep with is here!
+the apartment. "Beauty! That guy you should totally sleep with is here!
 Not the cop, the other one!"
 
 The cop.
@@ -4898,7 +4824,7 @@ Emory faces me again and nods her head like she's saying you're welcome.
 I would say I like her, but every time she speaks, she's bringing up the
 "other" guy. I wonder if he's the one who likes the color blue.
 
-I hear Auburn groan from inside the apartment. "I swear to God, Emory.
+I hear Beauty groan from inside the apartment. "I swear to God, Emory.
 You need to take a class on social skills." She appears in the doorway
 and Emory ducks out, heading for the exit. Her hair is damp, and she's
 changed clothes. She's still in jeans and a simple top, but they're
@@ -4915,7 +4841,7 @@ tosses it on the bar and turns and looks at me expectantly.
 
 "I was bored," I say. "I thought I'd walk with you to my studio."
 
-Her lips curl up into a grin. "You're way too into me, Owen. Monday
+Her lips curl up into a grin. "You're way too into me, Handsome. Monday
 won't be good for you."
 
 She says this like she's kidding, but she has no idea how right she is.
@@ -4958,7 +4884,7 @@ I'm too big for the tent and my feet hang out of it, but so do hers.
 "I think you bought a tent for fictional characters."
 
 She shakes her head and lifts up onto her elbow. "I didn't buy it; you
-bought it. And it's a kid tent, Owen. Of course we don't fit."
+bought it. And it's a kid tent, Handsome. Of course we don't fit."
 
 Her eyes move to the zipper hanging from the top of the tent. "Look."
 She grabs it and begins zipping. A net lowers from the top and she
@@ -4973,7 +4899,7 @@ She narrows her eyes and lifts her finger, pointing at me. "I think it's
 safe to say you owe the world a few more confessions of your own."
 
 I lift my hand and touch her finger through the mesh. She opens up her
-palm and presses it against mine. "We could be here all night, Auburn. I
+palm and presses it against mine. "We could be here all night, Beauty. I
 have a lot of confessions."
 
 I could tell her how I know her. Make her realize why I have this
@@ -5019,7 +4945,7 @@ Now you have four."
 I look down at my screen and read her contact. I laugh when I see the
 name she entered for herself.
 
-Auburn Mason-is-the-best-middle-name Reed.
+Beauty Mason-is-the-best-middle-name Reed.
 
 I slide my phone back in my pocket and touch her hand against the mesh
 again. "Your turn," I say to her.
@@ -5049,7 +4975,7 @@ to get that. Wait here." She immediately climbs out of the tent, and I
 roll onto my back and exhale. In a matter of seconds, she's back in her
 room and kneeling down in front of the tent.
 
-"Owen."
+"Handsome."
 
 Her voice is frantic, and I lift up on my elbows as she pokes her head
 inside. Her eyes are full of worry. "I have to get the door, but please
@@ -5064,7 +4990,7 @@ and listen, aware that I'm about to get one of her confessions, even
 though she doesn't quite seem ready to share it with me.
 
 I hear the front door open and the first thing I hear is a child's
-voice. "Mommy, look! Look what Nana Lydia bought me."
+voice. "Mommy, look! Look what Nana Y bought me."
 
 And then I hear her respond. "Wow. That's exactly the one you wanted."
 
@@ -5073,16 +4999,16 @@ Did he just call you Mommy?
 I hear feet shuffling across the floor. I hear a woman's voice say, "I
 know this is last-minute, but we were supposed to leave for Pasadena
 hours ago. However, my mother-in-law was admitted to the hospital and
-Trey is on duty---"
+X is on duty---"
 
-"Oh no, Lydia," Auburn interrupts.
+"Oh no, Y," Beauty interrupts.
 
 "Oh, she's fine. Diabetic issues again, which wouldn't happen if she'd
 just take care of herself like I tell her. But she doesn't, and then
 expects the entire family to give up their plans in order to take care
 of her."
 
-I hear a doorknob turning. "AJ, no," I hear Auburn say. "Stay out of
+I hear a doorknob turning. "AJ, no," I hear Beauty say. "Stay out of
 Mommy's room."
 
 "Anyway," the woman says, "I have to take some things to her but they
@@ -5099,7 +5025,7 @@ notices AJ is opening her bedroom door again.
 
 "I'll pick him up later tonight," the woman says.
 
-"He can spend the night," Auburn replies, hopeful. "I'll bring him back
+"He can spend the night," Beauty replies, hopeful. "I'll bring him back
 in the morning."
 
 Her bedroom door is open now and a little boy falls to his knees
@@ -5112,12 +5038,12 @@ I bring my finger up to my mouth. "Shhh."
 
 []{#index_split_014.html#p76}He grins and crawls inside the tent. He
 looks to be about four or five years old, and his eyes aren't green like
-Auburn's. They're all different colors. Browns and grays and greens.
+Beauty's. They're all different colors. Browns and grays and greens.
 Like a canvas.
 
 He doesn't have her unique shade of hair color, as his is dark brown.
 I'm assuming he gets that from his father, but I still see a lot of
-Auburn in him. Mostly in his expression, and how he seems so curious.
+Beauty in him. Mostly in his expression, and how he seems so curious.
 
 "Is the tent a secret?" he asks.
 
@@ -5136,12 +5062,12 @@ He grins. "I want to be strong."
 I'm about to tell him to go back to the living room before any attention
 is brought to me, but I can hear the opening of the bedroom door.
 
-"AJ, come give Nana Lydia a hug," the woman says. Her footsteps grow
+"AJ, come give Nana Y a hug," the woman says. Her footsteps grow
 louder and AJ's eyes grow wide.
 
-"Lydia, wait," I hear Auburn say to her with panic in her voice. But she
+"Y, wait," I hear Beauty say to her with panic in her voice. But she
 says it a second too late, because I don't have time to pull my feet
-inside the tent before Lydia walks into the room.
+inside the tent before Y walks into the room.
 
 I can see her steps come to an immediate halt. I don't have to see her
 face to know that she's not very happy about the fact that AJ is in this
@@ -5150,24 +5076,24 @@ tent right now.
 "AJ," her voice is firm. "Come out of the tent, sweetie."
 
 AJ grins at me and puts his finger to his mouth. "I'm not in a tent,
-Nana Lydia. There's no tent in here."
+Nana Y. There's no tent in here."
 
-"Lydia, I can explain," Auburn says, bending down. She motions for AJ to
+"Y, I can explain," Beauty says, bending down. She motions for AJ to
 come out of the tent, and her eyes only meet mine for a second. "He's
 just a friend. He was helping me put up this tent for AJ."
 
-"AJ, let's go, honey." Lydia grabs his hand, pulling him out of the
+"AJ, let's go, honey." Y grabs his hand, pulling him out of the
 tent. "You may be okay with allowing your son to be around complete
 strangers, but I'm not."
 
-I can see the disappointment wash over Auburn. It washes over AJ, too,
-when he realizes Lydia isn't letting him stay. I follow after him,
+I can see the disappointment wash over Beauty. It washes over AJ, too,
+when he realizes Y isn't letting him stay. I follow after him,
 crawling out of the tent, standing up. "It's fine, I'll go," I say. "We
 just finished setting it up for him."
 
-Lydia looks me up and down, unimpressed with whatever she thinks she
+Y looks me up and down, unimpressed with whatever she thinks she
 sees. I want to eye her the same way, but I don't want to do anything to
-make this worse for Auburn. When I get a good look at her, I realize
+make this worse for Beauty. When I get a good look at her, I realize
 I've seen her before. It's been a while, but she hasn't changed a bit,
 other than having a little more gray in her straight, black hair. She
 still looks just as stoic and intimidating as she did all those years
@@ -5177,32 +5103,32 @@ She faces AJ.
 
 "AJ, get your toy. We need to go."
 
-Auburn follows Lydia out of the room. "Lydia, please." She waves her
+Beauty follows Y out of the room. "Y, please." She waves her
 hand in my direction. "He's leaving. It'll just be me and AJ here, I
 promise."
 
-Lydia's hand pauses on the front door, and she turns to face Auburn. She
-releases a quick sigh. "You can see him Sunday night, Auburn. Really,
+Y's hand pauses on the front door, and she turns to face Beauty. She
+releases a quick sigh. "You can see him Sunday night, Beauty. Really,
 it's fine. I should have known not to stop by unannounced."
 
-She looks over Auburn's shoulder to AJ. "Tell your mother good-bye, AJ."
+She looks over Beauty's shoulder to AJ. "Tell your mother good-bye, AJ."
 
-I can see Auburn grimace and then just as fast, her frown turns into a
+I can see Beauty grimace and then just as fast, her frown turns into a
 smile as she turns around and kneels down in front of AJ. She pulls him
-to her and hugs him. "I'm sorry, but you're gonna go with Nana Lydia
+to her and hugs him. "I'm sorry, but you're gonna go with Nana Y
 tonight, okay?" She pulls away from him and brushes her hand through his
 hair. "I'll see you Sunday night."
 
 "But I want to stay here," he says with genuine disappointment.
 
-[]{#index_split_014.html#p77}Auburn tries to hide it with her smile, but
+[]{#index_split_014.html#p77}Beauty tries to hide it with her smile, but
 I can see how his words have gutted her. She ruffles his hair and says,
 "Another night, okay? Mommy has to get up really early and work tomorrow
 and you won't have any fun if all we do is go to sleep."
 
 "It'll be fun," he says. He points toward the bedroom. "You have a tent
 and we could sleep in---" AJ's eyes cut to mine and he realizes he just
-mentioned the secret tent. He looks back at Auburn and shakes his head.
+mentioned the secret tent. He looks back at Beauty and shakes his head.
 "Never mind, you don't have a tent. I was wrong, you don't."
 
 As shitty as I feel about what's happening right now, the kid makes me
@@ -5210,16 +5136,16 @@ smile.
 
 "AJ, let's go."
 
-Auburn gives him another tight hug and whispers, "I love you. I'll love
+Beauty gives him another tight hug and whispers, "I love you. I'll love
 you forever." She kisses his forehead and he kisses her cheek before
-taking Lydia's hand. Auburn doesn't even turn around to tell Lydia
+taking Y's hand. Beauty doesn't even turn around to tell Y
 good-bye, and I don't blame her one bit. As soon as the door closes, she
 stands and brushes past me, heading straight to her bedroom. I watch as
 she pulls back the flap and crawls into the tent.
 
 I stand at her door and listen to her cry.
 
-It all makes sense now. Why she was so upset that Lydia stood her up on
+It all makes sense now. Why she was so upset that Y stood her up on
 her birthday, because that meant she didn't get to spend it with AJ.
 
 Why she said his favorite color is blue.
@@ -5235,10 +5161,10 @@ Not after seeing how incredible she is when she loves that little boy.
 
 []{#index_split_015.html}
 
-## **Auburn** {#index_split_015.html#calibre_pb_14 .calibre4}
+## **Beauty** {#index_split_015.html#calibre_pb_14 .calibre4}
 
 I hear the partition being unzipped, and then I feel a hand on my arm,
-followed by an arm sliding beneath my pillow. Owen pulls me against him
+followed by an arm sliding beneath my pillow. Handsome pulls me against him
 and I immediately want to pull away, but at the same time I'm surprised
 at the level of comfort I feel wrapped in his arms. I close my eyes and
 wait for his questions to come. I'll just lie here and enjoy the comfort
@@ -5265,7 +5191,7 @@ wouldn't have anything left to live for."
 
 I slowly roll onto my back and look up at him. "What happened?"
 
-Owen reaches his fingers to my forehead and brushes back my hair. "He
+Handsome reaches his fingers to my forehead and brushes back my hair. "He
 lived, obviously," he says quietly. "He woke up right before the
 one-month anniversary of the wreck. And as happy as I was that he was
 okay, I don't think reality sank in until I had to tell him what
@@ -5314,8 +5240,8 @@ back in my chest, and my laugh turns into a frown. It makes me wonder if
 AJ will ever feel that for me, since I'm not able to be the type of
 mother I want to be to him right now.
 
-Owen cups my cheek in his hand and looks me very seriously in the eyes.
-"I saw the way you looked at him, Auburn. I saw the way you smiled at
+Handsome cups my cheek in his hand and looks me very seriously in the eyes.
+"I saw the way you looked at him, Beauty. I saw the way you smiled at
 him. You smiled at him the same way my mother used to smile at me. And I
 don't care what that woman may think of you as a mother; I barely know
 you, and I could feel how much you love that little boy."
@@ -5327,7 +5253,7 @@ I've been a mother for over four years now.
 
 Four.
 
-And in those four years, Owen is the first person to ever say anything
+And in those four years, Handsome is the first person to ever say anything
 that makes me feel like I'm capable of being a good mother. And even
 though he hardly knows me, and he doesn't know a thing about my
 situation, I can feel the belief he holds in the words he's saying to
@@ -5344,16 +5270,16 @@ know, you would have told me. So I'm not going to ask.
 But I can tell you that what I just witnessed was a woman who takes
 advantage of your insecurities.
 
-Don't allow her to make you feel that way, Auburn. You're a good mother.
+Don't allow her to make you feel that way, Beauty. You're a good mother.
 A good mother."
 
 Another tear escapes, and I quickly turn my head away. I know in my
-heart that I could be a good mother if Lydia would give me the chance. I
+heart that I could be a good mother if Y would give me the chance. I
 know that the way things have turned out isn't my fault. I was sixteen
 and unprepared when I had him. But I never knew how good it could feel
 for someone else to believe in me.
 
-Finding out about AJ could have sent Owen out the door in a flash.
+Finding out about AJ could have sent Handsome out the door in a flash.
 Finding out I don't have custody of my son could have filled him with
 misjudgments about me. Neither of those things happened, though.
 Instead, he used this opportunity to encourage me. To make me feel
@@ -5379,14 +5305,14 @@ next to me, both of us staring up at the top of the tent.
 
 "His father was my first boyfriend," I say, explaining my situation to
 him. It feels good to tell him. I don't tell a lot of people much, but I
-want to tell Owen everything for some reason.
+want to tell Handsome everything for some reason.
 
 "He passed away when I was fifteen. Two weeks later, I found out I was
 pregnant with AJ. When my parents found out, they wanted me to put him
 up for adoption. They had four other children to care for besides me,
 and it was hard enough for them to put food on the table for all of us.
 There was no way they could afford an infant, but there was also no way
-I was going to give up my son. Luckily, Lydia came up with a compromise.
+I was going to give up my son. Luckily, Y came up with a compromise.
 
 "She said if I agreed to give her legal custody after he was born, I
 could live with her and help raise him. She wanted reassurance that I
@@ -5401,21 +5327,21 @@ it meant I could be with him.
 how I did anything. She made me feel ignorant. And after a while, I
 started to believe her. After all, I was young, and she had raised
 children before, so I assumed she knew more than me. By the time I
-graduated high school, Lydia was making all the decisions for him. And
+graduated high school, Y was making all the decisions for him. And
 one of those decisions was that he was going to stay with her while I
 attended college."
 
-Owen finds my hand and pulls it between us, holding on to it. I
+Handsome finds my hand and pulls it between us, holding on to it. I
 appreciate the encouraging gesture, because this is a hard confession.
 
 "Instead of attending a four-year university, I decided to attend
 cosmetology school, since it was only a one-year program. I thought once
 I graduated and got my own place, she'd let him live with me. But three
 months before graduation, her husband passed away. She moved back to
-Texas to be closer to Trey, her other son. And she took *my* son with
+Texas to be closer to X, her other son. And she took *my* son with
 her."
 
-Owen sighs. "That's why you moved to Texas? You couldn't stop her from
+Handsome sighs. "That's why you moved to Texas? You couldn't stop her from
 leaving Oregon?"
 
 I shake my head. "She has the legal right to take him anywhere she
@@ -5431,8 +5357,8 @@ I shake my head. "My parents have been supportive of my decisions, but
 they don't get involved.
 
 They don't really have a close relationship with AJ since I moved out of
-their house and into Lydia's when I was pregnant with him. Besides, they
-have enough to worry about. I would feel bad telling them how Lydia is
+their house and into Y's when I was pregnant with him. Besides, they
+have enough to worry about. I would feel bad telling them how Y is
 treating me, because it would just make them feel guilty for allowing me
 to move out all those years ago."
 
@@ -5444,7 +5370,7 @@ his eyes. Contempt?
 Disappointment? When our eyes meet, I don't see either of those things.
 I see sympathy. And maybe a little bit of anger.
 
-"Is it okay for me to say that I hate Lydia?"
+"Is it okay for me to say that I hate Y?"
 
 I smile. "I hate her, too," I say with a quick laugh. "I also love her,
 though. She loves AJ as much as I do, and I know he loves her. I'm
@@ -5456,14 +5382,14 @@ the first place if I knew it would end up like this. I thought she
 wanted to help, but now I realize she's using AJ to replace the son she
 lost."
 
-Owen scoots toward me until I'm looking straight up at him and he's
+Handsome scoots toward me until I'm looking straight up at him and he's
 staring down at me. "You'll get him back," he says. "There's no reason a
 court wouldn't want your son with you."
 
 His compliment makes me smile, even though I know he's wrong. "I've
 researched all my options. A court wouldn't take a child away from
 someone they've legally been with since birth unless there's a legit
-reason. Lydia will never agree to let him live with me full-time. The
+reason. Y will never agree to let him live with me full-time. The
 only option I have, really, is to do whatever I can to appease her, all
 the while saving every extra penny I can to pay the lawyer I've hired to
 help me. But even he doesn't seem hopeful."
@@ -5479,7 +5405,7 @@ I know I barely know him, but I definitely don't want him to move on
 Monday. I feel like he's the only good thing to happen to me since I
 arrived in Texas.
 
-"I don't want you to move, Owen."
+"I don't want you to move, Handsome."
 
 His eyes shift down, and he stops looking at me. His hand moves to my
 shoulder and he traces an invisible pattern with the tip of his finger,
@@ -5509,7 +5435,7 @@ speak, but I shake my head.
 "After what?"
 
 "After this weekend. I don't want to think about confessions. I don't
-want to think about Lydia. Let's just spend the next twenty-four hours
+want to think about Y. Let's just spend the next twenty-four hours
 avoiding both of our pitiful realities."
 
 He smiles appreciatively. "I like that idea, actually. A lot."
@@ -5529,28 +5455,28 @@ All we're doing is cooking pizza, but it's the most fun I've had with a
 guy since Adam. Getting pregnant at the age of fifteen doesn't leave a
 lot of time for social interaction, so saying I'm a little inexperienced
 could be an understatement. I used to grow nervous at the thought of
-getting close to another guy, but Owen has the opposite effect on me. I
+getting close to another guy, but Handsome has the opposite effect on me. I
 feel so much calmness when I'm around him.
 
 []{#index_split_015.html#p82}My mother says there are people you meet
 and get to know, and then there are people you meet and already know. I
-feel like Owen is the latter. Our personalities seem to complement each
+feel like Handsome is the latter. Our personalities seem to complement each
 other, like we've known one another our whole lives. I had no idea until
 today just how much I need someone like him in my life. Someone to fill
-the holes that Lydia has created in my self-esteem.
+the holes that Y has created in my self-esteem.
 
 "If you weren't in such a hurry to graduate, what career would you have
 chosen other than cosmetology?"
 
 "Anything," I blurt out. "Everything."
 
-Owen laughs. He's leaning against the counter next to the stove, and I'm
+Handsome laughs. He's leaning against the counter next to the stove, and I'm
 seated on the bar across from him. "I suck at cutting hair. I hate
 listening to everyone's problems while they sit in the salon chair. I
 swear, people take so many things for granted, and hearing all their
 whiny stories puts me in such a bad mood."
 
-"We're kind of in the same business if you put it that way," Owen says.
+"We're kind of in the same business if you put it that way," Handsome says.
 "I paint confessions and you have to listen to them."
 
 I nod in agreement, but also feel like I could be coming off as
@@ -5565,7 +5491,7 @@ tattoo."
 "I could argue with that logic," I say with a laugh. "What about you?
 Have you always wanted to be an artist?"
 
-The timer goes off on the oven and Owen immediately opens it to check
+The timer goes off on the oven and Handsome immediately opens it to check
 the pizza. He shoves it back inside. I know it's just a frozen pizza,
 but it's kind of a turn-on to see a man take over in the kitchen.
 
@@ -5643,7 +5569,7 @@ coming from inside my apartment, we both separate and jump up. He rushes
 to the oven and opens it while I grab the cardboard pizza box and begin
 fanning the smoke alarm.
 
-Owen pulls the pizza out of the oven and it's so burnt, it's completely
+Handsome pulls the pizza out of the oven and it's so burnt, it's completely
 inedible. "Maybe we should just go out to eat on the way back to my
 place."
 
@@ -5661,92 +5587,92 @@ I'm starving.
 
 As soon as our tongues meet, there's a sudden, loud knock on the front
 door. Our mouths separate and we both turn and look at the door as soon
-as it swings open. When I see Trey standing in the doorway, I
-immediately back away from Owen. I hate that my first instinct is to
-separate myself from him, because the last thing I want Owen to think is
-that I'm involved with Trey in any way. The truth is, I would have
+as it swings open. When I see X standing in the doorway, I
+immediately back away from Handsome. I hate that my first instinct is to
+separate myself from him, because the last thing I want Handsome to think is
+that I'm involved with X in any way. The truth is, I would have
 backed away from him no matter who was at the door.
 
-I just really wish it wasn't Trey.
+I just really wish it wasn't X.
 
-"Shit," Owen mutters. I glance at him and his face has fallen, along
+"Shit," Handsome mutters. I glance at him and his face has fallen, along
 with his shoulders. I can tell immediately that he must have the wrong
-idea about Trey's bursting through the front door.
+idea about X's bursting through the front door.
 
-I glance back at Trey, who, for some reason, is making his way toward
-the kitchen with a death stare directed at Owen. "What are you doing
+I glance back at X, who, for some reason, is making his way toward
+the kitchen with a death stare directed at Handsome. "What are you doing
 here?"
 
-I look at Owen, and he isn't paying attention to Trey. He's looking
-directly at me. "Auburn," he says. "We need to talk."
+I look at Handsome, and he isn't paying attention to X. He's looking
+directly at me. "Beauty," he says. "We need to talk."
 
-Trey's laugh makes me wince. "What do you need to talk to her about,
-Owen? Have you not already told her?"
+X's laugh makes me wince. "What do you need to talk to her about,
+Handsome? Have you not already told her?"
 
-[]{#index_split_015.html#p84}Owen's eyes close for several seconds, and
-then he opens them and fixes his stare on Trey. "When will it be enough
-for you, Trey? Fuck."
+[]{#index_split_015.html#p84}Handsome's eyes close for several seconds, and
+then he opens them and fixes his stare on X. "When will it be enough
+for you, X? Fuck."
 
 My heart is hammering away in my chest and I have a feeling I'm about to
 find out why they feel this way toward each other, but at the moment I'm
 not sure I want to know. It can't be good.
 
-Trey takes two steps toward Owen, until he's inches from his face. "Get
+X takes two steps toward Handsome, until he's inches from his face. "Get
 out of her apartment. Get out of her life. If you can do those two
 things, then I'll probably be satisfied."
 
-"Auburn," Owen says firmly.
+"Beauty," Handsome says firmly.
 
-Trey takes several steps toward me, standing between Owen and me so that
-I can't see him anymore. I look into Trey's eyes now and see nothing but
+X takes several steps toward me, standing between Handsome and me so that
+I can't see him anymore. I look into X's eyes now and see nothing but
 anger.
 
 He points behind him. "This guy you brought back to your apartment? The
-guy you allowed near your son? He was arrested for possession, Auburn."
+guy you allowed near your son? He was arrested for possession, Beauty."
 
-I shake my head with a disbelieving laugh. I don't know why Trey is
-saying these things. He steps aside and I can see Owen again.
+I shake my head with a disbelieving laugh. I don't know why X is
+saying these things. He steps aside and I can see Handsome again.
 
-My heart grows too heavy to hold, because the look on Owen's face says
+My heart grows too heavy to hold, because the look on Handsome's face says
 it all. I see the apology and the regret. This is what he was going to
 tell me earlier. This is the confession I told him could wait until
 Monday.
 
-"Owen?" I say his name in almost a whisper.
+"Handsome?" I say his name in almost a whisper.
 
 "I wanted to tell you," he says. "It's not as bad as he's making it
-sound, Auburn. I swear."
+sound, Beauty. I swear."
 
-Owen begins to take a step toward me, but Trey immediately turns and
+Handsome begins to take a step toward me, but X immediately turns and
 pushes him against the wall.
 
-His arm connects with Owen's neck. "You have five seconds to get the
+His arm connects with Handsome's neck. "You have five seconds to get the
 fuck out."
 
-Owen's eyes are still locked with mine, despite the arm that's pressed
+Handsome's eyes are still locked with mine, despite the arm that's pressed
 against his throat. He nods.
 
 "Let me get my things out of her room, and I'll go."
 
-Trey eyes him carefully for several seconds and then he releases him. I
-watch as Owen walks into my room to retrieve his "things."
+X eyes him carefully for several seconds and then he releases him. I
+watch as Handsome walks into my room to retrieve his "things."
 
-I know for a fact Owen didn't show up here with anything.
+I know for a fact Handsome didn't show up here with anything.
 
-Trey is eyeing me now. "Your child's uncle is a fucking cop and you
+X is eyeing me now. "Your child's uncle is a fucking cop and you
 don't think to get a background check on the people you allow into your
 life?"
 
 I have no response to that. He's right.
 
-Trey shakes his head in disappointment, just as Owen exits my bedroom.
-Before Trey turns to face him, Owen briefly glances toward the tent. His
+X shakes his head in disappointment, just as Handsome exits my bedroom.
+Before X turns to face him, Handsome briefly glances toward the tent. His
 eyes are telling me something he's not willing to say out loud. He
-brushes past Trey and walks out the front door without looking back.
+brushes past X and walks out the front door without looking back.
 
-Trey walks to the door and slams it shut. He stands with his hands on
+X walks to the door and slams it shut. He stands with his hands on
 his hips, facing me, waiting for an explanation. If I didn't think he
-would go back to Lydia and tell her everything that just happened, I'd
+would go back to Y and tell her everything that just happened, I'd
 tell him to fuck off. Instead, I do what I always do. I say anything
 that will please them.
 
@@ -5755,7 +5681,7 @@ that will please them.
 He walks toward me and gently squeezes my forearms while he looks me in
 the eyes.
 
-"I worry about you, Auburn. Please don't trust anyone until you run them
+"I worry about you, Beauty. Please don't trust anyone until you run them
 by me first. I could have warned you about him."
 
 He hugs me, and it takes everything I have to hug him back, but I do.
@@ -5766,18 +5692,18 @@ wouldn't be good for you."
 I nod against his chest, but I want to push him away from me for the
 disguised threat. He's just like his mother. Always using my situation
 with AJ to manipulate me. It burns me and strips me of any confidence I
-momentarily gained from being in Owen's arms.
+momentarily gained from being in Handsome's arms.
 
 I pull away from him and attempt a smile. "I don't want anything to do
 with him," I say. The words are hard for me to say, because there might
 be actual truth in them. I can't even think about how angry
 
-[]{#index_split_015.html#p85}I am at Owen right now when Trey is still
+[]{#index_split_015.html#p85}I am at Handsome right now when X is still
 standing in front of me. "Thank you for telling me," I say as I head to
 the door. I open it so that he'll take the hint. "I want to be alone for
 a while, though. It's been a long day."
 
-Trey walks toward the door and backs out. "I'll see you Sunday night at
+X walks toward the door and backs out. "I'll see you Sunday night at
 dinner?"
 
 I nod and force another fake smile to appease him. As soon as I close
@@ -5786,7 +5712,7 @@ find a piece of paper on my pillow. I pick it up and read it.
 
 *Please come by my studio tonight. We need to talk.*
 
-I read Owen's note so many times, I could likely rewrite it with
+I read Handsome's note so many times, I could likely rewrite it with
 perfectly matched handwriting. I lie down on the pillow and sigh
 heavily, because I have no idea what to do. There's nothing that could
 excuse the fact that he's going to jail, or the fact that he lied to me.
@@ -5799,7 +5725,7 @@ even if it's just to say good-bye.
 
 []{#index_split_016.html}
 
-## **Owen** {#index_split_016.html#calibre_pb_15 .calibre4}
+## **Handsome** {#index_split_016.html#calibre_pb_15 .calibre4}
 
 I should have told her. The second I was released from custody, I should
 have gone straight to her apartment and told her everything.
@@ -5811,7 +5737,7 @@ going to burn a hole into this floor if I don't stop.
 But I know she's read my message by now. It's been over two hours since
 I left it on her pillow and I'm starting to think she's already given up
 on me. I don't blame her. As much as I want to try to convince her that
-Trey's not good for her and I'm not as bad as she now thinks I am, I
+X's not good for her and I'm not as bad as she now thinks I am, I
 have a feeling I won't even get that opportunity. There's no telling
 what she's been told about me by now.
 
@@ -5862,7 +5788,7 @@ I quietly watch her assess the room for a while. Eventually her eyes
 meet mine again, and there's a long pause before she works up the
 courage to ask me what she came here to find out.
 
-"Are you an addict, Owen?"
+"Are you an addict, Handsome?"
 
 []{#index_split_016.html#p87}She doesn't skirt around the subject at
 all. Her straightforwardness makes me cringe, because nothing is a
@@ -5887,12 +5813,12 @@ offense, so I doubt I'm away for long."
 
 She exhales and closes her eyes. When she opens them again, she's
 looking down at her feet. Her hands move to her hips and she continues
-to avoid eye contact with me. "I want custody of my son, Owen. They
+to avoid eye contact with me. "I want custody of my son, Handsome. They
 would use you against me."
 
 "Who's they?"
 
-"Lydia and Trey." She looks up at me now. "They'll never trust me if
+"Y and X." She looks up at me now. "They'll never trust me if
 they know I'm involved with you in any way."
 
 I expected something along the lines of good-bye when she showed up
@@ -5916,12 +5842,12 @@ I can see the disappointment take over. I'm familiar with that look.
 I've seen it enough by now to know what it means, and I don't like that
 her feelings have so quickly moved from wanting me to pitying me.
 
-"I don't have an issue with drugs, Auburn." I lean forward until we're
+"I don't have an issue with drugs, Beauty." I lean forward until we're
 just a foot apart. "What I have an issue with is the fact that you seem
-to be involved with Trey. I may be the one with the criminal record, but
+to be involved with X. I may be the one with the criminal record, but
 he's the one you should be careful of."
 
-She laughs under her breath. "He's a cop, Owen. You're going to jail for
+She laughs under her breath. "He's a cop, Handsome. You're going to jail for
 possession. Which one of you do I trust?"
 
 "Your instincts," I say immediately.
@@ -5948,7 +5874,7 @@ The end.
 []{#index_split_016.html#p88}She turns and heads straight down the
 stairs.
 
-"Auburn, wait," I call after her.
+"Beauty, wait," I call after her.
 
 She doesn't wait. I reach the top of the stairs and listen as her
 footsteps echo across the studio. This isn't how it's supposed to end. I
@@ -5963,7 +5889,7 @@ away and spin her around, and then I press my mouth to hers.
 
 []{#index_split_017.html}
 
-## **Auburn** {#index_split_017.html#calibre_pb_16 .calibre4}
+## **Beauty** {#index_split_017.html#calibre_pb_16 .calibre4}
 
 He kisses me with conviction and apology and anger, and it's somehow all
 wrapped up in tenderness.
@@ -5984,7 +5910,7 @@ every aspect of the way it feels when we kiss, because he knows after we
 stop, that's all he'll have. The memory of it.
 
 The thought of this being good-bye begins to anger me, knowing he gave
-me hope and then allowed Trey to strip it away with the truth.
+me hope and then allowed X to strip it away with the truth.
 
 The kiss between us quickly grows painful, and not in a physical sense.
 The more we kiss, the more we realize what we're losing, and it hurts.
@@ -6006,7 +5932,7 @@ I nod, even though it's the last thing I want to do. But this is the
 end. Even if he were to change his life completely, his past choices
 still affect my own life.
 
-"Sometimes we don't get second chances, Owen. Sometimes things just
+"Sometimes we don't get second chances, Handsome. Sometimes things just
 end."
 
 He winces. "We didn't even get a *first* chance."
@@ -6016,7 +5942,7 @@ knows that. He's not asking me to give him another chance. He's just
 upset that it's already over.
 
 He presses his palms against the glass door behind me, caging me in with
-his arms. "I'm sorry, Auburn," he says. "You have a lot to deal with in
+his arms. "I'm sorry, Beauty," he says. "You have a lot to deal with in
 your life, and I absolutely didn't mean to make things more difficult
 for you." He presses his lips against my forehead and then pushes off
 the door. He backs up two steps and nods softly. "I understand. And I'm
@@ -6044,8 +5970,8 @@ tears, and I won't allow myself to feel guilty crying about it.
 I make it halfway home, and just as I'm drying the last of the tears
 I've allowed myself to shed over this good-bye, a car pulls up beside me
 and comes to a slow crawl. I glance at it out of the corner of my eye
-and immediately see that it's a police car. I stop walking when Trey
-rolls the window down and leans across the seat. "Get in, Auburn."
+and immediately see that it's a police car. I stop walking when X
+rolls the window down and leans across the seat. "Get in, Beauty."
 
 I don't argue. I open the door and climb inside, and he begins to drive
 in the direction of my apartment. I don't like the vibe I'm getting from
@@ -6055,8 +5981,8 @@ an overprotective brother. Technically, he's neither of those things.
 "Were you at his studio just now?"
 
 I stare out the window and contemplate how I should answer. He'll know
-I'm lying if I say no, and I need Trey to trust me. Of all the people in
-the world, I need both Lydia and Trey to see that everything I do, I do
+I'm lying if I say no, and I need X to trust me. Of all the people in
+the world, I need both Y and X to see that everything I do, I do
 for AJ.
 
 "Yes. He owed me money."
@@ -6065,7 +5991,7 @@ I can hear his heavy breaths as he inhales and exhales. He eventually
 pulls over to the side of the street and puts the car in park. I don't
 want to look directly at him, but I can see him cover his mouth with his
 hand, squeezing the frustration from his jaw. "I *just* told you that he
-was dangerous, Auburn."
+was dangerous, Beauty."
 
 He looks directly at me. "Are you stupid?"
 
@@ -6073,18 +5999,18 @@ I can only take so much. I swing the car door open, get out, and slam it
 shut. Before I can even take three steps, he's standing directly in
 front of me.
 
-"He's not dangerous, Trey. He has an addiction. And there's nothing
+"He's not dangerous, X. He has an addiction. And there's nothing
 going on between us, I just went to collect my pay for working at his
 studio."
 
-Trey studies my face, more than likely in an attempt to see if I'm lying
+X studies my face, more than likely in an attempt to see if I'm lying
 to him. I exhale and roll my eyes. "If there was anything going on, I
 would have been at his studio for more than five minutes." I push past
-him and begin walking toward my apartment. "Jesus, Trey. You're acting
+him and begin walking toward my apartment. "Jesus, X. You're acting
 like you have a reason to be jealous."
 
 He's in front of me again, forcing me to stop. He stares down at me for
-several quiet seconds. "I am jealous, Auburn."
+several quiet seconds. "I am jealous, Beauty."
 
 I immediately have to swallow the lump that forms in my throat. I also
 continue to stare up at him, waiting for him to take back what he said,
@@ -6094,7 +6020,7 @@ He's Adam's brother. He's AJ's uncle.
 
 I can't.
 
-It's Trey.
+It's X.
 
 I move around him and continue walking. We're only a block from my
 apartment, so it doesn't surprise me when I hear him fall into step
@@ -6104,7 +6030,7 @@ brother is stalking after me.
 
 []{#index_split_017.html#p91}![](./index-91_1.jpg){.calibre2}
 
-When I reach my door, I unlock it and turn around to face him. Trey's
+When I reach my door, I unlock it and turn around to face him. X's
 eyes are like carving knives, digging into me, hollowing me out. I'm
 about to tell him good night when he lifts an arm and rests his hand
 against the door frame next to my head. "Do you ever think about it?"
@@ -6116,28 +6042,28 @@ His eyes fall to my lips. "Us."
 
 Us.
 
-Me and Trey.
+Me and X.
 
 I can honestly say no, I never think about it. But I don't want to hurt
 his feelings, so instead I don't respond at all.
 
-"It makes sense, Auburn."
+"It makes sense, Beauty."
 
 I shake my head, almost adamantly. I don't mean to appear so resistant,
 but it's exactly how I feel. "It makes *no* sense," I reply. "You were
 Adam's brother. You're AJ's uncle. It would confuse him."
 
-Trey takes a step forward. His closeness feels different than when Owen
-steps toward me. Trey's closeness feels suffocating, like I need to
+X takes a step forward. His closeness feels different than when Handsome
+steps toward me. X's closeness feels suffocating, like I need to
 punch a hole in the atmosphere just to breathe.
 
-"I love him, Auburn. I'm the only father figure your little boy has," he
+"I love him, Beauty. I'm the only father figure your little boy has," he
 says. "He's living in my house with Mom, and if you and I were together
 . . ."
 
 I immediately stand up straighter. "I hope you aren't about to use my
 son as an excuse for why I should date you." The anger in my voice
-surprises me, so I know it surprises Trey.
+surprises me, so I know it surprises X.
 
 He runs a hand through his hair and looks at a loss for what to say. His
 gaze shifts down the hallway as he attempts his response. "Look," he
@@ -6146,7 +6072,7 @@ to you. I know that's how it sounded. I'm just saying . . . it makes
 sense. We make sense."
 
 I don't respond, because everything he's saying has some truth to it.
-Lydia trusts Trey more than anyone in the world. And if Trey and I were
+Y trusts X more than anyone in the world. And if X and I were
 together . . .
 
 "Think about it," he says, not wanting an answer from me right now. "We
@@ -6158,14 +6084,14 @@ door locked?"
 I nod, and I hate that I nod, because I don't want him to think I was
 agreeing to all of the other things he just said.
 
-But . . . he makes sense. He lives in the same house as AJ and Lydia,
+But . . . he makes sense. He lives in the same house as AJ and Y,
 and the one thing I want is more time with my son. I'm at the point
 where I don't care what it takes to get more time with AJ; I just need
 it. I miss him so much.
 
 I don't like the fact that I'm considering his offer. I don't feel for
-Trey even a fraction of what I felt for Adam. I can't even compare it to
-what I feel for Owen.
+X even a fraction of what I felt for Adam. I can't even compare it to
+what I feel for Handsome.
 
 But he's right. Being with him would get me closer to AJ. And I feel
 more for AJ than anything or anyone in the world. I'll do whatever it
@@ -6173,7 +6099,7 @@ takes to get my son back.
 
 Whatever it takes.
 
-Before I moved here, Lydia assured me that Dallas traffic wasn't all
+Before I moved here, Y assured me that Dallas traffic wasn't all
 that bad. When I asked how long it would take to get from my potential
 new apartment to their house, she said, "Oh, it's no further than ten
 miles."
@@ -6204,7 +6130,7 @@ asleep in my lap after half an episode of cartoons. I usually do the
 dishes and clean up after dinner, but I don't offer this time. Tonight I
 just want to hold my little boy while he sleeps.
 
-I don't know if Trey is trying to prove a point about how domestic he
+I don't know if X is trying to prove a point about how domestic he
 can be, or if I'm seeing him in a slightly different light, but he
 actually took over and cleaned up the entire kitchen. From the sound of
 it, he just loaded and started the dishwasher.
@@ -6213,7 +6139,7 @@ I glance up when he appears in the doorway between the kitchen and the
 living room. He leans against the frame of the door and smiles at the
 sight of us cuddled together on the couch.
 
-He watches us quietly for a moment, until Lydia walks in and breaks up
+He watches us quietly for a moment, until Y walks in and breaks up
 the peaceful moment. "I hope he hasn't been asleep for long," she says,
 eyeing AJ in my arms. "When you let him fall asleep this early, he wakes
 up in the middle of the night."
@@ -6221,28 +6147,28 @@ up in the middle of the night."
 "He fell asleep a few minutes ago," I tell her. "He'll be fine."
 
 She takes a seat in one of the chairs next to the couch and looks up at
-Trey, who is still standing in the doorway. "Do you work tonight?" she
-asks. Trey nods and straightens himself.
+X, who is still standing in the doorway. "Do you work tonight?" she
+asks. X nods and straightens himself.
 
 "Yeah. I need to get going, actually," he says. He looks at me. "You
 want a ride home?"
 
 I glance down at AJ in my arms, not at all ready to leave yet, but not
 sure if I should do what I need to do with AJ still asleep in my lap.
-I've been working up the courage to talk to Lydia about our arrangement,
+I've been working up the courage to talk to Y about our arrangement,
 and tonight seems as good a time as any. "I was actually hoping to talk
-to your mom about something before I go," I say to Trey.
+to your mom about something before I go," I say to X.
 
-I can feel Lydia glance at me, but I don't reciprocate her stare. You
+I can feel Y glance at me, but I don't reciprocate her stare. You
 would think after living with her as long as I did, I wouldn't be so
 scared of her. However, it's hard not to fear someone when they hold all
 the power over the one thing in life you want.
 
-"Whatever it is, it can wait, Auburn," Lydia says. "I'm exhausted and
-Trey needs to get to work."
+"Whatever it is, it can wait, Beauty," Y says. "I'm exhausted and
+X needs to get to work."
 
 I run my hand through AJ's hair. He has his father's hair. Soft and
-fine, like silk. "Lydia," I say quietly. I glance over at her, my
+fine, like silk. "Y," I say quietly. I glance over at her, my
 stomach in knots and my heart in my throat. She always shuts me down
 every time I try to talk to her about this, but I have to get it over
 with. "I want to talk to you about custody. And I'd really appreciate it
@@ -6251,7 +6177,7 @@ him as much as I used to."
 
 When I lived with them in Portland, I saw him every day. Custody wasn't
 such an issue then, because I came home from school every day to the
-same house as my son. Even though Lydia had final say over everything
+same house as my son. Even though Y had final say over everything
 that involved AJ, I still felt like his mother.
 
 However, since she took him and moved to Dallas several months ago, I've
@@ -6260,25 +6186,25 @@ time I talk to him on the phone, I'm in tears by the time I hang up. I
 can't help but feel like the distance she's putting between us is
 intentional.
 
-"Auburn, you know you're welcome to see him any time you want."
+"Beauty, you know you're welcome to see him any time you want."
 
 I shake my head. "But that's just it," I tell her. "I'm not." My voice
 is weak, and I hate that I sound like a child right now. "You don't like
 it when I visit on school nights and you haven't even allowed him to
 spend the night with me."
 
-[]{#index_split_017.html#p93}Lydia rolls her eyes. "For good reason,"
+[]{#index_split_017.html#p93}Y rolls her eyes. "For good reason,"
 she says. "How am I supposed to trust the people you allow at your
 place? The last one you had in your bedroom is a convicted felon."
 
-My gaze falls to Trey, and he immediately breaks eye contact with me. He
-knows that telling her about Owen's past has just put a wedge between AJ
+My gaze falls to X, and he immediately breaks eye contact with me. He
+knows that telling her about Handsome's past has just put a wedge between AJ
 and me. He can see the anger on my face, so he steps into the living
 room. "I'll put AJ to bed," he says.
 
 I'm thankful for that, at least. AJ doesn't need to wake up and hear the
-conversation going on around him right now. I hand AJ off to Trey and
-turn and face Lydia this time.
+conversation going on around him right now. I hand AJ off to X and
+turn and face Y this time.
 
 "I wouldn't have allowed him to stay with AJ in the same apartment," I
 say in my defense. "He wouldn't even have been in my apartment if I knew
@@ -6287,7 +6213,7 @@ you were bringing AJ over."
 Her lips are pursed together, and her eyes are narrow slits of
 disapproval. I hate the way she looks at me.
 
-"What are you asking me, Auburn? Do you want your son to have sleepovers
+"What are you asking me, Beauty? Do you want your son to have sleepovers
 at your apartment? Do you want to show up every night right before his
 bedtime and get him riled up to the point that he doesn't want to go to
 bed?" She stands up, exasperated. "I've raised that boy from birth, so
@@ -6295,14 +6221,14 @@ you can't expect me to be okay with him being around complete
 strangers."
 
 I stand up, too. She's not about to tower over me and make me feel
-inferior. "*We've* raised him from birth, Lydia. I've been there every
+inferior. "*We've* raised him from birth, Y. I've been there every
 step of the way. He's my son. I'm his mother. I shouldn't have to ask
 you for permission when I want to spend time with him."
 
-Lydia stares at me, hopefully absorbing my words and accepting them. She
+Y stares at me, hopefully absorbing my words and accepting them. She
 has to see how unfair she's being.
 
-"Auburn," she says, plastering a fake smile across her face, "I've
+"Beauty," she says, plastering a fake smile across her face, "I've
 raised children before, so I know how important routines and schedules
 can be for a child's development. If you want to visit him, that's
 perfectly fine. But we're going to have to work out a more consistent
@@ -6313,15 +6239,15 @@ frustration I'm feeling. I exhale and calmly place my hands on my hips.
 "Negatively affected?" I say. "How can he be negatively affected by his
 own mother tucking him in every night?"
 
-"He needs consistency, Auburn---"
+"He needs consistency, Beauty---"
 
-"That's what I'm trying to *give* him, Lydia!" I say loudly. As soon as
+"That's what I'm trying to *give* him, Y!" I say loudly. As soon as
 I raise my voice, I stop speaking.
 
 I've never raised my voice at her. Not once.
 
-Trey walks back into the room and Lydia glances from him to me. "Let
-Trey give you a ride home,"
+X walks back into the room and Y glances from him to me. "Let
+X give you a ride home,"
 
 she says. "It's late."
 
@@ -6340,7 +6266,7 @@ it's hurting me. She should be thankful I want to fill my role like I
 do. I'm sure there are people in her situation who would love for their
 grandchildren's parents to give a shit.
 
-I'm torn away from my train of thought by Trey's chuckle. I face him,
+I'm torn away from my train of thought by X's chuckle. I face him,
 and there's a smile on his face.
 
 I've never wanted to punch a smile so bad in my life, but if there were
@@ -6357,7 +6283,7 @@ I say flatly. I walk past him and out the front door. When I reach his
 car, I climb inside and slam the door. As soon as I'm alone in the
 darkness, I break into tears.
 
-I allow myself to cry as hard as I can until I see Trey making his way
+I allow myself to cry as hard as I can until I see X making his way
 out of the house several minutes later. I immediately stop the tears and
 wipe my eyes. When he's in the car with the door shut, I stare out the
 window and hope it's obvious that I'm not in the mood for conversation.
@@ -6372,14 +6298,14 @@ inside the building. I'm still pissed when I reach my door, but my
 attempt to escape inside my apartment without telling him good-bye is
 thwarted when he grabs my arm and forces me to turn around.
 
-"I'm sorry," he says. "I wasn't laughing at your situation, Auburn." I
+"I'm sorry," he says. "I wasn't laughing at your situation, Beauty." I
 shake my head and can feel the tension settling in my jaw. "I just . . .
 I don't know. No one ever yells at my mother and I thought it was
 funny." He takes a step closer to me and lifts a hand to the door frame.
 "In fact," he says, "I actually thought it was kind of sexy. I've never
 seen you angry before."
 
-My eyes meet his in a flash. "Are you serious right now, Trey?" I swear
+My eyes meet his in a flash. "Are you serious right now, X?" I swear
 to God, if there was any chance of my ever finding him attractive, he
 just completely ruined it with that comment.
 
@@ -6389,17 +6315,17 @@ compliment. But you obviously aren't in the mood for compliments, so
 maybe we can try this again another time."
 
 I welcome his departure with a quick wave as I turn around and close the
-door behind me. A few seconds pass before I hear Trey call my name
-through the door. "Auburn," he says quietly. "Open the door."
+door behind me. A few seconds pass before I hear X call my name
+through the door. "Beauty," he says quietly. "Open the door."
 
 I roll my eyes but turn around and open the door. He's standing in the
 doorway with his arms folded across his chest. His expression has
 changed to one of regret. He rests his head against the frame of the
-door, and it reminds me of the night Owen stood in this exact same
-position. I liked it a lot more when Owen was standing here.
+door, and it reminds me of the night Handsome stood in this exact same
+position. I liked it a lot more when Handsome was standing here.
 
-"I'll talk to my mother," Trey says. Those words make me pause and
-actually give him my full attention. "You're right, Auburn. You should
+"I'll talk to my mother," X says. Those words make me pause and
+actually give him my full attention. "You're right, Beauty. You should
 be spending more time with AJ, and she's just making it hard on you."
 
 "You'll talk to her? Really?"
@@ -6409,7 +6335,7 @@ mean to upset you earlier," he says. "I was trying to make you feel
 better, but I guess I went about it the wrong way. Don't be mad, okay? I
 don't know if I can take you being mad at me."
 
-I swallow his apology and shake my head. "I'm not mad at you, Trey. I
+I swallow his apology and shake my head. "I'm not mad at you, X. I
 just . . ." I inhale and exhale slowly. "Your mother just frustrates the
 living piss out of me sometimes."
 
@@ -6418,7 +6344,7 @@ away from the door frame and glances down the hallway. "I need to get to
 work. We'll talk later, okay?"
 
 I nod and give him a genuine smile. The fact that he's willing to talk
-to Lydia for me is worth a smile or two. He backs up several steps
+to Y for me is worth a smile or two. He backs up several steps
 before turning around and walking away. I close my apartment door after
 he disappears around the corner of the hallway. When I turn around, my
 heart jumps into my throat when I see Emory standing a few feet in front
@@ -6428,10 +6354,10 @@ Holding a cat.
 
 A very familiar-looking cat.
 
-[]{#index_split_017.html#p95}I point at Owen-Cat. "What . . ." I drop my
+[]{#index_split_017.html#p95}I point at Handsome-Cat. "What . . ." I drop my
 arm, completely confused. "How?"
 
-She looks down at the cat and shrugs. "Owen stopped by about an hour
+She looks down at the cat and shrugs. "Handsome stopped by about an hour
 ago," she says. "He left this and a note."
 
 I shake my head. "He left his cat?"
@@ -6443,10 +6369,10 @@ I walk to my room and immediately drop to my knees and climb inside the
 tent. There's a folded piece of paper on one of the pillows. I pick it
 up and lie down, and then I open it.
 
-*Auburn,*
+*Beauty,*
 
-*I know it's a lot to ask of you to keep Owen, but I didn't have anyone
-else. My father is allergic to* *cats, which may be why I got Owen in
+*I know it's a lot to ask of you to keep Handsome, but I didn't have anyone
+else. My father is allergic to* *cats, which may be why I got Handsome in
 the first place. Harrison won't be back in town until Tuesday, but* *if
 you need to, you can drop her off there.*
 
@@ -6466,30 +6392,30 @@ your restroom. Just do me a favor* *and remove those cute little
 seashell soaps. The thought of someone else loving those soaps as much
 as I do* *is too much.*
 
-*PPS: You only have to feed Owen once a day. She's pretty easy to keep
+*PPS: You only have to feed Handsome once a day. She's pretty easy to keep
 alive. Thanks in advance for* *taking care of her, no matter how long or
 short you decide to do it for. I know she'll be in good hands,* *because
 I've seen you as a mother, and you're pretty damn good at it.*
 
-*---Owen*
+*---Handsome*
 
 I'm shocked at the tears that are falling down my cheeks. I close the
 letter and immediately walk out of my room. When I reach Emory in the
-living room, I scoop Owen-Cat up into my arms and I take her to my
+living room, I scoop Handsome-Cat up into my arms and I take her to my
 bedroom. I close the door behind me and I crawl onto the bed with her.
 She goes with the flow and lies down beside me, like this is exactly
 where she's supposed to be.
 
-I'll gladly take care of her for however long Owen needs me to. Because
+I'll gladly take care of her for however long Handsome needs me to. Because
 having her connects me to him. And for whatever reason, I feel like I
-need that link to Owen, because it makes my chest hurt a little less
+need that link to Handsome, because it makes my chest hurt a little less
 when I think about him.
 
 []{#index_split_017.html#p96}CHAPTER FOURTEEN
 
 []{#index_split_018.html}
 
-## **Owen** {#index_split_018.html#calibre_pb_17 .calibre4}
+## **Handsome** {#index_split_018.html#calibre_pb_17 .calibre4}
 
 I look at my father, standing guiltily in the doorway to the holding
 room. I'm seated at a table very similar to the one I was seated at a
@@ -6554,7 +6480,7 @@ anyone. It's not helping anyone.
 
 []{#index_split_018.html#p97}I'm enabling, and I've been doing it for
 years. *And now I'm paying the ultimate price, because it's costing* *me
-you, Auburn.*
+you, Beauty.*
 
 THREE WEEKS EARLIER
 
@@ -6589,7 +6515,7 @@ leaving because another girl just called me."
 
 I can see the relief in her eyes and a small smile attempt to form on
 her mouth, but she faces the sink again in hopes that I don't notice.
-"It's not my business who calls you, Owen."
+"It's not my business who calls you, Handsome."
 
 I grin, even though she can't see me. Of course it isn't her business,
 but she wants it to be her business as much as I do. I close the gap
@@ -6627,7 +6553,7 @@ answer my father's phone call.
 
 []{#index_split_018.html#p98}![](./index-98_1.jpg){.calibre2}
 
-"Owen . . . shit . . . this . . ."
+"Handsome . . . shit . . . this . . ."
 
 I can tell by his voice that he's been drinking. He mutters something
 unintelligible and then . . .
@@ -6642,7 +6568,7 @@ hand against my ear to try to hear him better.
 "Dad!" I yell.
 
 I hear rustling and then more muttering. "I know I shouldn't have done
-it . . . I'm sorry, Owen, I just couldn't . . ."
+it . . . I'm sorry, Handsome, I just couldn't . . ."
 
 I close my eyes and try to remain calm, but he isn't making any sense.
 
@@ -6707,7 +6633,7 @@ tears. It used to bother me, but I've become immune to it.
 And I probably hate that I've become immune to his depression more than
 I even hate his depression.
 
-[]{#index_split_018.html#p99}"I'm so sorry, Owen," he chokes out. "I
+[]{#index_split_018.html#p99}"I'm so sorry, Handsome," he chokes out. "I
 tried. I tried, I tried, I tried." He's crying so hard that his words
 are becoming harder to understand, but he keeps going. "Just two more
 months, that's all I need.
@@ -6740,7 +6666,7 @@ father fumbles with the glove box as I roll the window down.
 
 The cop immediately looks familiar to me, but I don't place him right
 away. It isn't until he bends down and looks me straight in the eye that
-I remember him. Trey, I think is his name. I can't believe I even
+I remember him. X, I think is his name. I can't believe I even
 remember that.
 
 *Great. I would get pulled over by the one and only guy I've ever
@@ -6750,8 +6676,8 @@ He doesn't appear to remember me, so that's a good thing. "License and
 insurance," he says stiffly.
 
 I pull my license from my wallet and my father hands me his insurance
-card. When I hand both of them to Trey, he eyes my ID first. He smirks
-almost immediately. "Owen Gentry?" He taps my driver's license against
+card. When I hand both of them to X, he eyes my ID first. He smirks
+almost immediately. "Handsome Gentry?" He taps my driver's license against
 my car and laughs. "Wow. Never thought I'd hear that name again."
 
 I run my thumbs around the steering wheel and shake my head. He
@@ -6759,7 +6685,7 @@ definitely remembers, all right.
 
 Not good.
 
-Trey lifts his flashlight and shines it inside the car, running it over
+X lifts his flashlight and shines it inside the car, running it over
 the backseat and then landing it on my father. My father shields his
 eyes with his elbow.
 
@@ -6767,14 +6693,14 @@ eyes with his elbow.
 
 My father nods but doesn't respond.
 
-Trey laughs again. "Well this is just a real treat."
+X laughs again. "Well this is just a real treat."
 
-I assume Trey knows my father because he's a defense attorney, and I'm
+I assume X knows my father because he's a defense attorney, and I'm
 not so sure that's a good thing for us right now. It's not uncommon for
 the lawyers who defend criminals to be loathed by the officers who
 *arrest* those criminals.
 
-Trey lowers the flashlight and takes a step back. "Step out of the car,
+X lowers the flashlight and takes a step back. "Step out of the car,
 sir." His words are directed at me, so I do what he says. I open the
 door and step out. Almost immediately, he grabs me by the arm and pulls
 until I willingly turn and lay my arms on the hood. He begins frisking
@@ -6797,30 +6723,30 @@ couple. It was earlier."
 out of the car. Luckily, my father gets the door open. At least he's
 sober enough to do that.
 
-"Come around the car," Trey says to my father. He watches as my father
+"Come around the car," X says to my father. He watches as my father
 stumbles from the passenger side, all the way to where I'm standing,
 holding the edge of the car for support during his journey. He's
 obviously drunk and I'm honestly not sure if it's illegal for a
 passenger to be intoxicated.
 
-As far as Trey knows, my father wasn't driving.
+As far as X knows, my father wasn't driving.
 
 "Do I have permission to search the vehicle?"
 
 I look at my father for guidance, but he's leaning against the car with
 his eyes closed. He looks ready to fall asleep. I debate whether or not
-to refuse the search, but figure that would just give Trey more reason
+to refuse the search, but figure that would just give X more reason
 to become suspicious. Besides, my father knows the repercussions of
 traveling with anything that could get him into trouble, so even though
 he was dumb enough to drive after drinking tonight, I seriously doubt he
 would actually have anything in his possession that could jeopardize his
-career. I casually shrug and then say, "Go ahead." I just want Trey to
+career. I casually shrug and then say, "Go ahead." I just want X to
 get revenge out of his system so he can be done with it and leave.
 
-Trey orders us to stand near the rear of the vehicle while he leans
+X orders us to stand near the rear of the vehicle while he leans
 across the front seat. My father is alert now, watching him closely.
 He's wringing his hands together and his eyes are wide with fear. The
-look on his face is enough for me to know that Trey is more than likely
+look on his face is enough for me to know that X is more than likely
 going to find something inside this car.
 
 "Dad," I whisper, disappointed. His eyes meet mine and they're full of
@@ -6829,18 +6755,18 @@ apologies.
 I can't count the number of times my father has promised me he was going
 to get help. I think he waited a little too long.
 
-My father closes his eyes when Trey begins making his way to the rear of
+My father closes his eyes when X begins making his way to the rear of
 the vehicle. He sets one, two, three bottles of pills on the car. He
 proceeds to open each one to inspect the contents.
 
-"Looks like Oxy," Trey says, rolling a pill between his thumb and
+"Looks like Oxy," X says, rolling a pill between his thumb and
 forefinger. He looks at me and then at my father. "Either of you have a
 prescription for these?"
 
 I look at my father, hoping beyond all hope that he does, in fact, have
 a prescription. I know it's wishful thinking, though.
 
-Trey smiles. *The bastard smiles like he just hit gold.* He leans his
+X smiles. *The bastard smiles like he just hit gold.* He leans his
 elbows on the car and begins putting the pills back into their bottles,
 one by one. "You know," he says, looking at neither of us, but speaking
 to us both, "Oxy is considered a penalty group one drug when obtained
@@ -6862,10 +6788,10 @@ consideration what would happen if a defense attorney were to be charged
 with a felony. I'm almost certain that would result in the loss of his
 license to practice law."
 
-Trey walks around the vehicle and steps between my father and me. He
+X walks around the vehicle and steps between my father and me. He
 eyes my father up and down. "Think about that for a second. A lawyer,
 whose entire career consists of defending criminals, loses his career
-and *becomes* the criminal. Irony at its best." Trey then turns and
+and *becomes* the criminal. Irony at its best." X then turns and
 faces me full on. "Did you work tonight, Gentry?"
 
 I tilt my head, confused by his line of questioning.
@@ -6884,12 +6810,12 @@ bottles of pills between his hands. "I saw you leaving the studio with
 someone earlier tonight. A girl?"
 
 Was he following me? Why would he be following me? And why would he be
-asking about Auburn?
+asking about Beauty?
 
 My throat runs dry.
 
 I can't believe I haven't put two and two together until this moment.
-*Of course* Auburn would have a connection to Trey. His family is
+*Of course* Beauty would have a connection to X. His family is
 probably the reason she's back in Texas.
 
 "Yeah," I say, finding a way to downplay it. "She worked for me tonight,
@@ -6916,7 +6842,7 @@ My father steps forward. "Those are---"
 them, but he isn't sober enough to realize what that could do to his
 career.
 
-Trey laughs again, and I'm honestly sick of hearing that noise.
+X laughs again, and I'm honestly sick of hearing that noise.
 "Anyway," he says, "if she needs an escort home, she has me for that."
 
 He slams the pills down on the hood. "So, which one of you belongs to
@@ -6927,7 +6853,7 @@ doesn't know what to say. I don't give him the chance.
 
 "They're mine."
 
-I close my eyes and I think about Auburn, because this moment and Trey's
+I close my eyes and I think about Beauty, because this moment and X's
 indirect threat to stay away from her is about to take away whatever
 chance we might have had.
 
@@ -6945,9 +6871,9 @@ My hands are pulled behind me, and the cuffs are snapped into place.
 
 []{#index_split_019.html}
 
-## **Auburn** {#index_split_019.html#calibre_pb_18 .calibre4}
+## **Beauty** {#index_split_019.html#calibre_pb_18 .calibre4}
 
-It's been twenty-eight days since Owen was sentenced to ninety days in
+It's been twenty-eight days since Handsome was sentenced to ninety days in
 jail. A lot can happen in twenty-eight days.
 
 I tuck the blanket tighter around his body and lean in to kiss AJ on the
@@ -6962,39 +6888,39 @@ I nod and give him another hug. Saying good-bye to him, knowing he's not
 sleeping in a bed in my home, is the hardest part for me. I should be
 tucking him into bed in a home we share together.
 
-However, whatever Trey said to Lydia worked, because I've been coming
+However, whatever X said to Y worked, because I've been coming
 over more nights during the week and she hasn't said a single negative
 thing to me.
 
-"Ready?" Trey says from behind me.
+"Ready?" X says from behind me.
 
 "Good night, AJ. I'll love you forever."
 
 He smiles. "Good night, Mom. I'll love you forever."
 
 I flip the light switch off as I exit the room and pull the door shut.
-Trey reaches for my hand and slides his fingers through mine as we walk
+X reaches for my hand and slides his fingers through mine as we walk
 toward the living room. I look down at our hands, linked together, and
 feel nothing but guilt. I've tried for the past few weeks to reciprocate
 the feelings he has for me, but so far it hasn't worked out like I'd
 hoped.
 
-We make our way through the living room, and Lydia is seated on the
+We make our way through the living room, and Y is seated on the
 sofa. Her eyes immediately fall to our hands. She smiles briefly, and
-I'm not sure what that smile means. Trey said she didn't really have a
+I'm not sure what that smile means. X said she didn't really have a
 reaction when he told her he was taking me on our first official date
 last week, but I know she has to have an opinion about it. I'd almost
-think she would be happy, because having me linked to her through Trey
+think she would be happy, because having me linked to her through X
 in a positive way means there's less of a threat of me taking my son and
 moving back to Portland.
 
-"Do you work tonight?" she asks Trey.
+"Do you work tonight?" she asks X.
 
 He nods as he releases my hand and reaches for the key that unlocks the
 entryway closet. "I'm on night shift for the next three weeks," he says.
 He inserts the key into the door and retrieves his gun from the case.
 
-My attention moves from Trey to a picture of Adam hanging on the living
+My attention moves from X to a picture of Adam hanging on the living
 room wall. He can't be more than fourteen in the picture. Every time I
 come here I do my best to avoid looking at it, but I'm shocked at how
 much AJ looks like his father. The older AJ gets, the more of Adam's
@@ -7004,18 +6930,18 @@ age of sixteen makes me wonder what he
 []{#index_split_019.html#p104}![](./index-104_1.jpg){.calibre2}
 
 would have looked like as an adult. If he were alive now, would he look
-like Trey? Will AJ look like Trey?
+like X? Will AJ look like X?
 
-"Auburn."
+"Beauty."
 
-Trey's voice is so close, it makes me jump. When I look at him, he cuts
+X's voice is so close, it makes me jump. When I look at him, he cuts
 his eyes briefly to the picture of Adam and then turns toward the front
 door. He looks disappointed that I was standing here staring at the
 picture, and it makes me feel somewhat guilty. It has to be hard for
 him, knowing I felt so much for his brother. I know it would be even
 harder for him if he knew how much I *still* felt for his brother.
 
-"Good night, Lydia," I say as I make my way toward the front door.
+"Good night, Y," I say as I make my way toward the front door.
 
 She smiles, but there's something about her smile that's always been a
 bit off to me. Almost as if there's blame behind it. That could be my
@@ -7025,12 +6951,12 @@ think she liked how Adam felt about me, and I certainly know she didn't
 like the amount of time he wanted to spend with me.
 
 And that worries me to an extent, because as much as she seems in
-support of Trey and me being in a relationship, I worry about what will
+support of X and me being in a relationship, I worry about what will
 happen if things don't work out between us. Which is exactly why I
 haven't made things official, because once I do, I need to be prepared
-for what could happen with AJ if Trey and I don't last as a couple.
+for what could happen with AJ if X and I don't last as a couple.
 
-Trey walks me to my front door, like he's done almost every night for
+X walks me to my front door, like he's done almost every night for
 the past week. I know he's still waiting for me to invite him in, but
 I'm just not there yet. I'm not sure when I will be, but I did finally
 allow him to kiss me last night, which wasn't exactly what I had in
@@ -7042,11 +6968,11 @@ of reasons.
 I still feel uneasy about the fact that I used to be in love with his
 brother. I might still be in love with his brother, and that may never
 go away. I'm also uneasy about the fact that his brother is the only
-person I've ever had sex with. I'm also disturbed that AJ has known Trey
+person I've ever had sex with. I'm also disturbed that AJ has known X
 as his uncle his whole life, and I don't want it to confuse him if it
 gets serious between us.
 
-There's also the whole attraction thing. Trey is definitely a
+There's also the whole attraction thing. X is definitely a
 good-looking guy. He's confident and has a great career. But there's
 something about him that goes deeper than his muscular build or his
 perfectly groomed, dark hair. Something that is completely opposite from
@@ -7055,13 +6981,13 @@ Adam. Something that actually turns me off.
 There was a goodness about Adam. A calmness. When I was with him, I felt
 safe.
 
-I got the same sense from Owen, which I think is why I was drawn to him.
+I got the same sense from Handsome, which I think is why I was drawn to him.
 He had a lot of the same qualities that Adam had.
 
-So far, I don't get that from Trey. I try not to think about the fact
+So far, I don't get that from X. I try not to think about the fact
 that I could be making a commitment to someone I'm afraid may not be a
-good person. But I've associated Trey with Lydia for as long as I've
-known him, so it may not be a question of Trey's character. I may have
+good person. But I've associated X with Y for as long as I've
+known him, so it may not be a question of X's character. I may have
 judged him unfairly, simply because I feel that his mother isn't a good
 person.
 
@@ -7072,29 +6998,29 @@ can give people a certain connection they wouldn't otherwise have.
 I unlock my door and inhale a slow breath before turning around. I try
 to get in the mind-set that I want him to kiss me, that his kiss could
 feel good and exciting, but I know for a fact I won't feel even a
-fraction of what I felt when Owen kissed me.
+fraction of what I felt when Handsome kissed me.
 
 []{#index_split_019.html#p105}That was a kiss.
 
-I close my eyes and try to wipe the thoughts of Owen out of my head, but
+I close my eyes and try to wipe the thoughts of Handsome out of my head, but
 it's hard. When you connect with someone that fast and feel that much
 from their kiss, it's not so easy to just forget them when they do
-something to hurt you. And even though Owen turned out to have issues
+something to hurt you. And even though Handsome turned out to have issues
 far beyond what I want to get immersed in, I still can't stop thinking
 about him. Maybe it's because the person I got to know and the person he
 turned out to be don't seem like they could be the same people. And as
 much as I try to forget about him, I can't help but worry. I worry about
 how he's doing. I worry about how long he'll be in jail. I worry about
-his studio. I worry about Owen-Cat, because I still have her and I know
-that as soon as Owen is released, I'll have to see him again in order to
+his studio. I worry about Handsome-Cat, because I still have her and I know
+that as soon as Handsome is released, I'll have to see him again in order to
 give him his cat back.
 
-I worry about how I'm going to be able to hide that from Trey, because
-right now Trey thinks Owen-Cat belongs to Emory.
+I worry about how I'm going to be able to hide that from X, because
+right now X thinks Handsome-Cat belongs to Emory.
 
 He also thinks the cat's name is Sparkles.
 
-"Do you work tomorrow?" Trey asks.
+"Do you work tomorrow?" X asks.
 
 I turn around and look up at him. He's a lot taller than me, and it
 sometimes intimidates me. I nod.
@@ -7103,12 +7029,12 @@ sometimes intimidates me. I nod.
 
 He lifts his hand to my neck and leans in for a kiss. I close my eyes
 and do my best to enjoy his mouth when it comes to rest against mine. I
-imagine I'm kissing Owen for a second, and I hate that I do that.
+imagine I'm kissing Handsome for a second, and I hate that I do that.
 
 This kiss is a short one. He's already late for work, so I'm spared the
 awkwardness of not inviting him inside.
 
-Trey smiles down at me. "That's twice you've let me kiss you."
+X smiles down at me. "That's twice you've let me kiss you."
 
 I smile.
 
@@ -7125,15 +7051,15 @@ The air in my lungs depletes, and I have to hide my struggle for breath.
 I don't want him to see how his words have affected me, so I nod
 quickly. "Why would he want revenge on you?"
 
-"Because, Auburn. I have what he can't have."
+"Because, Beauty. I have what he can't have."
 
-That makes me uneasy, because I don't like that Trey thinks he "has me."
-And that's another difference between Trey and Owen. I get the feeling
-Owen would never say he "has me."
+That makes me uneasy, because I don't like that X thinks he "has me."
+And that's another difference between X and Handsome. I get the feeling
+Handsome would never say he "has me."
 
 "I'll keep it locked. Promise."
 
-Trey nods and heads down the hall. I close the door behind me and lock
+X nods and heads down the hall. I close the door behind me and lock
 it.
 
 I stare at the lock.
@@ -7142,28 +7068,28 @@ I unlock it.
 
 I don't know why.
 
-Owen-Cat purrs at my feet, so I bend down and pick her up, then walk
+Handsome-Cat purrs at my feet, so I bend down and pick her up, then walk
 into my bedroom. The first thing I do, which is the first thing I did
-last night after kissing Trey, is brush my teeth. I know it's an absurd
-thought, but kissing Trey makes me feel like I'm cheating on Owen.
+last night after kissing X, is brush my teeth. I know it's an absurd
+thought, but kissing X makes me feel like I'm cheating on Handsome.
 
 When I finish brushing my teeth, I walk back into my bedroom and see
-Owen-Cat make her way inside the tent. I didn't have the heart to take
+Handsome-Cat make her way inside the tent. I didn't have the heart to take
 it down, mostly because I know as soon as AJ is allowed to stay the
 night here, he'll love it. I crawl inside the tent and lie on my back. I
-pull Owen-Cat onto my stomach and begin petting her.
+pull Handsome-Cat onto my stomach and begin petting her.
 
 []{#index_split_019.html#p106}My emotions are all over the place right
-now. I feel a rush of adrenaline, knowing Owen is no longer in jail and
+now. I feel a rush of adrenaline, knowing Handsome is no longer in jail and
 may very well be coming for his cat sometime this week. But I'm also
 filled with a nervous energy, because I don't know what will happen when
 I see him again. And I hate that the thought of possibly seeing him
-again fills me with more anticipation than Trey's kiss does.
+again fills me with more anticipation than X's kiss does.
 
-Owen-Cat jumps off my chest when my phone receives a text message. I
+Handsome-Cat jumps off my chest when my phone receives a text message. I
 pull it out of my pocket and unlock the screen.
 
-My heart tries to escape from my chest when I read the text from Owen.
+My heart tries to escape from my chest when I read the text from Handsome.
 
 *Meat Dress.*
 
@@ -7192,7 +7118,7 @@ I kind of want him to do both.
 
 []{#index_split_020.html}
 
-## **Owen** {#index_split_020.html#calibre_pb_19 .calibre4}
+## **Handsome** {#index_split_020.html#calibre_pb_19 .calibre4}
 
 I wish she knew how much I thought about her. How every night, I
 questioned whether the tightness in my chest could actually be the
@@ -7203,7 +7129,7 @@ confuse that with feelings for another person.
 Either way, the feeling is there. The pressure, the ache, the slow build
 in my stomach that's encouraging me to close the distance between us and
 take her mouth with mine. I would have done that by now if I hadn't seen
-Trey leaving her apartment on my way over. Luckily, he's an unobservant
+X leaving her apartment on my way over. Luckily, he's an unobservant
 prick, so he didn't even notice me.
 
 I definitely saw him, though. And it makes me wonder what he was doing
@@ -7213,12 +7139,12 @@ can't squash my curiosity.
 He came to see me in jail last week. I was told I had a visitor, and I
 expected it to be my father.
 
-There was a very small part of me that was hoping it was Auburn. I never
+There was a very small part of me that was hoping it was Beauty. I never
 expected her to come see me while I was in jail, but I think the hope
 that it might happen kept me more positive than I would have been
 otherwise.
 
-When I walked into the visitation room and saw Trey standing there, at
+When I walked into the visitation room and saw X standing there, at
 first I didn't think he was there to see me. But once his glare fell on
 me, it became clear. I walked to my chair and took a seat, and he did
 the same.
@@ -7233,13 +7159,13 @@ it together. He finally stood up, but I remained seated. He walked
 around the table, poised to head toward the exit behind me, but instead
 he paused and looked down on me.
 
-"Stay away from my girl, Owen."
+"Stay away from my girl, Handsome."
 
 This is when he lost my eye contact. Not because he pissed me off or
 made me nervous, but because his words were an excruciating punch in the
-gut. The fact that he referred to Auburn as his girl is the last thing I
+gut. The fact that he referred to Beauty as his girl is the last thing I
 wanted to hear, and that has nothing to do with my jealousy and
-everything to do with my instincts regarding Trey.
+everything to do with my instincts regarding X.
 
 And while I have to admit I hate that I've screwed my life up to the
 point that it would negatively affect us if we were together, I hate it
@@ -7292,7 +7218,7 @@ I notice how she pulls away slightly. I drop my hand.
 
 It's like she doesn't want to start the conversation because she knows
 the first thing that needs to be put out there is her relationship with
-Trey. I don't want to put her in an awkward position, but I also need to
+X. I don't want to put her in an awkward position, but I also need to
 know the truth. I clear my throat and somehow release the words that
 don't want answers.
 
@@ -7332,7 +7258,7 @@ She closes her eyes as if she's ashamed. "Like I said . . . it's
 complicated."
 
 I reach over and grab her hand. I pull it to my mouth and kiss the top
-of it. "Auburn, look at me."
+of it. "Beauty, look at me."
 
 []{#index_split_020.html#p109}![](./index-109_1.jpg){.calibre2}
 
@@ -7347,7 +7273,7 @@ can't be together. The reasons we can't be together are all my fault.
 Not hers.
 
 "I get it. I would never want to be a part of anything that could keep
-you away from your son. But you have to understand that Trey is not the
+you away from your son. But you have to understand that X is not the
 answer. He's not a good person, and you don't want AJ to grow up with
 him as an example."
 
@@ -7358,7 +7284,7 @@ new to her. I know she knows what kind of person he is.
 "He loves AJ. He's good to him."
 
 "For how long?" I ask her. "How long does he have to put on this act to
-win you over? Because it won't last, Auburn."
+win you over? Because it won't last, Beauty."
 
 She brings her hands up to her face and her shoulders begin to shake. I
 immediately wrap my arm around her and pull her to my chest. I didn't
@@ -7485,7 +7411,7 @@ now, he's not doing a goddamn thing to fight his.
 
 I open the lid and pour his pills into my palm and begin to count them.
 
-"Owen?" my father mutters. He raises himself to a seated position. He's
+"Handsome?" my father mutters. He raises himself to a seated position. He's
 carefully eyeing the pills in my hand, more focused on what I'm going to
 do to them than he is on the fact that I've been released
 
@@ -7498,13 +7424,13 @@ between my knees and smile at my father.
 
 My father's expression says it all. He's completely confused.
 
-"Her name is Auburn." I stand up and walk to the mantel on the
+"Her name is Beauty." I stand up and walk to the mantel on the
 fireplace. I look at the last family photo we ever took. It was more
 than a year before the accident, and I hate that this is the last memory
 I have of what they look like. I want a more recent memory of them in my
 mind, but memories fade a lot faster than photographs.
 
-"That's good, Owen," my father mutters. "But it's after midnight.
+"That's good, Handsome," my father mutters. "But it's after midnight.
 Couldn't you have told me tomorrow?"
 
 I return to where he's seated, but I don't sit this time. Instead, I
@@ -7520,7 +7446,7 @@ continuing. I want to give him time to absorb everything I'm saying.
 "She has the same middle name as me."
 
 He raises an eyebrow over his bloodshot eye. "Having the same middle
-name doesn't necessarily make it fate, Owen. But I'm happy you're
+name doesn't necessarily make it fate, Handsome. But I'm happy you're
 happy."
 
 My father rubs his head, still confused as to why I'm here. I'm sure
@@ -7546,7 +7472,7 @@ I take a seat in front of him. I stare him directly in the eye. "No.
 He's not mine. But if he were, I guarantee you I'd never put him in the
 positions you've put me in the last few years."
 
-My father's eyes fall to the floor. "Owen . . .," he says. "I never
+My father's eyes fall to the floor. "Handsome . . .," he says. "I never
 asked you to---"
 
 "You never asked me *not* to!" I yell. I'm standing again, staring down
@@ -7556,14 +7482,14 @@ I grab the bottle of pills and walk to the kitchen. I pour them down the
 sink and turn the water on.
 
 When all the pills are gone, I head toward his office. I hear him coming
-after me when he realizes what I'm doing. "Owen!" he yells.
+after me when he realizes what I'm doing. "Handsome!" he yells.
 
 I know he also receives a legal prescription, aside from what I'm able
 to get him, so I walk behind the desk and pull open the drawer. I find
 another half-empty bottle of pills. He knows not to try to stop me
 physically, so he steps aside, all the while begging me not to do this.
 
-"Owen, you know I need those. You know what happens when I don't take
+"Handsome, you know I need those. You know what happens when I don't take
 them."
 
 I don't listen to it this time. I begin pouring them down the drain,
@@ -7593,7 +7519,7 @@ I turn around and head for the front door, but not before walking by the
 mantel and taking the picture frame. I pass by him and walk out the
 front door.
 
-"Owen, wait!"
+"Handsome, wait!"
 
 I pause before descending the stairs and face him. He stands in the
 doorway, waiting for me to yell again. I don't. The second I see his
@@ -7613,18 +7539,18 @@ I turn around, and I walk away from him.
 
 []{#index_split_021.html}
 
-## **Auburn** {#index_split_021.html#calibre_pb_20 .calibre4}
+## **Beauty** {#index_split_021.html#calibre_pb_20 .calibre4}
 
 AJ, do you want chocolate chip or blueberry?"
 
-We're grocery shopping. AJ, Trey, and I. The last time I was at this
-Target was with Owen, and that's been a while. Almost three months to be
+We're grocery shopping. AJ, X, and I. The last time I was at this
+Target was with Handsome, and that's been a while. Almost three months to be
 exact. Not that I'm counting. I'm totally counting. I do everything I
 can to make it stop. I've been trying to focus on this thing developing
-between Trey and me, but I'm constantly comparing him to Owen.
+between X and me, but I'm constantly comparing him to Handsome.
 
 I barely knew the guy, but somehow he reached a part of me that no one
-has reached since I was with Adam. And despite the things Owen has done,
+has reached since I was with Adam. And despite the things Handsome has done,
 I know he's a good person. As much as I try to get over the way my chest
 feels when I think about him, the feelings are still there and I'm at a
 loss as to how to make them go away.
@@ -7635,34 +7561,34 @@ I snap out of my trance. "Can you what?"
 
 "Get a toy."
 
-I begin to shake my head, but Trey answers before I have the chance to.
+I begin to shake my head, but X answers before I have the chance to.
 "Yeah, let's go look at the toys." He grabs AJ's hand and begins walking
 backward. "Meet us in toys when you're finished," he says, turning away.
 
 I watch them. They're both laughing, and AJ's little hand is engulfed by
-Trey's and it makes me hate myself for not trying harder. Trey loves AJ
-and AJ obviously loves Trey and here I am being completely selfish,
-simply because I don't feel the same connection to Trey as I did with
-Owen. I spent two days with Owen. That's it. I probably would have found
+X's and it makes me hate myself for not trying harder. X loves AJ
+and AJ obviously loves X and here I am being completely selfish,
+simply because I don't feel the same connection to X as I did with
+Handsome. I spent two days with Handsome. That's it. I probably would have found
 something I didn't like about him had I spent more time with him, so I
-could very well be caught up in the *idea* of Owen rather than actual
+could very well be caught up in the *idea* of Handsome rather than actual
 feelings toward him.
 
 Looking at it this way makes me feel somewhat better. I may not have had
-an instant connection to Trey but it's definitely growing. Especially
+an instant connection to X but it's definitely growing. Especially
 with the way he treats AJ. Anyone who can make AJ happy makes me happy.
 
 For the first time in a long time, I actually catch myself smiling over
-the thought of Trey rather than the thought of Owen. I grab most of the
+the thought of X rather than the thought of Handsome. I grab most of the
 items on the list before heading toward the toy section. I take a
 shortcut through sporting goods and come to an immediate stop as soon as
 I round a corner.
 
 If fate plays jokes, this is the absolute worst one.
 
-Owen is staring back at me with as much disbelief registered on his face
+Handsome is staring back at me with as much disbelief registered on his face
 as I'm sure is on mine. In an instant, everything I've been trying to
-feel for Trey is reduced tenfold, and it's all directed toward Owen. I
+feel for X is reduced tenfold, and it's all directed toward Handsome. I
 grip the cart with my hands and debate whether or not to turn in the
 opposite direction without speaking to him. He would understand, I'm
 sure.
@@ -7674,37 +7600,37 @@ another. Neither of us is speaking. Neither of us is retreating.
 We're both just staring.
 
 My entire body feels his stare, and I physically ache in every part of
-me. The main reason I've doubted what's happening between Trey and
+me. The main reason I've doubted what's happening between X and
 myself is standing right in front of me, reminding me of what true
 feelings for someone should be like.
 
-Owen smiles, and I suddenly wish we were in the cleaning aisle, because
+Handsome smiles, and I suddenly wish we were in the cleaning aisle, because
 someone is going to have to mop me up off this floor.
 
 He glances to his left and then his right before his gaze lands back on
 me. "Aisle thirteen," he says with a grin. "Must be fate."
 
 I smile, but my smile is robbed by the sound of AJ's voice. "Mommy,
-look!" he says as he tosses two toys into the cart. "Trey said I could
+look!" he says as he tosses two toys into the cart. "X said I could
 have both."
 
-Trey.
+X.
 
-Trey, Trey, Trey, who is probably behind me right now, based on Owen's
+X, X, X, who is probably behind me right now, based on Handsome's
 reaction. He stiffens and stands straight, gripping his cart with both
 hands. His eyes are on someone behind me.
 
-An arm slips around my waist, gripping me possessively. Trey stands
-beside me and I can feel him eyeing Owen. He moves his hand to my lower
+An arm slips around my waist, gripping me possessively. X stands
+beside me and I can feel him eyeing Handsome. He moves his hand to my lower
 back and then his lips meet my cheek. I close my eyes because I don't
-want to see the look on Owen's face. "Come on, babe," Trey says, urging
+want to see the look on Handsome's face. "Come on, babe," X says, urging
 me to turn around. He's never called me babe before. I know he's only
-using the term in front of Owen to make our relationship seem more than
+using the term in front of Handsome to make our relationship seem more than
 what it is.
 
-After another tug on my arm, I finally turn and walk with Trey.
+After another tug on my arm, I finally turn and walk with X.
 
-We finish getting the few items that are left on my list. Trey doesn't
+We finish getting the few items that are left on my list. X doesn't
 speak to me the entire time we're shopping. He's keeping conversation
 going with AJ, but I can tell he's angry. My stomach is a ball of nerves
 because he's never given me the silent treatment like this before and I
@@ -7713,7 +7639,7 @@ don't know what to expect.
 The silent treatment continues through the checkout line, all the way to
 his car. He loads the groceries into the trunk while I buckle AJ into
 the backseat. When I have him strapped into his booster seat, I close
-the door and turn to find Trey leaning against the car, staring at me.
+the door and turn to find X leaning against the car, staring at me.
 He's so still, he doesn't even look like he's breathing.
 
 "Did you speak to him?"
@@ -7721,7 +7647,7 @@ He's so still, he doesn't even look like he's breathing.
 I shake my head. "No. I had just turned the corner right before you and
 AJ walked up."
 
-Trey's arms are folded across his chest and his jaw is tense. He looks
+X's arms are folded across his chest and his jaw is tense. He looks
 over my shoulder for several seconds before bringing his eyes back to
 mine.
 
@@ -7730,9 +7656,9 @@ mine.
 I stand up straighter, shocked at his question. Especially because we're
 standing right outside AJ's door. I glance inside the car at AJ but his
 focus is on his toys and not at all on the two of us. When I look back
-at Trey, I think I'm angrier than he is.
+at X, I think I'm angrier than he is.
 
-"You can't be mad at me for running into someone at a store, Trey. I
+"You can't be mad at me for running into someone at a store, X. I
 don't control who shops here."
 
 I try to move past him, but he grabs my arm and pushes me against the
@@ -7740,7 +7666,7 @@ car with the weight of his chest against mine. He brings his hand up to
 the side of my head and lowers his mouth to my ear. My heart is beating
 erratically, because I have no idea what he's about to do.
 
-"Auburn," he says, his voice a deep, threatening whisper. "He's been
+"Beauty," he says, his voice a deep, threatening whisper. "He's been
 inside your apartment. He's been in your bedroom. He was in that stupid
 fucking tent with you. Now I need you to tell me if he's ever been
 inside *you*."
@@ -7756,7 +7682,7 @@ right now.
 
 "No," I whisper. "It wasn't like that. I barely knew him."
 
-Trey pulls back a few inches and looks me in the eye. "Good," he says.
+X pulls back a few inches and looks me in the eye. "Good," he says.
 "Because the way he was watching you made me think otherwise." He
 presses his lips against my forehead and relieves some of the pressure
 around my wrist. He smiles gently at me, but the smile has the opposite
@@ -7771,27 +7697,27 @@ exhale, relieved the moment is over but knowing full well that his
 reaction is a huge red flag.
 
 As if my attention is being summoned, my eyes fall to a car across the
-parking lot. Owen is standing next to it, staring in my direction. The
+parking lot. Handsome is standing next to it, staring in my direction. The
 look on his face makes it apparent that he witnessed everything that
 just happened. However, from across the parking lot it could have very
 well looked like a tender moment rather than what it actually was. Which
-could also explain the pained look on Owen's face.
+could also explain the pained look on Handsome's face.
 
-He opens his car door just as Trey opens his. I keep my eyes focused on
-Owen long enough to see him lift a hand to his heart and clench it in a
+He opens his car door just as X opens his. I keep my eyes focused on
+Handsome long enough to see him lift a hand to his heart and clench it in a
 fist. The words he spoke to me about how much he missed his mother and
 brother replay in my head. *"Sometimes I miss them so much, it hurts me
 right here. It feels* *like someone is squeezing my heart with the
 strength of the entire goddamn world."*
 
-Trey pulls out of the parking lot and right before Owen is out of my
+X pulls out of the parking lot and right before Handsome is out of my
 view, I inconspicuously lift my fist to my own chest. Our eyes remain
 locked until they can't anymore.
 
-The incident at the grocery store yesterday wasn't mentioned again. Trey
-and AJ spent the entire evening at my house, and Trey acted as if
+The incident at the grocery store yesterday wasn't mentioned again. X
+and AJ spent the entire evening at my house, and X acted as if
 nothing was amiss while he cooked AJ chocolate chip pancakes. In fact,
-if anything, Trey was in an extra-good mood. I don't know if it was a
+if anything, X was in an extra-good mood. I don't know if it was a
 front to make up for the anger he expressed in the parking lot or if he
 really does enjoy spending the time he does with the two of us.
 
@@ -7800,22 +7726,22 @@ see me for four days and he didn't want to leave on bad terms. He left
 for a conference in San Antonio this morning, and I could tell when he
 told me good-bye last night that he was uneasy about leaving me. He
 repeatedly asked me about my schedule and what plans I have for the
-weekend. Lydia is taking AJ to Pasadena for their weekend visit with her
+weekend. Y is taking AJ to Pasadena for their weekend visit with her
 family. If I didn't have to work today, I would have gone with them.
 
 But I didn't go, and now here I am with an entire weekend ahead of me
-and absolutely nothing to do; I think that makes Trey nervous. He
-obviously has trust issues when it comes to Owen.
+and absolutely nothing to do; I think that makes X nervous. He
+obviously has trust issues when it comes to Handsome.
 
-Rightfully so. After all, here I am, two hours after Trey has left the
-city of Dallas, and I'm standing in front of Owen's studio. Every day
+Rightfully so. After all, here I am, two hours after X has left the
+city of Dallas, and I'm standing in front of Handsome's studio. Every day
 that I walk by his studio, I inconspicuously slip a piece of paper in
 the slot. I've left over twenty confessions in the last few weeks. I
 know he's flooded with confessions, so there's no way he would know
 which ones were mine. But it makes me feel better to leave them. Most of
 the confessions are trivial things that have nothing to do with him.
 They usually have to do with AJ, and I never write them in such a way
-that Owen would be able to tell it was me. I'm sure he would never even
+that Handsome would be able to tell it was me. I'm sure he would never even
 guess that I leave them. But it feels like a form of therapy, anyway.
 
 I look down at the confession I just wrote.
@@ -7828,7 +7754,7 @@ I fold it in two and slip it through the slot, not thinking twice about
 it. Since that moment between us in the grocery store yesterday, I can
 still feel him. I want to hear his voice again. I want to see his smile
 again. I keep telling myself that leaving this confession is just to get
-closure so I can move ahead with Trey, but I know it's for purely
+closure so I can move ahead with X, but I know it's for purely
 selfish reasons.
 
 I grab another piece of paper from my purse and quickly scribble words
@@ -7856,7 +7782,7 @@ piece of paper and write on it, knowing I should somehow get this paper
 and pen out of my own reach.
 
 You really should have a way for people to retract their confessions,
-Owen. Like maybe a twenty-second return policy.
+Handsome. Like maybe a twenty-second return policy.
 
 I slide that one through the door as well, and shove the paper and pen
 into my purse.
@@ -7869,7 +7795,7 @@ done. Maybe he won't read them until Monday, and the weekend will be
 over.
 
 It's been eight hours since my slipup this morning as I was walking past
-Owen's studio. I've had a lot of time to consider why I would even think
+Handsome's studio. I've had a lot of time to consider why I would even think
 it was okay to leave something like that for him to read. I know it was
 a weak moment, but it isn't fair of me to do that to him. If he really
 did develop feelings for me in the short time I knew him, the fact that
@@ -7878,27 +7804,27 @@ stupid notes like I've been leaving for the past few weeks, even though
 today was the first day I actually left confessions that pertained to
 the two of us.
 
-I've made my decision though, and even if I don't feel for Trey the way
+I've made my decision though, and even if I don't feel for X the way
 he feels for me, I would never betray him. Once I make a commitment to
 someone, I'm the type of person who will honor that commitment.
 
 We've had the discussion about not seeing other people, even though to
 me it still doesn't necessarily feel like *we're* even seeing each
 other. This means I need to somehow find a way to get over the thought
-of Owen. I need to stop worrying about him. I need to stop walking by
+of Handsome. I need to stop worrying about him. I need to stop walking by
 his studio when I know there are different routes I could take. I need
-to put my focus and energy into my relationship with Trey, because if I
-want Trey to be a figure in AJ's life, I need to be committed to making
+to put my focus and energy into my relationship with X, because if I
+want X to be a figure in AJ's life, I need to be committed to making
 that relationship work.
 
-[]{#index_split_021.html#p117}And Trey has been good to me. I know his
+[]{#index_split_021.html#p117}And X has been good to me. I know his
 bout of jealousy in the parking lot yesterday scared me, but I can't
-blame him. Seeing Owen and me together more than likely filled him with
+blame him. Seeing Handsome and me together more than likely filled him with
 insecurity, so of course he's angry. And he's good to AJ. He could
 provide for us in a way that I can't do on my own.
 
 There isn't a reason in the world why I shouldn't want to make this work
-with Trey other than my own selfishness.
+with X other than my own selfishness.
 
 "I'm leaving," Donna says, peeking around the corner. "Do you mind
 locking up?"
@@ -7921,11 +7847,11 @@ He's standing by the front door, looking around the salon. When his gaze
 falls on me, the song playing through the overhead speaker comes to a
 timely end and a heavy silence fills the room.
 
-If I could feel for Trey even a fraction of what Owen makes me feel just
+If I could feel for X even a fraction of what Handsome makes me feel just
 standing across the room from me, I could probably make that
 relationship work without issue.
 
-But I don't feel this with anyone else. Just Owen.
+But I don't feel this with anyone else. Just Handsome.
 
 He begins to walk toward me with quiet confidence. I'm not moving at
 all. I'm not even sure my heart is moving. I know my lungs aren't
@@ -8005,7 +7931,7 @@ confessions. He didn't even tell me what made him stop by.
 "Wait," I call out to him. Just as he reaches the door, he turns around,
 slowly. I try to figure out what to say to him, but nothing I really
 want to say will come out. Instead, I look down at the fifty-dollar bill
-and grab it, holding it up. "This is way too much money, Owen."
+and grab it, holding it up. "This is way too much money, Handsome."
 
 He stares quietly for what seems like an eternity before he opens the
 door and walks out without a word.
@@ -8038,14 +7964,14 @@ I've never wanted to do the wrong thing so much in my entire life.
 
 When I pause in front of his studio, I'm contemplating making a decision
 that I won't be proud of tomorrow. If I walk inside, I know what will
-happen between us. And while I know with Trey being out of town, the
+happen between us. And while I know with X being out of town, the
 likelihood of his ever finding out about this is slim, it still doesn't
 make it okay.
 
 The thought of his finding out about it also doesn't make me want to do
 it any less.
 
-Before I can even make the choice for myself, the door opens and Owen's
+Before I can even make the choice for myself, the door opens and Handsome's
 hand reaches out for mine. He pulls me inside the dark studio and closes
 the door behind me, clicking the lock into place. I wait for my eyes to
 adjust to the darkness and my conscience to adjust to the fact that I'm
@@ -8054,10 +7980,10 @@ here. Inside his studio.
 "You shouldn't stand outside like that," he says. "Someone might see
 you."
 
-I'm not sure whom he's referring to, but there isn't a chance of Trey
+I'm not sure whom he's referring to, but there isn't a chance of X
 seeing me tonight, considering he's in San Antonio. "He's out of town."
 
-[]{#index_split_021.html#p119}Owen is standing less than two feet away,
+[]{#index_split_021.html#p119}Handsome is standing less than two feet away,
 watching me with his head tilted to the side. I can see a faint smile
 cross his lips. "So I was told."
 
@@ -8079,8 +8005,8 @@ what to do. I just helped make the decision for you."
 
 "I haven't made any decision yet."
 
-He nods. "Yes you have, Auburn. You've made a lot of decisions. You
-chose to be with Trey for the long haul. And now you're choosing to be
+He nods. "Yes you have, Beauty. You've made a lot of decisions. You
+chose to be with X for the long haul. And now you're choosing to be
 with me for the night."
 
 I bite my bottom lip and glance away from him. I don't like his comment,
@@ -8094,7 +8020,7 @@ really is.
 
 "It's the same thing."
 
-He takes a step toward me. "No, Auburn, it isn't. Unfair would be giving
+He takes a step toward me. "No, Beauty, it isn't. Unfair would be giving
 you an ultimatum. Being selfish is doing something like this." His lips
 connect with mine with strength and purpose. His hands slide into my
 hair and wrap around the back of my head. He kisses me like he's giving
@@ -8111,8 +8037,8 @@ is all I know in this moment.
 
 All I want to think about.
 
-But damn it if Trey doesn't force his way into my thoughts. I don't care
-how strong my feelings are for Owen, my loyalty is with Trey. Owen's
+But damn it if X doesn't force his way into my thoughts. I don't care
+how strong my feelings are for Handsome, my loyalty is with X. Handsome's
 actions forced me to make a choice, and now we both have to live with
 the consequences.
 
@@ -8121,12 +8047,12 @@ mouths separate, but my hands remain pressed against him. I can feel the
 deep rise and fall of his chest, and knowing he feels what I feel is
 almost enough for me to pull him back to my mouth.
 
-"Trey," I say breathlessly. "I'm with Trey now."
+"X," I say breathlessly. "I'm with X now."
 
-Owen squeezes his eyes shut, like the sound of his name is painful to
+Handsome squeezes his eyes shut, like the sound of his name is painful to
 hear. He's breathing so heavily, he has to catch his breath before he
 responds. He opens his eyes and fixes his gaze on mine. "Your commitment
-is the only part of you that's with Trey." He lifts his hand and presses
+is the only part of you that's with X." He lifts his hand and presses
 his palm over my shirt, against my heart. "Every other part of you is
 with me."
 
@@ -8136,7 +8062,7 @@ we're flush together. His palm is still pressed to my chest, but now his
 other arm is wrapped around my lower back.
 
 []{#index_split_021.html#p120}"He doesn't make your heart feel like
-this, Auburn. He doesn't make it so crazy that it tries to beat through
+this, Beauty. He doesn't make it so crazy that it tries to beat through
 the walls of your chest."
 
 I close my eyes and lean into him. I think my body makes the choice for
@@ -8160,7 +8086,7 @@ we'll wish we had listened to our hearts when we think back on tonight."
 "That's what scares me," I tell him. "I'm afraid if I listen to my heart
 once, I'll never figure out how to ignore it again."
 
-Owen lowers his mouth to mine, and in a whisper he says, "If only I
+Handsome lowers his mouth to mine, and in a whisper he says, "If only I
 could be so lucky." His mouth connects with mine again, and this time
 I've very aware of every part of me. I'm pulling him to me with as much
 desperation as he's pulling at me. His mouth is everywhere as he kisses
@@ -8191,8 +8117,8 @@ I feel being kissed by him is a feeling that is so rare, it's something
 I'll never experience again after tonight.
 
 That thought terrifies me, and also seals my fate until tomorrow
-morning, because whatever I feel with Owen shouldn't be taken for
-granted. Not even for the sake of loyalty to Trey.
+morning, because whatever I feel with Handsome shouldn't be taken for
+granted. Not even for the sake of loyalty to X.
 
 And I honestly don't care what kind of person that makes me.
 
@@ -8201,7 +8127,7 @@ And I honestly don't care what kind of person that makes me.
 He squeezes my hands. "I'm scared you will."
 
 I pull back and look at him, because I need him to know that my feelings
-for Trey will never match this. "I'll never have this with him, Owen.
+for X will never match this. "I'll never have this with him, Handsome.
 Not even close."
 
 He makes a face that isn't full of relief like I expected. In fact, it's
@@ -8216,7 +8142,7 @@ and it scares me."
 
 []{#index_split_021.html#p121}His hands grip the nape of my neck, and he
 moves his mouth to my ear. "You may not think he deserves you less than
-I do, but that's exactly what I'm saying, Auburn." His hands lower until
+I do, but that's exactly what I'm saying, Beauty." His hands lower until
 he grips my thighs, and then he lifts me. He carries me across the room
 and lowers me down onto the bed. He slides on top of me, cradling my
 head between his forearms. He kisses me gently on the forehead, then
@@ -8262,12 +8188,12 @@ deserve you."
 
 I slide my hands up his arms, along the curves of his shoulders, up the
 sides of his neck, and into his hair. I look him directly in the eyes.
-"You deserve me, Owen."
+"You deserve me, Handsome."
 
 He drops his forehead to the side of my head and grabs my leg, lifting
 it, locking it around his waist.
 
-"And you deserve me, Auburn."
+"And you deserve me, Beauty."
 
 He pushes into me, and I'm not sure which is louder---his groan or my
 sudden outburst of "Oh my God."
@@ -8290,7 +8216,7 @@ He pulls back again and pushes against me at the same time his lips meet
 my cheek. He begins to find a rhythm between each kiss, and he keeps his
 eyes focused on mine with every thrust.
 
-"This is what I want you to remember, Auburn," he says softly. "I don't
+"This is what I want you to remember, Beauty," he says softly. "I don't
 want you to remember what it feels like when I'm inside you. I want you
 to remember how it feels when I look at you."
 
@@ -8324,7 +8250,7 @@ and my heart falls straight into the palms of his hands.
 I'm so worked up, so dizzy, so grateful that I made the decision to
 stay, that I can't even tell when it's over. I'm still breathing so
 heavily, and my heart is pounding against my chest. I'm not sure that
-simply reaching a climax with Owen signifies the end of this experience.
+simply reaching a climax with Handsome signifies the end of this experience.
 Because coming down from being with him feels just as incredible as it
 felt when it was occurring.
 
@@ -8337,7 +8263,7 @@ It reminds me of the day I had to say good-bye to Adam. I knew what we
 felt was more than what people gave us credit for, and being torn away
 from him before I was ready took me forever to get over.
 
-And now, the same thing is happening with Owen. I'm not ready to say
+And now, the same thing is happening with Handsome. I'm not ready to say
 good-bye. I'm scared to say good-bye.
 
 But I have to say good-bye, and it hurts like hell.
@@ -8360,9 +8286,9 @@ through my hair.
 
 []{#index_split_022.html}
 
-## CHAPTER EIGHTEEN {#index_split_022.html#calibre_pb_22 .calibre4 title="CHAPTER EIGHTEEN, **Owen**"}
+## CHAPTER EIGHTEEN {#index_split_022.html#calibre_pb_22 .calibre4 title="CHAPTER EIGHTEEN, **Handsome**"}
 
-### **Owen** {.sigilnotintoc}
+### **Handsome** {.sigilnotintoc}
 
 I should have known she would be gone when I woke up. I felt her
 heartbreak last night when she was just thinking about having to say
@@ -8374,7 +8300,7 @@ I pick it up to read it, but not before moving to her side of the bed. I
 can still smell her from here. I open the folded piece of paper and read
 her words.
 
-*I'll think about last night forever, Owen. Even when I shouldn't.*
+*I'll think about last night forever, Handsome. Even when I shouldn't.*
 
 My hand falls against my chest, and I clench my fist.
 
@@ -8421,7 +8347,7 @@ I take a step back and I stare at the only piece I have left of her.
 
 ![](./index-124_2.jpg){.calibre2}
 
-"What ever happened between you and Auburn?" Harrison asks.
+"What ever happened between you and Beauty?" Harrison asks.
 
 I shrug.
 
@@ -8468,7 +8394,7 @@ can tell it's already drying. It's probably been drying for about an
 hour now. Whoever did this was waiting for me to walk out of the studio
 tonight.
 
-As soon as Trey comes to mind, that's when the real panic sets in. I
+As soon as X comes to mind, that's when the real panic sets in. I
 immediately scale the stairs and head straight to my workroom. As soon
 as I swing open the door, I bend over and press my hands to my thighs. I
 exhale a huge sigh of relief.
@@ -8491,7 +8417,7 @@ It's missing.
 
 []{#index_split_023.html}
 
-## **Auburn** {#index_split_023.html#calibre_pb_23 .calibre4}
+## **Beauty** {#index_split_023.html#calibre_pb_23 .calibre4}
 
 Are you expecting company?" I ask Emory. Someone is knocking on our
 door, so I look down at my phone. It's after ten.
@@ -8499,7 +8425,7 @@ door, so I look down at my phone. It's after ten.
 She shakes her head. "It's not for me. Humans don't like me."
 
 I laugh and make my way to the door. When I look through the peephole
-and see Trey, I sigh heavily.
+and see X, I sigh heavily.
 
 "Whoever it is, you seem disappointed," Emory says flatly. "Must be your
 boyfriend." She stands and makes her way toward her bedroom, and I'm
@@ -8538,7 +8464,7 @@ I have serious issues.
 
 I set the soap down on my nightstand and pick up my phone. I have
 several missed text messages, and only one of them is from my mother. I
-scroll through them and they're all from Owen. I start at the bottom and
+scroll through them and they're all from Handsome. I start at the bottom and
 work my way up.
 
 *Call me.*
@@ -8555,7 +8481,7 @@ work my way up.
 
 []{#index_split_023.html#p127}I immediately text him back.
 
-*Don't come over, Trey is here. I'm fine.*
+*Don't come over, X is here. I'm fine.*
 
 I hit send and then type him another message.
 
@@ -8567,32 +8493,32 @@ He pings me back immediately.
 
 My hand flies up to my mouth, and I gasp.
 
-*He took your confession, Auburn.*
+*He took your confession, Beauty.*
 
-My heart is in my throat, and I quickly glance up to make sure Trey
+My heart is in my throat, and I quickly glance up to make sure X
 isn't standing at my door. I don't want him to see my reaction right
-now, or he'll want to know who I'm texting. I quickly send Owen another
+now, or he'll want to know who I'm texting. I quickly send Handsome another
 message.
 
 *Did you call the police?*
 
 His response comes through just as I hear the door to the bathroom open.
 
-*And tell them what, Auburn? To come clean up their mess?*
+*And tell them what, Beauty? To come clean up their mess?*
 
 I read the text twice.
 
 Their mess?
 
 I immediately hit delete on all the messages. I set the phone down and
-try to appear casual, but Owen's last message is playing over and over
-in my head. He thinks Trey did this?
+try to appear casual, but Handsome's last message is playing over and over
+in my head. He thinks X did this?
 
-I want to say that Owen is wrong. I want to say that Trey wouldn't be
-capable of doing something like what was done to Owen, but I don't know
+I want to say that Handsome is wrong. I want to say that X wouldn't be
+capable of doing something like what was done to Handsome, but I don't know
 what or who to believe anymore.
 
-Trey appears in the doorway and I study his eyes, trying to get a clue
+X appears in the doorway and I study his eyes, trying to get a clue
 from them, but he gives me nothing but a wall.
 
 I smile at him. "You're back early."
@@ -8604,7 +8530,7 @@ He walks into my room and sits down on my bed. He kicks his shoes off
 and knocks them onto the floor. "What ever happened to that cat?" he
 asks. "What'd you say his name was? Sparkles?"
 
-I swallow. Why is he asking about Owen's cat?
+I swallow. Why is he asking about Handsome's cat?
 
 "Ran away," I say calmly. "Emory was devastated for a week."
 
@@ -8638,26 +8564,26 @@ house today. The thought of that terrifies me.
 "Mom went with me to look at it. She really liked it. She said AJ would
 love it there."
 
-[]{#index_split_023.html#p128}I can't imagine Lydia saying AJ would love
+[]{#index_split_023.html#p128}I can't imagine Y saying AJ would love
 anything that isn't hers. "She really said that?"
 
-Trey nods, and I find myself imagining what that would be like. Actually
+X nods, and I find myself imagining what that would be like. Actually
 being able to live in the same house with AJ, in a good neighborhood
 with a backyard. And once again the thought makes its way into my head
-that it could be worth it. I'll never love Trey like I loved Adam, and
-I'll never feel the connection with him that I have with Owen, but Adam
-and Owen can't give me the one thing in my life that I need. Only Trey
+that it could be worth it. I'll never love X like I loved Adam, and
+I'll never feel the connection with him that I have with Handsome, but Adam
+and Handsome can't give me the one thing in my life that I need. Only X
 can do that.
 
-"What are you saying, Trey?"
+"What are you saying, X?"
 
-He smiles down at me, and I realize in this moment that maybe Owen was
-wrong. If Trey were responsible for destroying Owen's studio, he
+He smiles down at me, and I realize in this moment that maybe Handsome was
+wrong. If X were responsible for destroying Handsome's studio, he
 wouldn't be here saying the things he's saying right now.
 
 He would be livid, because he would know that confession was from me.
 
-"I'm saying this isn't a game to me, Auburn. I love AJ and I need to
+"I'm saying this isn't a game to me, Beauty. I love AJ and I need to
 know that you're in this with me. That we're in this together."
 
 He shifts until he's on top of me, and then he leans forward and kisses
@@ -8668,11 +8594,11 @@ know he is. And I know his patience has been wearing thin.
 He groans and his tongue dives deeper into my mouth. I squeeze my eyes
 shut and hate that I'm forcing myself to pretend I'm okay with this. But
 internally, I'm just stalling, giving myself a moment to think about
-what move I need to make next, because Owen's texts are still in the
-back of my mind. Not to mention the fact that Owen may very well be on
+what move I need to make next, because Handsome's texts are still in the
+back of my mind. Not to mention the fact that Handsome may very well be on
 his way here.
 
-Trey's hands become needier as they grope and pull at me. His mouth
+X's hands become needier as they grope and pull at me. His mouth
 moves roughly from mine, and he begins to kiss me all over as one of his
 hands works the buttons on my shirt.
 
@@ -8687,7 +8613,7 @@ out of my mouth. When I say nothing, his mouth is immediately on mine
 again with even more force. He didn't get a verbal no, so I guess that
 means yes to him.
 
-I press against his chest. "Trey, stop."
+I press against his chest. "X, stop."
 
 He immediately stops kissing me and presses his face into the pillow. He
 groans, frustrated, and I don't know what to say next. I just made him
@@ -8711,7 +8637,7 @@ from him.
 stare him straight in the eyes. "I made love to Adam."
 
 He lowers his face until his mouth is directly over my ear. The heat
-from his breath makes my skin crawl. "What was it when Owen was fucking
+from his breath makes my skin crawl. "What was it when Handsome was fucking
 you in his bed? Was *that* love?"
 
 I suck in a rush of air.
@@ -8727,7 +8653,7 @@ clear as he works his way inside my jeans again.
 
 For a split second, I wonder if I should let him do this. If I just shut
 up and allow him to take what he wants, maybe it'll be enough for him to
-forgive what happened with Owen. I can't let this come between me and my
+forgive what happened with Handsome. I can't let this come between me and my
 son.
 
 But those thoughts only last for a split second, because there is no way
@@ -8737,7 +8663,7 @@ in hell I'll allow AJ to grow up with a spineless mother.
 
 He doesn't. Instead, he lifts his head and looks down at me with a grin
 so cold, it sends a rush of chills over me. I don't know who he is right
-now. I've never seen this side of him before. "Trey, please."
+now. I've never seen this side of him before. "X, please."
 
 His hand is rough, and I'm squeezing my legs together, but it doesn't
 stop him from forcing my thighs apart. I'm pushing him, but my weakness
@@ -8753,12 +8679,12 @@ This isn't happening.
 
 "She said stop."
 
-It's not my voice, and it isn't Trey's, but the words force him to stop.
+It's not my voice, and it isn't X's, but the words force him to stop.
 I glance up to find Emory standing in the doorway, pointing a gun in our
-direction. Trey slowly turns to face the door. When he sees her, he
+direction. X slowly turns to face the door. When he sees her, he
 carefully rolls onto his back with his palms face out.
 
-"You do realize you're pointing a gun at a police officer," Trey says
+"You do realize you're pointing a gun at a police officer," X says
 calmly.
 
 Emory laughs. "You do realize I'm stopping an assault, don't you?"
@@ -8769,14 +8695,14 @@ trained on him.
 "I don't know what you think is going on here, but if you don't hand me
 that gun, you'll be in a shitload of trouble."
 
-Emory looks at me but keeps the gun aimed at Trey. "Who do you think
-will be in trouble, Auburn?
+Emory looks at me but keeps the gun aimed at X. "Who do you think
+will be in trouble, Beauty?
 
 The officer who was forcing himself on you or the roommate who shot his
 dick off?"
 
 Luckily her question was rhetorical, because I'm crying too hard to
-answer. Trey runs his palm over his mouth and then squeezes his jaw,
+answer. X runs his palm over his mouth and then squeezes his jaw,
 attempting to figure out how to get out of the mess he's just put
 himself in.
 
@@ -8784,15 +8710,15 @@ Emory focuses her attention back on him. "You're going to walk out of
 this apartment and all the way to the end of the hallway. I'll set your
 gun and your keys on the hallway floor once you're out of reach."
 
-I can feel Trey look at me, but I don't look at him. I can't. He runs a
+I can feel X look at me, but I don't look at him. I can't. He runs a
 gentle hand up my arm.
 
-"Auburn, you know I would never hurt you. Tell her she's confused." I
+"Beauty, you know I would never hurt you. Tell her she's confused." I
 can feel him reach up to my face, but Emory's voice stops him.
 
 "*Get. The fuck. Out!* " she yells.
 
-Once again, Trey raises his palms in the air. He stands, slowly, and
+Once again, X raises his palms in the air. He stands, slowly, and
 buttons his jeans. He bends to grab his shoes.
 
 "Leave them. Get out," Emory says firmly.
@@ -8803,11 +8729,11 @@ follows him.
 
 "All the way to the end of the hall," she says.
 
-Several more seconds pass before she says, "Throw me his shoes, Auburn."
+Several more seconds pass before she says, "Throw me his shoes, Beauty."
 
 []{#index_split_023.html#p130}I reach across the bed and grab his shoes
 from the floor. I walk them to her and watch as she sets his shoes
-outside of our front door. She keeps a close eye on Trey at the end of
+outside of our front door. She keeps a close eye on X at the end of
 the hallway as she lays the gun beside the shoes. As soon as it's out of
 her hands, she slams the door shut and dead bolts it, then fastens the
 chain lock. I'm now standing in the doorway of my bedroom, watching to
@@ -8831,19 +8757,19 @@ knock lands against the door.
 
 We both turn and look at the door.
 
-"Auburn." It's Trey's voice. "Auburn, I'm sorry. I'm so sorry."
+"Beauty." It's X's voice. "Beauty, I'm sorry. I'm so sorry."
 
 He's crying. That, or he's a really good actor.
 
 "We need to talk about this. Please."
 
-I know Owen is probably on his way over right now after all of his
-frantic texts, so I just want to get rid of Trey before they come
+I know Handsome is probably on his way over right now after all of his
+frantic texts, so I just want to get rid of X before they come
 face-to-face. That's the last thing I need tonight. I walk to the door,
 but I don't unlock it.
 
 "We'll talk about this tomorrow," I say through the door. "I need space
-tonight, Trey."
+tonight, X."
 
 A few seconds pass and he says, "Okay. Tomorrow."
 
@@ -8854,17 +8780,17 @@ A few seconds pass and he says, "Okay. Tomorrow."
 
 []{#index_split_024.html}
 
-## CHAPTER TWENTY {#index_split_024.html#calibre_pb_25 .calibre4 title="CHAPTER TWENTY, **Owen**"}
+## CHAPTER TWENTY {#index_split_024.html#calibre_pb_25 .calibre4 title="CHAPTER TWENTY, **Handsome**"}
 
-### **Owen** {.sigilnotintoc}
+### **Handsome** {.sigilnotintoc}
 
 I pull into a parking garage across the street from her apartment so
-Trey doesn't see my car.
+X doesn't see my car.
 
 When I'm out of my car and across the street, I keep running until I'm
 beating on her front door.
 
-"Auburn!" I keep knocking. "Auburn, let me in!"
+"Beauty!" I keep knocking. "Beauty, let me in!"
 
 I can hear the locks begin to unlatch one by one, and with each lock
 that opens, I somehow grow more and more nervous. When she finally opens
@@ -8894,7 +8820,7 @@ the fury in my eyes, just as I turn around and begin to unlock the door.
 
 He can fuck with me all he wants. I draw the line when it comes to her.
 
-Her hands are on my arms, pulling me away from the door. "Owen, stop." I
+Her hands are on my arms, pulling me away from the door. "Handsome, stop." I
 swing open the door and step into the hall, but she pushes herself in
 front of me and puts her hands on my chest. "You're angry. Calm down
 first. Please."
@@ -8930,7 +8856,7 @@ Once we're inside the hotel room and I shut the door, it feels as though
 the air is different in here.
 
 Like there's more of it, because she's finally able to breathe a sigh of
-relief. I hate that she's been so worried, and knowing that Trey is a
+relief. I hate that she's been so worried, and knowing that X is a
 huge part of her life makes me even more concerned for her.
 
 She slips her shoes off and takes a seat on the bed. I sit down beside
@@ -8948,7 +8874,7 @@ I don't want to interrupt her, but I have no idea what Sparkles means.
 
 "Sparkles?"
 
-She shoots me a quick, embarrassed smile. "I told him Owen-Cat was
+She shoots me a quick, embarrassed smile. "I told him Handsome-Cat was
 Emory's, and that her name was Sparkles."
 
 I shake my head in confusion. "Why would he ask about my cat?" As soon
@@ -8973,7 +8899,7 @@ tried to get away but he held me down. That's when Emory walked in."
 
 I should have gotten there faster, but thank God for Emory.
 
-"That's all that happened, Owen. He stopped, and then he left."
+"That's all that happened, Handsome. He stopped, and then he left."
 
 I lift my hand to her lip and touch the area next to where she's
 bleeding. "And here? Did he do this?"
@@ -8985,27 +8911,27 @@ That should be the last thing she's feeling right now.
 off the bed to get the phone for her, but her eyes widen and she begins
 shaking her head back and forth.
 
-"No," she says. "Owen, I can't report this."
+"No," she says. "Handsome, I can't report this."
 
 I pause for a moment, just to make sure I heard her right. I release her
 and sit up straighter, facing her directly. My head tilts in confusion.
 
-"Trey attacks you in your own apartment, and you aren't going to report
+"X attacks you in your own apartment, and you aren't going to report
 him?"
 
 She looks away, more shame in her expression. "Do you know what would
 happen if I reported him?
 
-Lydia would blame me. She would never let me see AJ."
+Y would blame me. She would never let me see AJ."
 
-"Look at me, Auburn."
+"Look at me, Beauty."
 
 []{#index_split_024.html#p133}She turns her head and I take her face in
-my hands. "He attacked you. Lydia may be a bitch, but no one would ever
+my hands. "He attacked you. Y may be a bitch, but no one would ever
 blame you for reporting something like this."
 
 She pulls away from my hands and shakes her head softly. "He knows I
-slept with you, Owen. Of course he's going to be angry after finding out
+slept with you, Handsome. Of course he's going to be angry after finding out
 I cheated on him."
 
 I close my eyes. My heart is beating so hard; I think it needs out of
@@ -9021,8 +8947,8 @@ fucking sense at all.
 thing."
 
 I immediately spin around and face her. "That's only because I've ruined
-my credibility, Auburn. It would look like a pathetic act of revenge if
-I blamed Trey for that. He'd get away with it, and I would only make
+my credibility, Beauty. It would look like a pathetic act of revenge if
+I blamed X for that. He'd get away with it, and I would only make
 things worse for myself.
 
 "You, on the other hand---he physically *attacked* you. There's
@@ -9034,10 +8960,10 @@ wraps her arms around my waist and buries her face into my chest. I wrap
 my arms tightly around her in return. I'm suddenly a lot calmer than I
 was a few seconds ago.
 
-"Owen," she says, her words slightly muffled by my shirt, "you aren't a
+"Handsome," she says, her words slightly muffled by my shirt, "you aren't a
 father, so I can't expect you to understand my decisions. If I report
 him, things will only get worse. I have to do whatever I can to keep my
-relationship with my son intact. If that includes forgiving Trey and
+relationship with my son intact. If that includes forgiving X and
 having to apologize to him for what happened between you and me . . .
 then that's what I have to do. I can't expect you to understand that,
 but I need you to support it. You don't know what it's like to give up
@@ -9046,11 +8972,11 @@ your entire life for someone."
 Not only do her words physically hurt me, they also terrify me. Even
 after this, she still doesn't see how dangerous that man is.
 
-"If you love your son, Auburn . . . you will keep him as far away from
-Trey as possible. Forgiving him is the worst choice you could make."
+"If you love your son, Beauty . . . you will keep him as far away from
+X as possible. Forgiving him is the worst choice you could make."
 
 She pulls away from my chest and looks up at me. "It's not a choice,
-Owen. If it were a choice, that would mean I have other options. I
+Handsome. If it were a choice, that would mean I have other options. I
 don't. It's just what I have to do."
 
 I close my eyes and take her face in my hands. I press my forehead to
@@ -9062,7 +8988,7 @@ complete selflessness.
 
 We're more alike than she thinks.
 
-"Auburn," I say quietly, "I understand completely that you want to be
+"Beauty," I say quietly, "I understand completely that you want to be
 with your son, but sometimes in order to save a relationship, you have
 to sacrifice it first."
 
@@ -9071,38 +8997,38 @@ before turning around. "What relationship have you ever had to
 sacrifice?"
 
 I lift my head slowly, looking at her with everything that I have. "Us,
-Auburn. I've had to sacrifice *us*."
+Beauty. I've had to sacrifice *us*."
 
 []{#index_split_024.html#p134}CHAPTER TWENTY-ONE
 
 []{#index_split_025.html}
 
-## **Auburn** {#index_split_025.html#calibre_pb_26 .calibre4}
+## **Beauty** {#index_split_025.html#calibre_pb_26 .calibre4}
 
 I'm sitting on the bed with him, trying to absorb everything he's
 saying, but it's hard. "I just . . ." I shake my head. "Why didn't you
 just tell me all of this from the beginning? Why didn't you tell me that
-Trey knew they weren't your drugs?"
+X knew they weren't your drugs?"
 
-Owen sighs and squeezes my hands. "I wanted to, Auburn. But I barely
+Handsome sighs and squeezes my hands. "I wanted to, Beauty. But I barely
 knew you. Telling anyone the truth could have jeopardized my father's
-career. Not to mention the fact that Trey was threatening to cause
+career. Not to mention the fact that X was threatening to cause
 trouble and the last thing I wanted was for you to have issues as a
 result of my relationship with my father."
 
-If I thought I was through with Trey earlier tonight, I'm *definitely*
-through with him now. I can't believe he put Owen in this situation
+If I thought I was through with X earlier tonight, I'm *definitely*
+through with him now. I can't believe he put Handsome in this situation
 because he felt threatened by him. This whole time, I've been trying to
-see the good in Trey, but I'm starting to question if he even *has* any
+see the good in X, but I'm starting to question if he even *has* any
 good in him.
 
 "I feel like an idiot."
 
-Owen shakes his head adamantly. "You can't be so hard on yourself. I
+Handsome shakes his head adamantly. "You can't be so hard on yourself. I
 should have told you sooner. I was going to, but after finding out you
 had a son, I realized just how much you had at stake. It made things
 complicated, because it was too late for me to go back and say the pills
-weren't mine, and there was no way Lydia and Trey would have allowed you
+weren't mine, and there was no way Y and X would have allowed you
 to be with someone like me. We were stuck."
 
 I fall against the bed and clasp my hands together over my stomach. I
@@ -9110,20 +9036,20 @@ stare up at the ceiling, more confused about what to do than when we
 walked in here.
 
 "I don't trust him. Not after this. I don't want him around AJ anymore,
-but if I tried to take them to court, Lydia would be furious. She would
+but if I tried to take them to court, Y would be furious. She would
 use my visits with AJ against me and I may never get to see him."
 
 The reality of my situation begins to hit, and I bring my hands up and
 press my palms against my eyes. I don't want to cry. I want to remain
 calm and figure out a way around this.
 
-Owen lowers himself beside me on the bed. He slips a hand to my cheek
+Handsome lowers himself beside me on the bed. He slips a hand to my cheek
 and urges me to look at him.
 
-"Auburn, listen to me," he says, looking down on me with complete
-sincerity. "If I have to come clean about my father and take Trey to
+"Beauty, listen to me," he says, looking down on me with complete
+sincerity. "If I have to come clean about my father and take X to
 court, I'll do it. You deserve to be in AJ's life, and if we continue to
-allow Trey's threats to affect our decisions, he'll never stop. He'll
+allow X's threats to affect our decisions, he'll never stop. He'll
 never allow us to be together and he'll do whatever he can to keep you
 from AJ unless you're with him. It's all about the power with people
 like him, but we need to stop allowing him to have it."
@@ -9131,11 +9057,11 @@ like him, but we need to stop allowing him to have it."
 He brushes away one of my tears with his thumb. "Whatever needs to be
 done, we'll do it together.
 
-I'm not going anywhere. And you aren't speaking to Trey again without me
+I'm not going anywhere. And you aren't speaking to X again without me
 there, okay?"
 
 His words are filling me with a mixture of relief and dread. It feels so
-good to know that he's on my side, but the thought of confronting Trey
+good to know that he's on my side, but the thought of confronting X
 terrifies me. But it's the only choice we have at this point. We
 
 []{#index_split_025.html#p135}either have to work it out like adults, or
@@ -9143,31 +9069,31 @@ I'll fight him in court.
 
 And I won't stop until I win.
 
-Owen pulls me against him and holds me quietly for so long, I fall
+Handsome pulls me against him and holds me quietly for so long, I fall
 asleep. The sound of the shower wakes me up, and I immediately look
 around the hotel room in an attempt to regain my bearings.
 
 When the haze clears and the events of the entire last day play out in
 my mind, I surprisingly feel a sense of calm fall over me. It's amazing
 how you don't realize just how alone and scared you were until you have
-someone by your side to support you. Owen has sacrificed so much for his
+someone by your side to support you. Handsome has sacrificed so much for his
 father, and now he's doing the same for me. He's exactly the type of man
 AJ needs as a role model in his life.
 
-I check my phone and find several missed calls from Trey. I don't want
+I check my phone and find several missed calls from X. I don't want
 him suspicious or showing back up at my apartment tonight, so I shoot
 him a text.
 
-*I need some time alone, Trey. We can talk tomorrow, I promise.*
+*I need some time alone, X. We can talk tomorrow, I promise.*
 
 I don't want him to think I'm as angry with him as I am. I just want to
-appease him for now until Owen and I can confront him together.
+appease him for now until Handsome and I can confront him together.
 
 *Okay.*
 
 I breathe a sigh of relief with his response and set my phone down. I
 stand up and walk toward the bathroom, but I pause when I catch sight of
-Owen in the hallway mirror. The bathroom door is open slightly, as is
+Handsome in the hallway mirror. The bathroom door is open slightly, as is
 the shower curtain. I see glimpses of him as he washes his hair, but
 it's enough for me to know I'd much rather be in there with him than out
 here alone.
@@ -9178,24 +9104,24 @@ before.
 I take off my shirt and lay it on the dresser, followed by my jeans. I
 take a look in the mirror and am embarrassed to see mascara streaked
 beneath my eyes. I wipe it away and then take a step back. There are
-faint bruises in various places on my body from the struggle with Trey
+faint bruises in various places on my body from the struggle with X
 and it almost makes me want to change my mind about what I'm about to
 do.
 
-I don't, though. Trey has kept Owen and me apart enough, so I push the
+I don't, though. X has kept Handsome and me apart enough, so I push the
 thought of him out of my head completely. I don't want to think about
 him again until we're sitting in front of him tomorrow.
 
 I walk toward the bathroom and pause just outside the door. I slip off
 my bra and then my underwear. I debate whether or not to turn the light
-out. The one time I was with Owen, it was dark, so my insecurities were
+out. The one time I was with Handsome, it was dark, so my insecurities were
 almost nonexistent. However, he's never seen me like this before. I've
 never seen *him*.
 
 That last thought actually gives me the courage it takes to enter the
 bathroom.
 
-"Auburn?" he says from the shower. He's questioning whether or not it's
+"Beauty?" he says from the shower. He's questioning whether or not it's
 me walking in here right now, so I guess it proves we're both still a
 little on edge tonight.
 
@@ -9256,7 +9182,7 @@ the most attractive areas to a man.
 I won't even talk about what pregnancy does to breasts. I close my eyes
 just thinking about it.
 
-"It's kind of like when someone makes you a sandwich," Owen says.
+"It's kind of like when someone makes you a sandwich," Handsome says.
 
 My eyes flick open. He can see the confusion on my face, and he laughs.
 
@@ -9319,7 +9245,7 @@ than the way you make *them* feel.
 "And I'm not saying this just to make you feel better." One of his hands
 slides up my waist until it meets my breast, and he holds it there. "I'm
 saying this because I want you to believe it." He pulls away from my
-neck to look at me directly. "You are so, so beautiful, Auburn.
+neck to look at me directly. "You are so, so beautiful, Beauty.
 Everywhere. Every part of you. On the outside, on the inside, when
 you're beneath me, on top of me, painted on a canvas." His eyes are
 boring into mine and I close them, because there is way too much truth
@@ -9363,7 +9289,7 @@ of him. I shrug. "I don't know. Four? Five?"
 He slowly shakes his head. "If you count today, it's seven," he says,
 sliding a hand through my hair.
 
-"So tell me, Auburn. How is it possible that I'm already falling in love
+"So tell me, Beauty. How is it possible that I'm already falling in love
 with you?"
 
 He catches my gasp with his mouth, and he picks me up, carrying me out
@@ -9387,15 +9313,15 @@ kiss feels like a promise.
 I rush to the back door of his studio. I insert the key into the lock
 and shut it just as fast, then hurry up the stairs. Once I'm in his
 apartment, I can finally breathe a sigh of relief. I don't know why I
-would think Trey would be waiting out there. It's just disconcerting
+would think X would be waiting out there. It's just disconcerting
 because he hasn't texted me since last night, when I told him I'd talk
 to him today. He's either giving me the space I need, or he knows I'm up
 to something.
 
-[]{#index_split_025.html#p138}Owen-Cat appears at my feet, and I pick
+[]{#index_split_025.html#p138}Handsome-Cat appears at my feet, and I pick
 her up and carry her into the kitchen with me. I set her on the bar as I
 reach for a bottle of wine. After the couple of days I've had, I
-definitely need a drink. I'm sure Owen, does too, so I pour him one,
+definitely need a drink. I'm sure Handsome, does too, so I pour him one,
 just as I hear him walk up behind me.
 
 He wraps his arms around me from behind and pulls me against him. I lean
@@ -9406,16 +9332,16 @@ a scream, but I'm cut off by the words whispered into my ear.
 
 "Can't even tell which man has his arms around you?"
 
-Trey's voice stiffens my entire body. His grip around my waist tightens
+X's voice stiffens my entire body. His grip around my waist tightens
 and that's when I feel the difference. The difference in their height.
 The difference in their hands. The difference in the way they hold me.
 
-"Trey," I whisper, my voice shaky.
+"X," I whisper, my voice shaky.
 
-"Save it, Auburn," he hisses into my ear. He spins me around and shoves
+"Save it, Beauty," he hisses into my ear. He spins me around and shoves
 me against the refrigerator, pushing my arms against it. "Where is he?"
 
-I swallow, relieved that he doesn't know where Owen is. Maybe Owen will
+I swallow, relieved that he doesn't know where Handsome is. Maybe Handsome will
 hear him and be able to do something to protect himself.
 
 I shake my head. "I don't know."
@@ -9436,139 +9362,139 @@ I don't.
 
 He wraps his hand around the back of my neck and squeezes. "Call out his
 name," he says again. I open my mouth to tell him to fuck off when I
-hear Owen's voice.
+hear Handsome's voice.
 
 "Let go of her."
 
-I open my eyes cautiously. The smile on Trey's face when he hears Owen's
+I open my eyes cautiously. The smile on X's face when he hears Handsome's
 voice scares me more than what just happened between us. He pulls me to
 him, spinning me around, and presses his chest against my back. We're
-both facing Owen now.
+both facing Handsome now.
 
-Owen is standing just a few feet away, holding nothing but his cell
+Handsome is standing just a few feet away, holding nothing but his cell
 phone and his car keys. His eyes are frantic as they fall from my head
 to my toes, assessing me for injuries. "Are you hurt?"
 
-I shake my head, but Trey still has a tight grip around me. Owen is
-solid and still, watching Trey closely. "What do you want, Trey?"
+I shake my head, but X still has a tight grip around me. Handsome is
+solid and still, watching X closely. "What do you want, X?"
 
-A deep chuckle rises from Trey's throat and he turns his head to mine.
+A deep chuckle rises from X's throat and he turns his head to mine.
 He slowly runs his knuckles up my jaw. "You already tainted what I want,
-Owen."
+Handsome."
 
-I can see the rage wash over Owen and my eyes immediately grow wide with
+I can see the rage wash over Handsome and my eyes immediately grow wide with
 fear. I shake my head, trying to get him to calm down. The last thing he
 needs is something else to be arrested for. He's on probation, and
-attacking a cop is probably the one thing Trey is hoping he'll do.
-"Owen, don't. He wants you to hit him. Don't do it."
+attacking a cop is probably the one thing X is hoping he'll do.
+"Handsome, don't. He wants you to hit him. Don't do it."
 
-Trey presses his cheek to mine, and I watch as Owen's eyes follow the
-path of Trey's hand. He trails it down my throat, between my breasts,
+X presses his cheek to mine, and I watch as Handsome's eyes follow the
+path of X's hand. He trails it down my throat, between my breasts,
 and over my stomach. By the time his hand settles between my legs, I can
 taste the bile in my throat. I squeeze my eyes shut, because the look in
-Owen's eyes proves there's no way he's going to stand here and allow
-Trey to do this.
+Handsome's eyes proves there's no way he's going to stand here and allow
+X to do this.
 
 []{#index_split_025.html#p139}I hear him lunge forward right before I'm
-tossed aside. I fall to the floor and by the time I turn around, Owen
-has already punched Trey. Trey is grabbing the counter for support with
+tossed aside. I fall to the floor and by the time I turn around, Handsome
+has already punched X. X is grabbing the counter for support with
 one hand and reaching for his gun with the other.
 
-Owen is standing in front of me now, facing me, making sure I'm okay. My
+Handsome is standing in front of me now, facing me, making sure I'm okay. My
 words don't come out, but I want to tell him to turn around, to run, to
-duck, but nothing will come out. Owen takes my face between his hands
-and says, "Auburn. Go downstairs and call the police."
+duck, but nothing will come out. Handsome takes my face between his hands
+and says, "Beauty. Go downstairs and call the police."
 
-Trey laughs, and Owen can see the onset of a new kind of fear in my
+X laughs, and Handsome can see the onset of a new kind of fear in my
 eyes. He turns around and blocks me with his body, pushing me further
-away from Trey.
+away from X.
 
-"Call the police?" Trey says, continuing with the laughter. "And who
+"Call the police?" X says, continuing with the laughter. "And who
 will they believe? The addict and the whore who got pregnant at fifteen?
 Or the cop?"
 
-Neither Owen nor I speak as we both allow the words that just fell from
-Trey's mouth to sink in.
+Neither Handsome nor I speak as we both allow the words that just fell from
+X's mouth to sink in.
 
 "Oh, and let's not forget the contraband you have hidden all over your
 studio. There's also that."
 
-I can feel every muscle in Owen's body tense.
+I can feel every muscle in Handsome's body tense.
 
-Trey set him up.
+X set him up.
 
 He broke into his studio not to steal stuff, but to leave stuff.
 
-I fist my hands in the back of Owen's shirt, fearing the worst. "What do
-you want, Trey?" Owen asks. His voice sounds defeated. He's reached his
-breaking point with Trey, and that's not a good thing.
+I fist my hands in the back of Handsome's shirt, fearing the worst. "What do
+you want, X?" Handsome asks. His voice sounds defeated. He's reached his
+breaking point with X, and that's not a good thing.
 
-"I just want you out of the fucking picture," Trey says. "You've been a
+"I just want you out of the fucking picture," X says. "You've been a
 pain in my ass since the day we met, and you just continue to
-resurface." He takes several steps closer, and Owen pushes me further
-back, still shielding me with his body. "Auburn needs to be a mother to
+resurface." He takes several steps closer, and Handsome pushes me further
+back, still shielding me with his body. "Beauty needs to be a mother to
 that boy, and he needs me to be his father. As long as you're
-brainwashing her, that'll never happen."  Trey looks over Owen's
-shoulder, directly at me. "You'll thank me for this one day, Auburn."
+brainwashing her, that'll never happen."  X looks over Handsome's
+shoulder, directly at me. "You'll thank me for this one day, Beauty."
 
-Trey lifts the radio to his mouth. "En route to precinct six," Trey
+X lifts the radio to his mouth. "En route to precinct six," X
 says. "Subject in custody for assault on an officer."
 
-"What?" I yell. "Trey, you can't do this! He's on probation!"
+"What?" I yell. "X, you can't do this! He's on probation!"
 
-Trey ignores me and begins spouting off an address into the radio. Owen
+X ignores me and begins spouting off an address into the radio. Handsome
 turns to face me.
 
-"Auburn." His eyes are serious. Focused. "Tell them whatever he wants
+"Beauty." His eyes are serious. Focused. "Tell them whatever he wants
 you to say. If he's telling the truth and he really did plant stuff in
 my studio, I'll go to jail for a long time. Let them arrest me for
 assault; it'll be a much lesser charge. I'll talk to my father in the
 morning, and we'll figure out where to go from there."
 
 I refuse to agree with what he's saying. He hasn't done anything wrong.
-"If I just tell them the truth, you won't be in trouble, Owen."
+"If I just tell them the truth, you won't be in trouble, Handsome."
 
 He closes his eyes and exhales, practicing patience in a situation that
 warrants none. When he opens his eyes again, they're somehow even more
-focused. "He's angry. Trey knows what happened between us, and he wants
+focused. "He's angry. X knows what happened between us, and he wants
 his payback. And he's right. They'll never believe us over him. Not with
 my history."
 
 My eyes begin to burn, and I try to remain as calm as he is right now,
-but it isn't working. Especially now that Trey is pulling him away from
-me. Owen puts his hands behind his back and Trey places the cuffs on
-them. Owen doesn't even resist, and I'm crying too hard to try to stop
+but it isn't working. Especially now that X is pulling him away from
+me. Handsome puts his hands behind his back and X places the cuffs on
+them. Handsome doesn't even resist, and I'm crying too hard to try to stop
 it.
 
 I follow them down the stairs, across the studio, and out the front door
-to Trey's police car. He shoves Owen in the backseat and then turns to
-face me. He opens the front passenger door. "Get in, Auburn. I'll give
+to X's police car. He shoves Handsome in the backseat and then turns to
+face me. He opens the front passenger door. "Get in, Beauty. I'll give
 you a ride home."
 
-I get in, but only because there is no way in hell I'm allowing Owen to
+I get in, but only because there is no way in hell I'm allowing Handsome to
 spend another day in jail that he doesn't deserve.
 
 []{#index_split_025.html#p140}CHAPTER TWENTY-TWO
 
 []{#index_split_026.html}
 
-## **Owen** {#index_split_026.html#calibre_pb_27 .calibre4}
+## **Handsome** {#index_split_026.html#calibre_pb_27 .calibre4}
 
 I'm quiet. So is she.
 
 I know that neither of us is speaking right now because we're trying to
 figure out a way to get out of this. There has to be a way for her to
-get her son and not have to go through Trey to do it. And there has to
-be a way for me to get out of the situation Trey has just put me in
-without it affecting Auburn and her relationship with AJ.
+get her son and not have to go through X to do it. And there has to
+be a way for me to get out of the situation X has just put me in
+without it affecting Beauty and her relationship with AJ.
 
-I watch from the backseat as she turns her attention to Trey.
+I watch from the backseat as she turns her attention to X.
 
 "What do you think is going to happen now?" she asks him. "You think I'm
 just going to forget the fact that you attacked me? That you destroyed
-Owen's studio? That you're framing him?"
+Handsome's studio? That you're framing him?"
 
-*Don't, Auburn. Don't make him even angrier.*
+*Don't, Beauty. Don't make him even angrier.*
 
 He turns to face her, and she doesn't back down, even through his
 silence.
@@ -9579,7 +9505,7 @@ As soon as the words come out of her mouth, he jerks the car over to the
 side of the road. He lunges forward across the seat and squeezes her
 jaw, bringing his face inches from hers.
 
-"I'm *not* Adam. I'm *Trey.* And I suggest if you want to continue being
+"I'm *not* Adam. I'm *X.* And I suggest if you want to continue being
 the half-assed mother you are to my nephew, you'll say whatever the fuck
 I tell you to say."
 
@@ -9590,7 +9516,7 @@ backseat to stop him. I bring my feet up and start kicking his seat.
 
 "Get your hands off her!"
 
-Trey doesn't move. He continues to hold on to her jaw until she gives in
+X doesn't move. He continues to hold on to her jaw until she gives in
 and nods. He releases her and slides back to his side of the seat.
 
 She glances at me from her position in the passenger seat, and I've
@@ -9605,21 +9531,21 @@ reassuringly, wanting her to know that whatever happens, we're in this
 together. She keeps her eyes locked with mine until we pull into the
 police station.
 
-Trey kills the ignition. "This is what happened. You called me to pick
-you up at his apartment because the two of you got into a fight," Trey
+X kills the ignition. "This is what happened. You called me to pick
+you up at his apartment because the two of you got into a fight," X
 says. "And when I arrived, he attacked me. That's when I arrested him.
-Got it?" He reaches across the seat and takes her hand. "Owen needs to
+Got it?" He reaches across the seat and takes her hand. "Handsome needs to
 be behind bars where he belongs, and if I don't make sure that happens,
 I'll never forgive myself if you or AJ are hurt.
 
-He's the only reason I'm doing this, Auburn. You want your son to be
+He's the only reason I'm doing this, Beauty. You want your son to be
 safe, right?"
 
 []{#index_split_026.html#p141}She nods, but there's something in her
 eyes. Something I know isn't consent, and that scares me. I don't want
 her to go in there and defend me.
 
-"Do what he says, Auburn."
+"Do what he says, Beauty."
 
 My door swings open, and I'm pulled out of the car. Right before I look
 away from her, she makes a fist and holds it against her chest.
@@ -9631,24 +9557,24 @@ away from her, she makes a fist and holds it against her chest.
 
 []{#index_split_027.html}
 
-## CHAPTER TWENTY-THREE {#index_split_027.html#calibre_pb_29 .calibre4 title="CHAPTER TWENTY-THREE, **Auburn**"}
+## CHAPTER TWENTY-THREE {#index_split_027.html#calibre_pb_29 .calibre4 title="CHAPTER TWENTY-THREE, **Beauty**"}
 
-### **Auburn** {.sigilnotintoc}
+### **Beauty** {.sigilnotintoc}
 
-I didn't do what Trey asked me to do. In fact, I didn't do anything. I
+I didn't do what X asked me to do. In fact, I didn't do anything. I
 didn't say anything. I didn't answer a single question.
 
 Every question that was fired at me, I pressed my lips together tighter
 and tighter.
 
-Owen may not want me to tell them the truth, but if Trey thinks for a
+Handsome may not want me to tell them the truth, but if X thinks for a
 second that I'm going to lie for him, he's more delusional than I even
 imagined.
 
-When they told me I was free to leave, Trey said he would drive me home.
+When they told me I was free to leave, X said he would drive me home.
 I told him no thank you, and I walked right past him. I'm now standing
 outside of the police station, waiting for the cab I just called to
-arrive. Trey walks up beside me and stands next to me. His mere presence
+arrive. X walks up beside me and stands next to me. His mere presence
 causes me to rub my hands up my arms to wipe away the chills.
 
 "I'll give you a couple of days to cool off," he says. "But then I'm
@@ -9658,9 +9584,9 @@ I don't respond to him. I don't know how he thinks I would ever be
 willing to forgive him after tonight.
 
 "I know you're upset, but you have to see things from my perspective.
-Owen has a criminal record. I don't know what kind of hold he has over
+Handsome has a criminal record. I don't know what kind of hold he has over
 you, but you can't blame me for thinking about the safety of your son,
-Auburn. You can't be upset that I'm trying to do what's best by getting
+Beauty. You can't be upset that I'm trying to do what's best by getting
 him out of your life, so that you can focus on AJ."
 
 It takes everything in me not to respond. I continue to stare straight
@@ -9674,10 +9600,10 @@ return.
 
 I don't know what I expected to find when I appeared at Callahan
 Gentry's front door last night, but the man who stood in front of me
-certainly wasn't it. He looked so much like Owen. His eyes were kind
-like Owen's, but they looked tired. That very well could have been
+certainly wasn't it. He looked so much like Handsome. His eyes were kind
+like Handsome's, but they looked tired. That very well could have been
 because it was the middle of the night, but I felt like it was something
-more than that. It reminded me of when Owen said he watched the life
+more than that. It reminded me of when Handsome said he watched the life
 seep out of his father's eyes, and I truly understood what he meant when
 I saw it firsthand.
 
@@ -9697,9 +9623,9 @@ work out.
 But the second he agreed to help me, I instantly relaxed. I knew I
 couldn't fight this alone.
 
-My hands are shaking right now, despite the fact that Owen's father is
+My hands are shaking right now, despite the fact that Handsome's father is
 sitting right next to me. I don't think anything could calm me down in
-this moment, because if it doesn't work out in my and Owen's favor, I'll
+this moment, because if it doesn't work out in my and Handsome's favor, I'll
 have just made things a whole lot worse. My heart is in my throat as we
 wait for her to arrive.
 
@@ -9708,26 +9634,26 @@ pumping through me, keeping me alert. I wasn't even sure if his phone
 call would convince her to show up today, but his secretary just buzzed
 through the speaker to let him know she's here.
 
-In a matter of seconds, I'll be face-to-face with Lydia.
+In a matter of seconds, I'll be face-to-face with Y.
 
 I expect she'll be angry. I expect she'll argue. What I don't expect to
 see when she finally walks through the door is the man standing behind
-her. When Trey's eyes meet mine, I can see the curiosity cloud his face.
-There isn't any curiosity on Lydia's face. Just a world of annoyance
+her. When X's eyes meet mine, I can see the curiosity cloud his face.
+There isn't any curiosity on Y's face. Just a world of annoyance
 when she witnesses me sitting here.
 
 She gives her head a shake as she pauses across the boardroom table from
 us. "This was the emergency?" she asks, waving her hand in my direction.
-She gives a huge roll of her eyes, and she turns and looks at Trey. "I'm
+She gives a huge roll of her eyes, and she turns and looks at X. "I'm
 sorry I dragged you into this," she says to him. "I didn't realize it
-had to do with Auburn."
+had to do with Beauty."
 
-Trey's expression is tight, and he glances from me to Owen's father.
+X's expression is tight, and he glances from me to Handsome's father.
 "What's this about?" he says.
 
-Owen's father, who insisted I call him Cal the second he found out how I
-knew Owen, stands and motions for them to take two seats across from us.
-Trey chooses to remain standing, but Lydia sits directly in front of me.
+Handsome's father, who insisted I call him Cal the second he found out how I
+knew Handsome, stands and motions for them to take two seats across from us.
+X chooses to remain standing, but Y sits directly in front of me.
 I can see her glance at the cut on my lip, but she doesn't ask about it.
 She darts her eyes to Cal as she folds her arms over the table. "I have
 to leave in half an hour to pick up my grandson from preschool. Why am I
@@ -9738,62 +9664,62 @@ he may have thought I was exaggerating. He straightens out the papers
 that are in front of him, and then he leans back against his chair.
 
 "These are custody papers," he says, pointing at the papers laid out in
-front of him. "Auburn is requesting custody of her son."
+front of him. "Beauty is requesting custody of her son."
 
-Lydia laughs. She literally laughs and looks at me like I've lost my
+Y laughs. She literally laughs and looks at me like I've lost my
 mind. She begins to stand up.
 
 "Well, that was fast," she says. "I think we're done here."
 
 I hate that she so easily dismisses the notion. She turns to walk out
-the door, and I look at Trey, who is still eyeing me. He knows I'm up to
+the door, and I look at X, who is still eyeing me. He knows I'm up to
 something, and my confidence is scaring him.
 
-"Trey," I say to him, just as Lydia reaches the door. "Tell your mother
+"X," I say to him, just as Y reaches the door. "Tell your mother
 we aren't finished yet."
 
-Trey's jaw grows tight, and his eyes narrow in my direction. He says
-nothing to Lydia, but he doesn't have to. Lydia turns and faces me, and
-then moves her focus to Trey. Trey won't look at her because he's too
+X's jaw grows tight, and his eyes narrow in my direction. He says
+nothing to Y, but he doesn't have to. Y turns and faces me, and
+then moves her focus to X. X won't look at her because he's too
 busy trying to threaten me with his glare, so she looks back at me.
-"What's going on, Auburn? Why are you doing this?"
+"What's going on, Beauty? Why are you doing this?"
 
 I choose not to respond to her. Instead, I place my phone on the table.
 I open up the file, and I press play.
 
 *"You think I'm just going to forget the fact that you attacked me? That
-you destroyed Owen's studio? That* *you're framing him?"*
+you destroyed Handsome's studio? That* *you're framing him?"*
 
-I pause the recording and watch as all the color drains from Trey's
+I pause the recording and watch as all the color drains from X's
 face. I can almost hear his thoughts, they're written so clearly across
 his face. He's trying to think back on last night and what he
 
-[]{#index_split_027.html#p144}might have said to Owen or me on the way
+[]{#index_split_027.html#p144}might have said to Handsome or me on the way
 to the police station. Because he knows whatever was spoken inside that
 vehicle, I now have it on my phone as evidence.
 
 He doesn't move a muscle, other than tensing his arms and shoulders.
-"Should I play the rest of our conversation from last night, Trey?"
+"Should I play the rest of our conversation from last night, X?"
 
 He closes his eyes and looks down at the floor. He lifts his leg and
 kicks the chair in front of him.
 
 "Fuck!" he yells.
 
-Lydia flinches. She's looking back and forth between Trey and me, but he
+Y flinches. She's looking back and forth between X and me, but he
 doesn't look at anything other than the floor. He's pacing back and
 forth.
 
 He knows his entire career is in my hands now.
 
-And the fact that Lydia is sitting down again proves that she realizes
+And the fact that Y is sitting down again proves that she realizes
 it, too. She's staring at my phone with a look of defeat, and as much as
 I want to say her expression pleases me, it doesn't. I never wanted it
 to come to this.
 
 "I'll stay in Dallas," I tell her. "I won't move back to Portland. You
 can still see him. As long as you aren't living in the same house as
-Trey, I'll even give you weekend visitation. But he's my son, Lydia.
+X, I'll even give you weekend visitation. But he's my son, Y.
 
 He needs to be with me. And if I have to use your son against you in
 order to get my son back, then so help me God, I will."
@@ -9802,45 +9728,45 @@ Cal pushes the paperwork toward her. I lean forward across the table,
 and for the first time in my life, I'm not scared of the woman sitting
 across from me.
 
-"If you sign the custody papers and Trey drops the charges against Owen,
+"If you sign the custody papers and X drops the charges against Handsome,
 I won't forward the e-mail that contains this conversation to every
-single officer in Trey's precinct."
+single officer in X's precinct."
 
-Before Lydia picks up the pen, she turns and looks at Trey. "If that
+Before Y picks up the pen, she turns and looks at X. "If that
 happens and someone gets hold of whatever she has on that recording . .
-. will it affect your career? Is she telling the truth, Trey?"
+. will it affect your career? Is she telling the truth, X?"
 
-Trey pauses his frantic pacing, and he looks directly at me. He nods a
-slow nod but can't even verbalize a response to her. Lydia's eyes close,
+X pauses his frantic pacing, and he looks directly at me. He nods a
+slow nod but can't even verbalize a response to her. Y's eyes close,
 and she exhales.
 
 The choice is in her hands. Either she can allow me to be a mother to my
-son, or I'll make sure her son pays for what he's done to Owen. For what
+son, or I'll make sure her son pays for what he's done to Handsome. For what
 he almost did to me.
 
-"You realize this is blackmail," Trey says.
+"You realize this is blackmail," X says.
 
 I look up at him and nod calmly. "I learned from the best."
 
 The room grows quiet, and I can almost hear him trying to come up with a
-way out of this. When Trey doesn't offer up an alternative, and Lydia
+way out of this. When X doesn't offer up an alternative, and Y
 realizes they have no choice, she picks up the pen. She signs each form
 and then pushes them across the table toward me.
 
 I try to remain calm, but my hands are shaking as I hand the paperwork
-to Cal. Lydia stands up and walks to the door. Before she exits the
+to Cal. Y stands up and walks to the door. Before she exits the
 room, she looks back at me. I can tell she's on the verge of tears, but
 her tears are nothing compared to the tears I've shed because of her.
 "I'll pick him up from preschool on my way home. You can stop by in a
 few hours. It'll give me time to get some of his things together."
 
 I nod, unable to speak due to the sob I'm keeping lodged in my throat.
-As soon as the door closes behind Lydia and Trey, I burst into tears.
+As soon as the door closes behind Y and X, I burst into tears.
 
 Cal puts an arm around me and pulls me to him. "Thank you," I say. "Oh
 my God, thank you so much."
 
-I feel him shake his head. "No, Auburn. I'm the one who should be
+I feel him shake his head. "No, Beauty. I'm the one who should be
 thanking you."
 
 He doesn't elaborate on why he's thanking me, but I can't help but hope
@@ -9851,14 +9777,14 @@ give him the strength to do what he needs to do.
 
 []{#index_split_028.html}
 
-## **Owen** {#index_split_028.html#calibre_pb_30 .calibre4}
+## **Handsome** {#index_split_028.html#calibre_pb_30 .calibre4}
 
-When I walk into the room and see my father's face rather than Auburn's,
+When I walk into the room and see my father's face rather than Beauty's,
 my heart sinks. I haven't seen or spoken to her in over twenty-four
 hours. I have no idea what's transpired or if she's even okay.
 
 I take a seat in front of my father, not even concerned with whatever it
-is he wants to discuss with me. "Do you know where Auburn is? Is she
+is he wants to discuss with me. "Do you know where Beauty is? Is she
 okay?"
 
 He nods. "She's fine," he says, and those words instantly put me at
@@ -9879,7 +9805,7 @@ my face. He actually smiles.
 
 "She's something else, isn't she?"
 
-I smile in return, because *how did you do it, Auburn?*
+I smile in return, because *how did you do it, Beauty?*
 
 The light is back in my father's eyes. The light I haven't seen since
 the night of our wreck. I don't know how, but I know she had something
@@ -9897,12 +9823,12 @@ I've missed his smile almost as much as I miss my mother's.
 
 He hails a cab as it rounds the corner. When it stops, he opens the door
 and tells the cab driver her address. He takes a step back. "I think you
-should ask Auburn these questions."
+should ask Beauty these questions."
 
 I eye him cautiously, debating whether to get in the cab and head to
-Auburn or check him for fever.
+Beauty or check him for fever.
 
-He pulls me in for a hug and doesn't let go. "I'm sorry, Owen. For so
+He pulls me in for a hug and doesn't let go. "I'm sorry, Handsome. For so
 many things," he says. His hold around me tightens and I can feel the
 apology in his embrace. When he pulls back, he ruffles my hair like I'm
 a child.
@@ -9916,7 +9842,7 @@ while."
 
 I hear something in his voice that I've never heard before. *Strength.*
 If I were to paint him right now, I would paint him the exact same shade
-of green as Auburn's eyes.
+of green as Beauty's eyes.
 
 []{#index_split_028.html#p146}![](./index-146_1.jpg){.calibre2}
 
@@ -9937,10 +9863,10 @@ down my jeans. When the door finally opens, my eyes fall to the person
 standing in front of me.
 
 He's the last person I expected to see here. Seeing him in the doorway
-to Auburn's apartment, smiling up at me, is definitely a moment I'm
+to Beauty's apartment, smiling up at me, is definitely a moment I'm
 going to paint someday.
 
-*I don't know how you did it, Auburn.*
+*I don't know how you did it, Beauty.*
 
 "Hey!" AJ says, grinning widely. "I remember you."
 
@@ -10017,26 +9943,26 @@ This confession belonged to Adam.
 
 []{#index_split_029.html}
 
-## **Owen** {#index_split_029.html#calibre_pb_31 .calibre4}
+## **Handsome** {#index_split_029.html#calibre_pb_31 .calibre4}
 
 I'm sitting on the floor of the hallway, next to my father's hospital
 room. I watch as she exits the room next door. "You're just throwing
 them away?" she asks in disbelief. Her words are directed at the woman
-she just trailed into the hallway. I know the woman's name is Lydia, but
+she just trailed into the hallway. I know the woman's name is Y, but
 I still don't know the name of the girl. Not for lack of trying, though.
 
-Lydia turns around, and I see that she's holding a box in her arms. She
+Y turns around, and I see that she's holding a box in her arms. She
 looks down at the contents of it and then back at the girl. "He hasn't
 painted in weeks. He doesn't have any use for them anymore, and they're
-just taking up room." Lydia turns around and sets the box down on the
+just taking up room." Y turns around and sets the box down on the
 nurses' desk. "Can you find somewhere to discard these?" she says to the
 nurse on duty.
 
-Before the nurse even agrees, Lydia walks back into the room and returns
+Before the nurse even agrees, Y walks back into the room and returns
 a few seconds later with several blank canvases. She sets them on the
 desk next to the box of what I now assume are painting supplies.
 
-The girl stares down at the box, even after Lydia returns to the
+The girl stares down at the box, even after Y returns to the
 hospital room. She looks sad. Almost as if saying good-bye to his things
 is as difficult as saying good-bye to him.
 
@@ -10088,7 +10014,7 @@ that as soon as he wakes up---if he wakes up---I'll more than likely
 have to go over every last detail of that night with him, when all I
 want to do is forget it.
 
-"Never look at your phone, Owen," he said.
+"Never look at your phone, Handsome," he said.
 
 "Watch the road," my brother said from the backseat.
 
@@ -10184,7 +10110,7 @@ secrets more than I want to know anything else in the world.
 
 I walk to the waiting area next to the elevators and take a seat. As
 soon as I sit down, the elevator doors open and Adam's brother walks in.
-I know it's his brother, and I know his name is Trey. I also know,
+I know it's his brother, and I know his name is X. I also know,
 simply based on the brief visits he makes with his brother, that I don't
 like him. I've seen him pass her in the hall a couple of times, and I
 don't like the way he turns around and watches her walk away.
@@ -10208,23 +10134,23 @@ I immediately dislike him. I also don't like that he looks so angry,
 because he's obviously older than me and bigger than me and much, much
 meaner than me.
 
-"Owen Gentry. I'm a friend of your brother's," I say, lying to him. "I
+"Handsome Gentry. I'm a friend of your brother's," I say, lying to him. "I
 just . . ." I point down the hallway toward the room she and Adam are
 in. "He needs a few more minutes with her."
 
-Trey doesn't seem to give a shit how many minutes Adam needs with her.
-"Well, *Owen Gentry*, she's got a plane to catch," he says, agitated
+X doesn't seem to give a shit how many minutes Adam needs with her.
+"Well, *Handsome Gentry*, she's got a plane to catch," he says, agitated
 that I'm wasting his time. He continues down the hallway and walks into
 the room. I can hear her sobs now. It's the first time I've ever heard
 her sob, and I can't bear to hear it. I turn and walk back to the
 waiting area, feeling her and Adam's pain in my own chest.
 
 The next thing I hear are her pleas for more time and her "I love you"s
-as Trey is pulling her down the hallway by her arm.
+as X is pulling her down the hallway by her arm.
 
 I've never wanted to hurt someone so badly in my entire life.
 
-"Stop," Trey says to her, agitated that she's still trying to get back
+"Stop," X says to her, agitated that she's still trying to get back
 to Adam's room. He wraps his arm around her waist this time and pulls
 her to him so she can't get away. "I'm sorry, but we have to go."
 
@@ -10242,14 +10168,14 @@ the anger on my face, and then he winks at me.
 *The bastard just winked at me.*
 
 When the doors finally open and he releases her, she glances back toward
-Adam's room. I can see her hesitation as Trey waits for her to step into
+Adam's room. I can see her hesitation as X waits for her to step into
 the elevator first. She takes a step back, wanting to return to Adam.
 She's scared because she knows she'll never see him again if she steps
-into that elevator. She looks at Trey and says, "Please. Just let me say
+into that elevator. She looks at X and says, "Please. Just let me say
 good-bye. One last time." She's whispering, because she knows if she
 tries to speak louder, her voice won't work.
 
-Trey shakes his head and says, "You already said good-bye. We have to
+X shakes his head and says, "You already said good-bye. We have to
 go."
 
 He has no heart.
@@ -10262,7 +10188,7 @@ how much it would mean to him just to see her run back into his room one
 last time and give him one last kiss and allow him to say, "I'll love
 you forever, even when I can't," just one last time.
 
-I can see in Trey's eyes that he has every intention of stopping her. He
+I can see in X's eyes that he has every intention of stopping her. He
 turns to run after her, to pull her back, but I'm suddenly in front of
 him, blocking him. He shoves me, and I punch him, which I know isn't the
 right thing to do, but I do it anyway, knowing I'm about to get hit in
@@ -10330,7 +10256,7 @@ sit. Adam nods his head. I don't show him the painting right away. I
 feel like I should explain it first or explain me or, at the very least,
 introduce myself.
 
-"I'm Owen," I tell him after I take a seat in the chair. I motion to the
+"I'm Handsome," I tell him after I take a seat in the chair. I motion to the
 wall behind his head. "My father has been in the room next door for a
 few weeks."
 
@@ -10353,11 +10279,11 @@ who got into a fight with my brother?"
 I'm taken aback for a moment, shocked that he knows about it. I nod.
 
 He laughs a little. "The nurse told me about that. Said you tackled him
-in the hall when he was trying to stop Auburn from telling me good-bye
+in the hall when he was trying to stop Beauty from telling me good-bye
 again."
 
-I smile. Auburn, I think to myself. I've been wondering for three weeks
-what her name is. Of course it would be Auburn. I've never heard of
+I smile. Beauty, I think to myself. I've been wondering for three weeks
+what her name is. Of course it would be Beauty. I've never heard of
 anyone else with that name; it suits her perfectly.
 
 "Thank you for that," Adam says. His words come out in a pained whisper.
@@ -10406,7 +10332,7 @@ bottom."
 
 I look down at the slip of paper in my hands, and I read her full name.
 
-"Auburn Mason Reed," I say out loud.
+"Beauty Mason Reed," I say out loud.
 
 What are the chances?
 
@@ -10421,7 +10347,7 @@ fate. Not mine."
 
 His voice is strained, and it takes a tremendous amount of effort for
 him to roll onto his side. He closes his eyes and says, "Hopefully she
-has more than one fate, Owen."
+has more than one fate, Handsome."
 
 He doesn't open his eyes again. He falls asleep, or maybe just needs a
 break from speaking. I look down at her name again and think about the
@@ -10471,7 +10397,7 @@ Because she deserves it.
 []{#index_split_029.html#p156}Sometimes I wonder if being dead would be
 easier than being his mother.
 
-Owen Gentry
+Handsome Gentry
 
 []{#index_split_029.html#p157}![](./index-157_1.jpg){.calibre2}
 
@@ -10490,7 +10416,7 @@ Owen Gentry
 First and foremost, a huge thank-you to Danny O'Connor for contributing
 the artwork for *Confess*.
 
-After searching high and low for art I felt could represent Owen, your
+After searching high and low for art I felt could represent Handsome, your
 work stood out above the rest.
 
 You have an incredible talent, and your fans (myself included) are lucky
@@ -10548,23 +10474,23 @@ have been my rocks this year.
 
 JEN STERLING
 
-COLLEEN HOOVER is the #1 New York Times bestselling author of Slammed,
+    is the #1 New York Times bestselling author of Slammed,
 Point of Retreat, This Girl, Hopeless, Losing Hope, Finding Cinderella,
 Maybe Someday, Ugly Love, and Maybe Not. She lives in Texas with her
 husband and their three boys. Please visit
-[ColleenHoover.com.](http://ColleenHoover.com)
+[  .com.](http://  .com)
 
 MEET THE AUTHORS, WATCH VIDEOS AND MORE AT
 
 [SimonandSchuster.com](http://SimonandSchuster.com)
 
-[authors.simonandschuster.com/Colleen-Hoover](http://authors.simonandschuster.com/Colleen-Hoover)
+[authors.simonandschuster.com/ - ](http://authors.simonandschuster.com/ - )
 
 [Facebook.com/AtriaBooks](http://Facebook.com/AtriaBooks)
 
 [\@AtriaBooks](http://Twitter.com/AtriaBooks)
 
-[]{#index_split_029.html#p165}**ALSO BY COLLEEN HOOVER**
+[]{#index_split_029.html#p165}**ALSO BY    **
 
 *Slammed*
 
@@ -10646,7 +10572,7 @@ characters, places, and events are products of the author's imagination,
 and any resemblance to actual events or places or persons living or dead
 is entirely coincidental.
 
-Copyright © 2015 by Colleen Hoover
+Copyright © 2015 by    
 
 Artwork created by Danny O' Connor (aka DOC)
 
@@ -10673,9 +10599,9 @@ Cover Photograph of Woman by Stocksy United Photography
 
 The Library of Congress has catalogued this book as follows:
 
-Hoover, Colleen.
+ ,  .
 
-Confess / by Colleen Hoover. --- First Atria paperback edition.
+Confess / by    . --- First Atria paperback edition.
 
 pages ; cm
 
@@ -10697,65 +10623,65 @@ ISBN 978-1-4767-9146-3 (ebook)
 
 [**Part One**](#index_split_000.html#p5)
 
-[Prologue: Auburn](#index_split_000.html#p6)
+[Prologue: Beauty](#index_split_000.html#p6)
 
-[Chapter One: Auburn](#index_split_001.html#p10)
+[Chapter One: Beauty](#index_split_001.html#p10)
 
-[Chapter Two: Owen](#index_split_005.html#p19)
+[Chapter Two: Handsome](#index_split_005.html#p19)
 
-[Chapter Three: Auburn](#index_split_006.html#p29)
+[Chapter Three: Beauty](#index_split_006.html#p29)
 
-[Chapter Four: Owen](#index_split_007.html#p34)
+[Chapter Four: Handsome](#index_split_007.html#p34)
 
-[Chapter Five: Auburn](#index_split_008.html#p40)
+[Chapter Five: Beauty](#index_split_008.html#p40)
 
-[Chapter Six: Owen](#index_split_009.html#p48)
+[Chapter Six: Handsome](#index_split_009.html#p48)
 
-[Chapter Seven: Auburn](#index_split_010.html#p51)
+[Chapter Seven: Beauty](#index_split_010.html#p51)
 
-[Chapter Eight: Owen](#index_split_011.html#p54)
+[Chapter Eight: Handsome](#index_split_011.html#p54)
 
-[Chapter Nine: Auburn](#index_split_012.html#p60)
+[Chapter Nine: Beauty](#index_split_012.html#p60)
 
-[Chapter Ten: Owen](#index_split_013.html#p69)
+[Chapter Ten: Handsome](#index_split_013.html#p69)
 
-[Chapter Eleven: Auburn](#index_split_014.html#p78)
+[Chapter Eleven: Beauty](#index_split_014.html#p78)
 
-[Chapter Twelve: Owen](#index_split_015.html#p86)
+[Chapter Twelve: Handsome](#index_split_015.html#p86)
 
-[Chapter Thirteen: Auburn](#index_split_016.html#p89)
+[Chapter Thirteen: Beauty](#index_split_016.html#p89)
 
-[Chapter Fourteen: Owen](#index_split_017.html#p96)
+[Chapter Fourteen: Handsome](#index_split_017.html#p96)
 
 [**Part Two**](#index_split_018.html#p102)
 
-[Chapter Fifteen: Auburn](#index_split_018.html#p103)
+[Chapter Fifteen: Beauty](#index_split_018.html#p103)
 
-[Chapter Sixteen: Owen](#index_split_019.html#p107)
+[Chapter Sixteen: Handsome](#index_split_019.html#p107)
 
-[Chapter Seventeen: Auburn](#index_split_020.html#p113)
+[Chapter Seventeen: Beauty](#index_split_020.html#p113)
 
-[Chapter Eighteen: Owen](#index_split_021.html#p123)
+[Chapter Eighteen: Handsome](#index_split_021.html#p123)
 
-[Chapter Nineteen: Auburn](#index_split_022.html#p126)
+[Chapter Nineteen: Beauty](#index_split_022.html#p126)
 
-[Chapter Twenty: Owen](#index_split_023.html#p131)
+[Chapter Twenty: Handsome](#index_split_023.html#p131)
 
-[Chapter Twenty-One: Auburn](#index_split_024.html#p134)
+[Chapter Twenty-One: Beauty](#index_split_024.html#p134)
 
-[Chapter Twenty-Two: Owen](#index_split_025.html#p140)
+[Chapter Twenty-Two: Handsome](#index_split_025.html#p140)
 
-[Chapter Twenty-Three: Auburn](#index_split_026.html#p142)
+[Chapter Twenty-Three: Beauty](#index_split_026.html#p142)
 
-[Chapter Twenty-Four: Owen](#index_split_027.html#p145)
+[Chapter Twenty-Four: Handsome](#index_split_027.html#p145)
 
-[Five Years Earlier: Owen](#index_split_028.html#p148)
+[Five Years Earlier: Handsome](#index_split_028.html#p148)
 
 [*Photographs*](#index_split_029.html#p155)
 
 [*Acknowledgments*](#index_split_029.html#p163)
 
-[*About Colleen Hoover*](#index_split_029.html#p164)
+[*About    *](#index_split_029.html#p164)
 
 []{#index_split_029.html#outline}
 
@@ -10765,36 +10691,36 @@ ISBN 978-1-4767-9146-3 (ebook)
 
 -   [Dedication](#index_split_000.html#p4)
 -   [Part One](#index_split_000.html#p5)
-    -   [Prologue: Auburn](#index_split_000.html#p6)
-    -   [Chapter One: Auburn](#index_split_001.html#p10)
-    -   [Chapter Two: Owen](#index_split_005.html#p19)
-    -   [Chapter Three: Auburn](#index_split_006.html#p29)
-    -   [Chapter Four: Owen](#index_split_007.html#p34)
-    -   [Chapter Five: Auburn](#index_split_008.html#p40)
-    -   [Chapter Six: Owen](#index_split_009.html#p48)
-    -   [Chapter Seven: Auburn](#index_split_010.html#p51)
-    -   [Chapter Eight: Owen](#index_split_011.html#p54)
-    -   [Chapter Nine: Auburn](#index_split_012.html#p60)
-    -   [Chapter Ten: Owen](#index_split_013.html#p69)
-    -   [Chapter Eleven: Auburn](#index_split_014.html#p78)
-    -   [Chapter Twelve: Owen](#index_split_015.html#p86)
-    -   [Chapter Thirteen: Auburn](#index_split_016.html#p89)
-    -   [Chapter Fourteen: Owen](#index_split_017.html#p96)
+    -   [Prologue: Beauty](#index_split_000.html#p6)
+    -   [Chapter One: Beauty](#index_split_001.html#p10)
+    -   [Chapter Two: Handsome](#index_split_005.html#p19)
+    -   [Chapter Three: Beauty](#index_split_006.html#p29)
+    -   [Chapter Four: Handsome](#index_split_007.html#p34)
+    -   [Chapter Five: Beauty](#index_split_008.html#p40)
+    -   [Chapter Six: Handsome](#index_split_009.html#p48)
+    -   [Chapter Seven: Beauty](#index_split_010.html#p51)
+    -   [Chapter Eight: Handsome](#index_split_011.html#p54)
+    -   [Chapter Nine: Beauty](#index_split_012.html#p60)
+    -   [Chapter Ten: Handsome](#index_split_013.html#p69)
+    -   [Chapter Eleven: Beauty](#index_split_014.html#p78)
+    -   [Chapter Twelve: Handsome](#index_split_015.html#p86)
+    -   [Chapter Thirteen: Beauty](#index_split_016.html#p89)
+    -   [Chapter Fourteen: Handsome](#index_split_017.html#p96)
 -   [Part Two](#index_split_018.html#p102)
-    -   [Chapter Fifteen: Auburn](#index_split_018.html#p103)
-    -   [Chapter Sixteen: Owen](#index_split_019.html#p107)
-    -   [Chapter Seventeen: Auburn](#index_split_020.html#p113)
-    -   [Chapter Eighteen: Owen](#index_split_021.html#p123)
-    -   [Chapter Nineteen: Auburn](#index_split_022.html#p126)
-    -   [Chapter Twenty: Owen](#index_split_023.html#p131)
-    -   [Chapter Twenty-One: Auburn](#index_split_024.html#p134)
-    -   [Chapter Twenty-Two: Owen](#index_split_025.html#p140)
-    -   [Chapter Twenty-Three: Auburn](#index_split_026.html#p142)
-    -   [Chapter Twenty-Four: Owen](#index_split_027.html#p145)
-    -   [Five Years Earlier: Owen](#index_split_028.html#p148)
+    -   [Chapter Fifteen: Beauty](#index_split_018.html#p103)
+    -   [Chapter Sixteen: Handsome](#index_split_019.html#p107)
+    -   [Chapter Seventeen: Beauty](#index_split_020.html#p113)
+    -   [Chapter Eighteen: Handsome](#index_split_021.html#p123)
+    -   [Chapter Nineteen: Beauty](#index_split_022.html#p126)
+    -   [Chapter Twenty: Handsome](#index_split_023.html#p131)
+    -   [Chapter Twenty-One: Beauty](#index_split_024.html#p134)
+    -   [Chapter Twenty-Two: Handsome](#index_split_025.html#p140)
+    -   [Chapter Twenty-Three: Beauty](#index_split_026.html#p142)
+    -   [Chapter Twenty-Four: Handsome](#index_split_027.html#p145)
+    -   [Five Years Earlier: Handsome](#index_split_028.html#p148)
 -   [Photographs](#index_split_029.html#p155)
 -   [Acknowledgments](#index_split_029.html#p163)
--   [About Colleen Hoover](#index_split_029.html#p164)
+-   [About    ](#index_split_029.html#p164)
 -   [Copyright](#index_split_029.html#p167)
 
 ```{=html}
